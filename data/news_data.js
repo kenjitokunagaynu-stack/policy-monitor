@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-11-26",
+  "collectedAt": "2026-11-30",
   "periodLabel": "2025年11月〜2026年11月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,58 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261127_tso3_jcstar_takuso_yakkan_application",
+      "image": "https://bessnews.jp/technology/standard/4635302405001/img/thumbnail.jpg",
+      "date": "2026-11-27",
+      "genre": "policy",
+      "title": "蓄電所のIP通信機器にJC-STAR★1、関西・中部・北陸の送配電3社が託送供給等約款の変更認可を申請 ─ 2027年4月1日実施予定",
+      "subtitle": "関西電力送配電・中部電力PG・北陸電力送配電が11月27日、系統連系技術要件の見直し（サイバーセキュリティ・電圧変動対策）を約款に反映して申請、関西はJC-STAR★1以上の機器使用を供給条件に明記",
+      "sourceName": "bessnews（関西電力送配電・中部電力パワーグリッド・北陸電力送配電の申請文書に基づく解説記事）",
+      "sourceUrl": "https://bessnews.jp/technology/standard/4635302405001/",
+      "topics": [
+        { "theme": "JC-STAR要件が送配電会社との契約条件へ", "conclusion": "ガイドライン改定案段階だったJC-STAR★1要件が託送供給等約款に入り、2027年4月以降に連系する蓄電所ではPCS・EMS等の★1取得が接続条件になる見通し", "detail": "3社は同日、需要側の系統接続規律（空押さえ対策）と系統連系技術要件の見直しを柱に経済産業大臣へ変更認可を申請。関西電力送配電はOCCTOグリッドコード検討会の方針を受け「JC-STAR★1以上」の取得機器使用を明記。中部電力PGは特高送電線の最小適用サイズを80mm2から160mm2へ変える見直しも申請。対象機器の範囲など細部は未確定で、調達仕様への反映が求められる。" }
+      ]
+    },
+    {
+      "id": "n20261127_sciencex_bess_listing_260_market_data",
+      "image": "https://prcdn.freetls.fastly.net/release_image/195288/3/195288-3-5eebd058705a13c0d901a67387a4403d-2085x1086.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-27",
+      "genre": "policy",
+      "title": "サイエンスエックス、系統用蓄電池の売り案件260件（計2,131MW）を集計 ─ 九州が69件、回答書の工期の中央値は18か月",
+      "subtitle": "11月26日時点で販売中260件・2,131MW（4,788MWh）、高圧81%・特高18%、接続検討回答済が74%、連系までの月数中央値は高圧12か月・特高30.5か月",
+      "sourceName": "サイエンスエックス株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000003.000195288.html",
+      "topics": [
+        { "theme": "蓄電所の売り案件市場の実態", "conclusion": "流通する売り案件は九州・東京・中部に集中し、特高は権利譲渡、高圧は完成渡しが主流", "detail": "管内別件数は九州69・東京64・中部57、合計出力は九州959MWが最大。高圧210件中168件が完成渡し、特高47件中43件が権利譲渡。負担金確定まで進んだ案件は24%、連系済は2%。運転開始予定は2027年度上期が31%と最多。同社の観測データであり市場全体の統計ではない点に留意。集計は毎朝更新されCSVでも提供。" }
+      ]
+    },
+    {
+      "id": "n20261126_growup_kaseguri_negapos",
+      "image": "https://prcdn.freetls.fastly.net/release_image/188531/5/188531-5-f80e6722bf9a683867b62812a2922f56-1000x500.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-26",
+      "genre": "entry",
+      "title": "グローアップ、AIアグリゲーション「かせぐり」で需給調整市場のネガポジ運用を開始 ─ 入札量は最大で定格出力の2倍",
+      "subtitle": "放電（ポジワット）に加え充電抑制（ネガワット）も調整力として供出、高圧・低圧の既設・計画中蓄電池も事前審査で切り替え可能",
+      "sourceName": "株式会社グローアップ（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000005.000188531.html",
+      "topics": [
+        { "theme": "ΔkW単価下落局面での運用高度化", "conclusion": "一次調整力の価格上限が15円→10円/kWに下がる中、ネガポジ運用で入札機会と入札量を広げ収益向上を狙う", "detail": "充電中も市場から退出せず入札を継続でき、入札量は最大で定格出力の約2倍。容量市場、JEPXアービトラージ、三次調整力、自社AIによる一次調整力の約定率向上と組み合わせる。EPC事業者向けに物件別収益シミュレーションを提供し提携を募集。同社は2026年6月に中部エリアの高圧蓄電所を取得、10月連系、11月JEPX運用開始、2027年1月以降に需給調整市場参入予定。" }
+      ]
+    },
+    {
+      "id": "n20261126_nipponchikudenchi_omaezaki_ikeshinden_eprx",
+      "image": "https://prcdn.freetls.fastly.net/release_image/161802/127/161802-127-8e32c826b5d2fcd15986071a409739ea-864x648.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-26",
+      "genre": "operation",
+      "title": "日本蓄電池、静岡県御前崎市「NC御前崎市池新田蓄電所」（1,997kW/8,128kWh）が需給調整市場で運用開始",
+      "subtitle": "HUAWEI製蓄電池を採用し11月25日から需給調整市場で運用、アグリゲーターはデジタルグリッド。同日に出雲市国富町・愛荘町の2蓄電所も受電開始を発表",
+      "sourceName": "日本蓄電池株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000127.000161802.html",
+      "topics": [
+        { "theme": "高圧蓄電所の需給調整市場参入", "conclusion": "日本蓄電池×デジタルグリッドの協業モデルで、中部エリアの高圧蓄電所が需給調整市場の運用を開始", "detail": "日本蓄電池が開発・運用・現場管理、デジタルグリッドがDGPを活用したアグリゲーションと市場参入支援を担う。同社は11月26日、島根県出雲市「NC出雲市国富町蓄電所」と滋賀県愛知郡「NC愛知郡愛荘町蓄電所」の受電開始も発表しており、JEPX・需給調整市場・容量市場・防災支援を連携させた全国展開を進めている。" }
+      ]
+    },
     {
       "id": "n20261125_occto_capacity_additional_auction_2027_dr_backfill",
       "image": "https://bessnews.jp/institutional/proffessional/4635103102002/img/thumbnail.jpg",
