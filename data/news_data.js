@@ -7,8 +7,8 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-11-30",
-  "periodLabel": "2025年11月〜2026年11月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
+  "collectedAt": "2026-12-01",
+  "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
     { "id": "entry", "label": "新規参入・事業拡大" },
@@ -18,6 +18,108 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261130_occto_supply_plan_2027_battery_sheet",
+      "image": "https://bessnews.jp/institutional/proffessional/4635603102001/img/thumbnail.jpg",
+      "date": "2026-11-30",
+      "genre": "policy",
+      "title": "2027年度供給計画の届出、蓄電池シートが「1ユニット1行」に ─ OCCTOが参考資料とエネ庁の記載要領を掲載",
+      "subtitle": "蓄電所はユニットごとに行を分けて記載、入力欄は12→20に増加、2MW未満の蓄電所は全エリア合計10万kW未満なら記載対象外",
+      "sourceName": "BESS NEWS",
+      "sourceUrl": "https://bessnews.jp/institutional/proffessional/4635603102001/",
+      "topics": [
+        {
+          "theme": "供給計画の届出様式変更",
+          "conclusion": "系統用蓄電所を持つ発電事業者は、2027年度供給計画で蓄電池の記載方法が変わる",
+          "detail": "OCCTOは2026年11月30日、2027年度供給計画届出書の参考資料（ライセンス別5種）と資源エネルギー庁の記載要領・運用要領・計上ガイドラインを掲載。発電事業者向けでは蓄電池シートが1ユニット1行の様式に変わり、チェック項目の追加と補修計画等の入力欄の増加（12→20）もある。認可出力2,000kW未満の蓄電所は、全エリア合計が10万kW未満なら一部の表の記載対象外となる扱いを継続する。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_kepco_td_ehv_battery_charge_stop_spec",
+      "image": "https://bessnews.jp/technology/standard/4635602405001/img/thumbnail.jpg",
+      "date": "2026-11-30",
+      "genre": "policy",
+      "title": "関西電力送配電、特高連系の蓄電所に「周波数低下時の充電停止機能」の仕様書を制定 ─ 停止は整定時限＋600ms程度以内",
+      "subtitle": "60Hz系統で57.0〜60.0Hz（0.1Hz刻み）の整定、停止後もPCSは運転継続、適用時期は仕様書に未記載",
+      "sourceName": "BESS NEWS（関西電力送配電の公表資料を解説）",
+      "sourceUrl": "https://bessnews.jp/technology/standard/4635602405001/",
+      "topics": [
+        {
+          "theme": "特高蓄電所の系統連系要件",
+          "conclusion": "揚水動力の減少を補うため、周波数低下時に蓄電池の充電を自動停止させる機能の中身が数値で決まった",
+          "detail": "関西電力送配電は2026年11月30日、特別高圧系統に連系する蓄電設備に求める充電停止機能の仕様書（8頁）を制定。周波数低下リレー（UFR）から集約装置等を介してPCSに停止信号を送る方式が基本で、停止完了まで整定時限＋550〜600ms程度以内、整定は最低2組を切替可能とする。逆潮流なし・再エネ併設の変動緩和用などは対象外。N−1充電停止装置とは別の機能。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_kuradashi_gero_namegawa_start",
+      "image": "https://prcdn.freetls.fastly.net/release_image/14485/755/14485-755-8efcd6231ac023e84e148554e60cac88-2834x584.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-30",
+      "genre": "operation",
+      "title": "クラダシ、辻・本郷スマートアセットと共同運営の「岐阜下呂蓄電所」「埼玉滑川蓄電所」が稼働しJEPX取引を開始",
+      "subtitle": "各2MW/8MWhの2拠点が稼働し、合同会社クラダシ・インベストメントの3案件のうち2案件が運用段階へ",
+      "sourceName": "株式会社クラダシ（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000755.000014485.html",
+      "topics": [
+        {
+          "theme": "異業種参入企業の蓄電所稼働",
+          "conclusion": "GK-TKスキームの合弁案件が開発から運用へ移行、今後は需給調整市場への参入を準備",
+          "detail": "クラダシは2026年11月30日、辻・本郷スマートアセットと共同出資する合同会社クラダシ・インベストメントの「岐阜下呂蓄電所」（受電10月2日、JEPX取引11月20日開始）と「埼玉滑川蓄電所」（受電11月10日、JEPX取引11月24日開始）が稼働したと発表。いずれも2MW/8MWhで、アグリゲーターは下呂が東芝、滑川がSustech。残る熊本案件の開発も進める。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_taoke_ota_nishinagaoka_lfc_market",
+      "image": "https://prcdn.freetls.fastly.net/release_image/103834/48/103834-48-2d88bc0479b23d02e27b4d20ccb48fae-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-30",
+      "genre": "operation",
+      "title": "TAOKE ENERGY、群馬県太田市西長岡町の2MW高圧蓄電所が需給調整市場（一次調整力オフライン）で運用開始",
+      "subtitle": "外部事業者向け販売案件の2MW/8.14MWh蓄電所が11月1日から一次調整力（オフライン）で運用",
+      "sourceName": "TAOKE ENERGY株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000048.000103834.html",
+      "topics": [
+        {
+          "theme": "販売案件の市場参入",
+          "conclusion": "自社EMSで一次調整力の応動要件に対応し、関東エリアでの市場参入実績を拡充",
+          "detail": "TAOKE ENERGYは2026年11月30日、外部事業者向けの販売案件として開発・システム構築した群馬県太田市西長岡町の高圧蓄電所（定格2MW・8.14MWh）が、11月1日から需給調整市場の一次調整力（オフライン）で運用を開始したと発表。設計・構築（SI）、エネルギーマネジメント（EM）、市場運用支援（AG）を一貫提供する体制で、全国で開発と市場参入を進める。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_taoke_tahara_fund1_market",
+      "image": "https://prcdn.freetls.fastly.net/release_image/103834/50/103834-50-b7a83f9e65b9ddc00765bc79037b75f0-1494x1120.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-30",
+      "genre": "operation",
+      "title": "TAOKE ENERGY、第一号ファンドの愛知県田原市六連町2MW高圧蓄電所が需給調整市場で運用開始",
+      "subtitle": "合同会社ジャパンパワーストレージⅠ（PP6）のGK-TKスキーム案件が11月12日から需給調整市場で運用",
+      "sourceName": "TAOKE ENERGY株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000050.000103834.html",
+      "topics": [
+        {
+          "theme": "蓄電所ファンドの運用実績",
+          "conclusion": "外部資金を活用する第一号ファンドで市場運用実績が積み上がる",
+          "detail": "TAOKE ENERGYは2026年11月30日、第一号ファンド（PP6）である合同会社ジャパンパワーストレージⅠを通じて開発した愛知県田原市六連町の2MW高圧蓄電所が、11月12日から需給調整市場で運用を開始したと発表。GK-TKスキームによる蓄電所ファンド事業の一環で、今後も外部資金を活用して全国で開発と市場参入を進め、投資家・事業パートナーとの連携を深めるとしている。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_nipponchikudenchi_ouchi_karatsu_receiving",
+      "image": "https://prcdn.freetls.fastly.net/release_image/161802/128/161802-128-687eba0579db6eef0cc770fdc83892d8-424x318.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-30",
+      "genre": "operation",
+      "title": "日本蓄電池、佐賀県唐津市「NC相知町長部田蓄電所」（1,983kW/8,146kWh）が受電開始",
+      "subtitle": "ダイヘン製システム（CATL電池）を採用、施工はクラフティア、11月27日に受電開始",
+      "sourceName": "日本蓄電池株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000128.000161802.html",
+      "topics": [
+        {
+          "theme": "九州エリアの新規蓄電所",
+          "conclusion": "NCシリーズの九州案件が受電を開始し、JEPX・需給調整市場・容量市場での運用へ",
+          "detail": "日本蓄電池は2026年11月30日、佐賀県唐津市に建設した系統用蓄電施設「NC相知町長部田蓄電所」（定格出力1,983kW・容量8,146kWh）が11月27日に受電を開始したと発表。蓄電池システムはダイヘン製（蓄電池セルはCATL）、設計・施工はクラフティア。JEPX、需給調整市場、容量市場に対応し、災害時の地域防災拠点としての機能も備えるとしている。"
+        }
+      ]
+    },
     {
       "id": "n20261127_tso3_jcstar_takuso_yakkan_application",
       "image": "https://bessnews.jp/technology/standard/4635302405001/img/thumbnail.jpg",
