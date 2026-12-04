@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-12-01",
+  "collectedAt": "2026-12-04",
   "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,208 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261203_hexa_bibai_kumamoto_aurora",
+      "date": "2026-12-03",
+      "genre": "capital",
+      "title": "ヘキサ・エネルギーサービス、北海道美唄市・熊本市の系統用蓄電池2件（計90MW）で三菱UFJ銀行のプロジェクト・ファイナンス初回融資 ─ オーロラが経済性分析を支援",
+      "subtitle": "2件はハニカム3合同会社（美唄市）とハニカム11合同会社（熊本市）で、2023年度の長期脱炭素電源オークション落札案件",
+      "sourceName": "PR TIMES（Aurora Energy Research）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000011.000167879.html",
+      "topics": [
+        {
+          "theme": "融資実行と経済性分析",
+          "conclusion": "ヘキサ・エネルギーサービスの系統用蓄電池2件（合計送電端容量90MW）で、三菱UFJ銀行とのプロジェクト・ファイナンス契約に基づく初回融資が実行された。",
+          "detail": "対象は北海道美唄市（ハニカム3合同会社）と熊本県熊本市（ハニカム11合同会社）の2案件で、いずれも2023年度の長期脱炭素電源オークションで落札された。オーロラ・エナジー・リサーチは2案件の事業収益の分析と最適運用のシミュレーション等を実施した。ヘキサはI Squared Capitalグループの一員。"
+        }
+      ]
+    },
+    {
+      "id": "n20261203_nc_ibigawa_tanigumi_ikeda",
+      "image": "https://prcdn.freetls.fastly.net/release_image/161802/133/161802-133-4f1f3f10432f74219216021c8c74acc4-850x636.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-03",
+      "genre": "operation",
+      "title": "日本蓄電池・リミックスポイント、岐阜県揖斐郡「NC揖斐川町谷汲名札蓄電所」（1,988kW/8,146kWh）が受電開始",
+      "subtitle": "12月1日に受電開始、同じ揖斐郡の「NC池田町八幡蓄電所」（同規模）も同日に受電を開始",
+      "sourceName": "PR TIMES（日本蓄電池）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000133.000161802.html",
+      "topics": [
+        {
+          "theme": "受電開始の内容",
+          "conclusion": "日本蓄電池は、リミックスポイントと共同で組成したファンドで開発する「NC揖斐川町谷汲名札蓄電所」の受電を2026年12月1日に開始した。",
+          "detail": "定格出力1,988kW・容量8,146kWhで、TMEIC製PCSとCATL製蓄電池を採用し、設計・施工はワイ・ジャスト。同日には同じ岐阜県揖斐郡で「NC池田町八幡蓄電所」（1,988kW・8,146kWh、設計・施工はカンドー）も受電を開始した。需給調整市場・JEPX・容量市場での運用を想定している。"
+        }
+      ]
+    },
+    {
+      "id": "n20261203_scix_hokkaido_primary_reserve_snow",
+      "image": "https://prcdn.freetls.fastly.net/release_image/195288/24/195288-24-00d37e982f61ce1527500f9baf3cf0a3-2112x974.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-03",
+      "genre": "policy",
+      "title": "大雪予報の12月3日、北海道の一次調整力の応札が10月以降で最少に ─ 価格は3.42円から6.00円へ上昇（サイエンスエックス集計）",
+      "subtitle": "複合商品は48コマ中47コマで応札が募集量に不足し、価格は2.71円から5.54円に上昇",
+      "sourceName": "PR TIMES（サイエンスエックス）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000024.000195288.html",
+      "topics": [
+        {
+          "theme": "北海道エリアの需給調整市場の動き",
+          "conclusion": "2026年12月3日の北海道の一次調整力は応札が10月1日以降で最少となり、価格は前日の3.42円から6.00円に上昇した（EPRX速報値の集計）。",
+          "detail": "二次調整力①は3.29円から6.09円、複合商品は2.71円から5.54円に上がり、複合商品の不足コマは前日の35から47に増えた。北海道は2026年度に揚水を契約で確保しておらず、必要量の全部を市場で調達している。当日は広域予備率が小さい見込みと2日前に公表されていた。夜10時以降は応札が戻り価格も低下した。"
+        }
+      ]
+    },
+    {
+      "id": "n20261203_scix_jcstar_189",
+      "image": "https://prcdn.freetls.fastly.net/release_image/195288/5/195288-5-5282653c81e61835323ffe20d15654d3-1900x1070.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-03",
+      "genre": "policy",
+      "title": "太陽光・蓄電池まわりのJC-STAR適合ラベルは189件、うち系統用65件 ─ 10件が2027年5月に満了（サイエンスエックス集計）",
+      "subtitle": "IPA一覧の395件（11月12日更新）はすべて★1で★2以上は0件、蓄電・系統用のPCSは14件",
+      "sourceName": "PR TIMES（サイエンスエックス）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000005.000195288.html",
+      "topics": [
+        {
+          "theme": "JC-STAR取得状況の集計",
+          "conclusion": "IPAの適合ラベル取得製品リスト395件のうち、太陽光・蓄電池まわりは189件で、系統用（高圧・特別高圧・蓄電所向け）は65件だった。",
+          "detail": "残りは住宅用61件、産業用・判別できないもの63件。用途はIPAの一覧に欄がないため同社が分類した。2025年5月に取得した10件は、高圧・特別高圧の要件が始まる翌月の2027年5月6日〜27日に満了する。延長手続きの細則は11月15日時点で出ていない。低圧への要件適用は2027年10月1日から。"
+        }
+      ]
+    },
+    {
+      "id": "n20261203_renon_ecube200b_jcstar",
+      "image": "https://prcdn.freetls.fastly.net/release_image/185433/10/185433-10-c2bf416ec17b30c135e2fbdcd034dcda-1670x941.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-03",
+      "genre": "policy",
+      "title": "RENON POWER、低圧系統用蓄電池「ECube 200B」（200.7kWh）をJC-STAR★1適合ラベルの対象に追加",
+      "subtitle": "既存の「ECube 215B」の登録に型式追加され、同社の対象製品は低圧から高圧まで4モデル（3登録）に",
+      "sourceName": "PR TIMES（RENON POWER）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000010.000185433.html",
+      "topics": [
+        {
+          "theme": "JC-STAR★1の型式追加",
+          "conclusion": "RENON POWERの低圧系統用蓄電池「ECube 200B」が、JC-STAR★1適合ラベルの対象に加わった。",
+          "detail": "11月17日に取得を発表した「ECube 215B」と同一の登録番号に掲載された。追加の対象は蓄電池本体のみで、組み合わせる49.9kWの外付けPCSやEMS、蓄電システム全体の適合を示すものではない。低圧は2027年10月以降の契約申込み受付分から、対象機器に★1取得製品の使用が求められる予定。"
+        }
+      ]
+    },
+    {
+      "id": "n20261202_bluefield_kagoshima_bank",
+      "image": "https://prcdn.freetls.fastly.net/release_image/174524/52/174524-52-f887af938db96d2f59536680ec83f1a8-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-02",
+      "genre": "capital",
+      "title": "Bluefield Energy、鹿児島銀行とビジネスマッチング契約で提携 ─ 発電事業者へアグリゲーションを紹介",
+      "subtitle": "鹿児島銀行の取引先の太陽光発電事業者を中心にFIP転換支援等を提供、今後は蓄電池の併設も視野",
+      "sourceName": "PR TIMES（Bluefield Energy）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000052.000174524.html",
+      "topics": [
+        {
+          "theme": "提携の内容",
+          "conclusion": "系統用蓄電所のアグリゲーションも手がけるBluefield Energyが、鹿児島銀行とビジネスマッチング契約による提携を開始した。",
+          "detail": "鹿児島銀行の取引先である太陽光発電事業者を中心に、アグリゲーションサービスやFIP転換支援を含む運用支援を紹介する。九州では出力制御が頻発しており、代表コメントではFIP転換に加え蓄電池の併設も視野に入れるとしている。同社は2026年4月に福岡オフィスを開設している。"
+        }
+      ]
+    },
+    {
+      "id": "n20261202_occto_curtailment_review_tokyo",
+      "image": "https://bessnews.jp/market/proffessional/4635803001001/img/thumbnail.jpg",
+      "date": "2026-12-02",
+      "genre": "policy",
+      "title": "OCCTO、東京エリアの10月の再エネ出力抑制を「妥当」と検証 ─ 10月18日は計画最大134.0万kW、蓄電設備の充電は「対象設備無し」",
+      "subtitle": "東京は10月に2日、北海道は6日（最大45.9万kW）、九州は9月に7日（最大386.1万kW）、6エリアとも妥当と評価",
+      "sourceName": "BESS NEWS",
+      "sourceUrl": "https://bessnews.jp/market/proffessional/4635803001001/",
+      "topics": [
+        {
+          "theme": "出力抑制の検証と蓄電設備の扱い",
+          "conclusion": "OCCTOは2026年12月2日、6エリアの再エネ出力抑制の検証結果を公表し、いずれの指令も妥当と評価した。",
+          "detail": "検証項目には「需給バランス改善用の蓄電設備の充電」があり、北海道・東北・九州は制約分を除き最大限活用、東京・中国・四国は「対象設備無し」とされた。民間の系統用蓄電池がこの項目に数えられるかは検証資料からは確認できない。最大抑制量は計画時点の値で、実際に抑制した電力量ではない。"
+        }
+      ]
+    },
+    {
+      "id": "n20261201_ria_primary_offline_nov",
+      "image": "https://prcdn.freetls.fastly.net/release_image/193143/8/193143-8-fb37a9840556d1fb1fc0264510270076-2400x1260.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-01",
+      "genre": "policy",
+      "title": "需給調整市場の一次調整力（オフライン枠）、11月は全国2.80円で前月並み ─ 東京は約7割低下、関西は約3倍に上昇（RIA PARTNERS速報）",
+      "subtitle": "東京4.06円→1.19円、関西1.98円→5.96円、全国の約定率は63.6%で、8月の9.63円比では71%低下",
+      "sourceName": "PR TIMES（RIA PARTNERS）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000008.000193143.html",
+      "topics": [
+        {
+          "theme": "2026年11月の取引実績（速報）",
+          "conclusion": "一次調整力（オフライン枠）の2026年11月の加重平均約定単価は2.80円で、10月の2.69円からほぼ横ばいだった。",
+          "detail": "エリア別では東北が4.29円から1.97円に低下し、中国は1.65円から4.38円に上昇した。一次調整力全体では、中部〜九州の募集量が685MWから826MWに増えた一方で応札量は942MWから936MWとほぼ同じで、応札倍率は1.37倍から1.13倍に低下した。関西では揚水随契機の停止計画が募集量に反映されている。"
+        }
+      ]
+    },
+    {
+      "id": "n20261201_nc_chino_miyagawa",
+      "image": "https://prcdn.freetls.fastly.net/release_image/161802/129/161802-129-f409fbbf234e753ca9cf788f89ed68b0-850x636.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-01",
+      "genre": "operation",
+      "title": "日本蓄電池、長野県茅野市「NC茅野市宮川蓄電所」（1,983kW/8,146kWh）が受電開始",
+      "subtitle": "11月30日に受電開始、TMEIC製PCSとCATL製蓄電池を採用し、設計・施工はワイ・ジャスト",
+      "sourceName": "PR TIMES（日本蓄電池）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000129.000161802.html",
+      "topics": [
+        {
+          "theme": "受電開始の内容",
+          "conclusion": "日本蓄電池は、長野県茅野市の「NC茅野市宮川蓄電所」が2026年11月30日に受電を開始したと発表した。",
+          "detail": "定格出力1,983kW・容量8,146kWhで、需給調整市場・JEPX・容量市場での運用を想定する。災害時に地域の電力供給を支える防災拠点としての機能も備えるとしている。設計・施工はワイ・ジャストが担当した。"
+        }
+      ]
+    },
+    {
+      "id": "n20261130_taoke_nishimurayama_hiki",
+      "image": "https://prcdn.freetls.fastly.net/release_image/103834/49/103834-49-688ae1099fb155cfd5bb610504b397e8-785x589.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-30",
+      "genre": "operation",
+      "title": "TAOKE ENERGY、山形県西村山郡と埼玉県比企郡の系統用蓄電所（各2MW/8.14MWh）が連系完了",
+      "subtitle": "受電日はいずれも11月13日、今後はファンドの投資対象として運用しPOWER POOLがアグリゲーターを担う",
+      "sourceName": "PR TIMES（TAOKE ENERGY）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000049.000103834.html",
+      "topics": [
+        {
+          "theme": "連系完了の内容",
+          "conclusion": "TAOKE ENERGYは、自社開発を進めてきた山形県西村山郡と埼玉県比企郡の系統用蓄電所2拠点の連系完了を発表した。",
+          "detail": "いずれも定格出力2MW・定格容量8.14MWhで、受電日は2026年11月13日。埼玉県比企郡の案件はPP3号、山形県西村山郡の案件はPP4号に属し、ファンドの投資対象として運用する予定。電力市場でのアグリゲーター業務はグループ会社のPOWER POOLが担う。"
+        }
+      ]
+    },
+    {
+      "id": "n20261126_tess_kokuei_okayama",
+      "date": "2026-11-26",
+      "genre": "epc",
+      "title": "TESSグループ、コクエイから岡山市の系統用蓄電所（1,998kW/8,266kWh）の設置工事を受注",
+      "subtitle": "PowerX製蓄電池2,742kWh×3台を採用し、納入は2027年7月の予定、納入後はTESSがアグリゲーションも提供予定",
+      "sourceName": "PR TIMES（テスホールディングス）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000194.000143072.html",
+      "topics": [
+        {
+          "theme": "受注の内容",
+          "conclusion": "テスホールディングスの連結子会社テス・エンジニアリングが、コクエイから岡山県岡山市の系統用蓄電所の設置工事を受注した。",
+          "detail": "コクエイは地盤改良工事・不動産・土木工事等を展開する岡山市の会社で、本件の運用事業者となる。PCS出力は1,998kW、容量は8,266kWh（PowerX製2,742kWh×3台）。TESSグループは中期経営計画「TX2030」で、2030年に累積施工容量700MWを目標に掲げている。"
+        }
+      ]
+    },
+    {
+      "id": "n20261125_green_energy_togo",
+      "image": "https://prcdn.freetls.fastly.net/release_image/71823/49/71823-49-3d4b364bf2f0de331f7731fcf68409d3-1600x840.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-11-25",
+      "genre": "capital",
+      "title": "グリーンエナジー＆カンパニー、愛知県東郷町の系統用蓄電所（1,999kW/8,146.8kWh）の売買契約を締結 ─ 全国22府県で計41件・約320MWhに",
+      "subtitle": "100%子会社グリーンエナジー・プラスが中部地方に本店を置く企業に提供、2029年4月期までに累計1GWhの開発を目指す",
+      "sourceName": "PR TIMES（グリーンエナジー＆カンパニー）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000049.000071823.html",
+      "topics": [
+        {
+          "theme": "売買契約の内容",
+          "conclusion": "グリーンエナジー＆カンパニーの100%子会社グリーンエナジー・プラスが、愛知県愛知郡東郷町の系統用蓄電所の売買契約を締結した。",
+          "detail": "定格出力1,999kW・公称電力容量8,146.8kWhの蓄電所を、中部地方に本店を置く企業（社名非公表）に提供する。グループの系統用蓄電所は2026年11月10日時点で全国22府県に計41件（完成18件・受注済み23件）、合計約320MWh。同社は2023年に系統用蓄電所事業に着手した。"
+        }
+      ]
+    },
     {
       "id": "n20261130_occto_supply_plan_2027_battery_sheet",
       "image": "https://bessnews.jp/institutional/proffessional/4635603102001/img/thumbnail.jpg",
