@@ -9,7 +9,7 @@
 // 当該コマ自身は含まない）の平均値の差分。日境界をまたぐ場合は前日・翌日のコマを参照する。
 window.SPOT_DATA = {
   "targetDate": "2026-12-04",
-  "fetchedAt": "2026-12-04T07:50:42+09:00",
+  "fetchedAt": "2026-12-04T21:03:31+09:00",
   "sourceUrl": "https://www.jepx.jp/electricpower/market-data/spot/",
   "avgWindowLabel": "過去30日平均",
   "national": {
