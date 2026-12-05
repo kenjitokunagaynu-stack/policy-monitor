@@ -8,7 +8,7 @@
 window.EPRX_DATA = {
   "product": "一次調整力（複合市場）",
   "targetDate": "2026-12-05",
-  "fetchedAt": "2026-12-04",
+  "fetchedAt": "2026-12-05",
   "avgWindowLabel": "過去30日平均（2026/11/05〜2026/12/04）",
   "sourceUrl": "https://www.eprx.or.jp/information/results.php",
   "units": {
