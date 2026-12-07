@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-12-04",
+  "collectedAt": "2026-12-07",
   "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,57 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261204_occto_large_generation_storage_loan",
+      "image": "https://bessnews.jp/institutional/proffessional/4636003102001/img/thumbnail.jpg",
+      "date": "2026-12-04",
+      "genre": "policy",
+      "title": "OCCTO、大規模な発電・蓄電設備の整備資金を貸し付ける業務を新設 ─ 定款・業務規程の変更が12月4日に経産大臣認可",
+      "subtitle": "定款第5条に「認定大規模発電事業者」の発電・蓄電設備向け貸付け（十号）を新設、貸付総額の100分の4以上の純資産確保も規定（金利・審査基準・認定要件は未公表）",
+      "sourceName": "BESS NEWS（OCCTO公表資料の解説）",
+      "sourceUrl": "https://bessnews.jp/institutional/proffessional/4636003102001/",
+      "topics": [
+        {
+          "theme": "大規模蓄電所への公的貸付けの窓口",
+          "conclusion": "OCCTOの定款・業務規程に、認定大規模発電事業者の発電・蓄電設備の整備・更新資金を貸し付ける業務が加わり、2026年12月4日に経済産業大臣の認可を受けた。",
+          "detail": "定款は「発電等用電気工作物」を発電用と蓄電用の電気工作物と定義しており、新設の十号貸付けは定義上蓄電所も含む。基幹送変電設備向け貸付け（九号）も同時に新設。借入申請を受けOCCTOが条件を決め、事前に経産大臣へ通知する流れ。ただし金利・期間・審査基準や「認定大規模発電事業者」の認定要件は今回の規程類に書かれておらず、経産省側の資料待ち。"
+        }
+      ]
+    },
+    {
+      "id": "n20261204_scix_chugoku_pumped_hydro_fcr2",
+      "image": "https://prcdn.freetls.fastly.net/release_image/195288/23/195288-23-2d7ec7815913b2ba7d08cfe4132b5b2c-1424x1466.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-04",
+      "genre": "policy",
+      "title": "中国エリアの揚水停止計画で需給調整市場の募集量が増加 ─ 二次調整力①は12月1日から12MW→66MW（サイエンスエックス集計）",
+      "subtitle": "中国電力NWが随契で確保する揚水（約15万kW）の一部停止で控除量が縮小、複合商品も231MW→305MWに増加。12月8日〜11日頃は必要量118MWの全量を市場調達の計画",
+      "sourceName": "PR TIMES（サイエンスエックス株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000023.000195288.html",
+      "topics": [
+        {
+          "theme": "揚水随契の停止と市場募集量",
+          "conclusion": "中国エリアでは12月1日から、二次調整力①の市場募集量が12MWから66MWに、複合商品が231MWから305MWに増えた（12月2日朝時点の集計）。",
+          "detail": "送配電会社は「必要量−市場外で確保した分」を市場で買うため、契約揚水が止まると蓄電池の応札機会が増える。中国電力NWの揚水（約15万kW、2027年3月末までの契約）は12月8日頃〜11日頃に停止予定で、その間は二次調整力①の必要量118MW全量を市場調達する計画。関西でも11月5日から揚水（47万kW）停止で二次①の募集量が48.6MW→228.6MWに増えている（2027年1月下旬まで）。"
+        }
+      ]
+    },
+    {
+      "id": "n20261203_tekoma_kyushu_cod_tokyogas",
+      "image": "https://prcdn.freetls.fastly.net/release_image/153068/7/153068-7-9e2624dad421106624e163a3a845a2df-1430x724.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-03",
+      "genre": "operation",
+      "title": "Tekoma Energy、九州エリアの高圧系統用蓄電池2件（長崎県・福岡県）が商業運転開始 ─ 東京ガスとアグリゲーション契約を締結",
+      "subtitle": "高圧2MW/8MWh×2件が12月3日にCOD、東京ガスがアグリゲーターとして長期運用。同社初のCOD案件で、北海道120MWh・東北408MWh・東京640MWhも開発中",
+      "sourceName": "PR TIMES（Tekoma Energy株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000007.000153068.html",
+      "topics": [
+        {
+          "theme": "初のCODと東京ガスへの運用委託",
+          "conclusion": "Tekoma Energyが九州エリアの高圧系統用蓄電池2件（各2MW/8MWh）で2026年12月3日に商業運転を開始し、JEPX等の電力市場での取引を始めた。",
+          "detail": "対象は長崎県1件・福岡県1件（市町村は非公表）。Tekoma Energyが開発・保有・維持管理を担い、東京ガスがアグリゲーターとして長期にわたり各電力市場で運用する。同社にとって初めてCODを達成したBESSプロジェクトで、ほかに北海道で120MWh、東北で408MWh、東京で640MWhの蓄電池プロジェクトを開発中としている。"
+        }
+      ]
+    },
     {
       "id": "n20261203_hexa_bibai_kumamoto_aurora",
       "date": "2026-12-03",
