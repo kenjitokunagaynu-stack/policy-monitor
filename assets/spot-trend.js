@@ -65,7 +65,7 @@ function stActiveData() {
 function stRange(seriesList, minT, maxT) {
   var mx = 0, mn = 0;
   seriesList.forEach(function (s) {
-    ["max", "min", "avg", "spread3h"].forEach(function (k) {
+    stKeys().forEach(function (k) {
       s[k].forEach(function (v) {
         if (v == null) return;
         if (v > mx) mx = v;
@@ -127,7 +127,7 @@ function buildSpotTrendSvg(dates, s, opts) {
   var bars = "";
   for (var b = 0; b < n; b++) {
     var sv = s.spread3h[b];
-    if (sv == null) continue;
+    if (sv == null || opts.mode === "price") continue;
     var yv = yAt(Math.max(sv, aMin));
     bars += '<rect x="' + (xAt(b) - barW / 2).toFixed(2) + '" y="' + Math.min(y0, yv).toFixed(2) + '" width="' + barW.toFixed(2) + '" height="' + Math.abs(y0 - yv).toFixed(2) + '" class="bar-st-spread" />';
   }
@@ -155,7 +155,7 @@ function buildSpotTrendSvg(dates, s, opts) {
     + '<line x1="' + mL + '" x2="' + (mL + plotW) + '" y1="' + (mT + plotH) + '" y2="' + (mT + plotH) + '" class="axis-baseline" />'
     + (aMin < 0 ? '<line x1="' + mL + '" x2="' + (mL + plotW) + '" y1="' + y0 + '" y2="' + y0 + '" class="axis-zero-line" />' : '')
     + bars
-    + line(s.min, "line-st-min") + line(s.avg, "line-st-avg") + line(s.max, "line-st-max")
+    + (opts.mode !== "spread" ? line(s.min, "line-st-min") + line(s.avg, "line-st-avg") + line(s.max, "line-st-max") : "")
     + '<g>' + yLabels + '</g><g>' + xLabels + '</g>'
     + (opts.hover ? '<g class="hover-cols">' + hover + '</g>' : '')
     + '</svg>';
@@ -170,7 +170,7 @@ function attachStTooltip(container, dates, s, tooltip) {
     col.addEventListener("mousemove", function (evt) {
       var idx = +col.getAttribute("data-idx");
       var rows = "";
-      stSeriesDef.forEach(function (d) {
+      stSeriesDef.filter(function (d) { return stKeys().indexOf(d.key) !== -1; }).forEach(function (d) {
         var v = s[d.key][idx];
         rows += stTtRow(d.color, d.label, v != null ? stFmt(v, 2) + " " + d.unit : "-");
       });
@@ -199,10 +199,10 @@ function stSummaryHtml(dates, s) {
     return '<div class="analysis-item"><span class="analysis-label">' + label + '</span><span class="analysis-val">' + val + '</span></div>';
   }
   return '<div class="chart-analysis"><div class="analysis-metrics">'
-    + item("平均価格", nAvg ? stFmt(sumAvg / nAvg, 2) + " 円/kWh" : "-")
-    + item("最高価格", mx != null ? stFmt(mx, 2) + " 円/kWh（" + mxD + "）" : "-")
-    + item("最低価格", mn != null ? stFmt(mn, 2) + " 円/kWh（" + mnD + "）" : "-")
-    + item("3時間値差（平均）", nSp ? stFmt(sumSp / nSp, 2) + " 円/kWh" : "-")
+    + (stSeriesMode !== "spread" ? item("平均価格", nAvg ? stFmt(sumAvg / nAvg, 2) + " 円/kWh" : "-") : "")
+    + (stSeriesMode !== "spread" ? item("最高価格", mx != null ? stFmt(mx, 2) + " 円/kWh（" + mxD + "）" : "-") : "")
+    + (stSeriesMode !== "spread" ? item("最低価格", mn != null ? stFmt(mn, 2) + " 円/kWh（" + mnD + "）" : "-") : "")
+    + (stSeriesMode !== "price" ? item("3時間値差（平均）", nSp ? stFmt(sumSp / nSp, 2) + " 円/kWh" : "-") : "")
     + '</div></div>';
 }
 
@@ -226,7 +226,7 @@ function renderSpotTrend() {
   var r = stRange([data.national], 4, 7);
   root.innerHTML = buildSpotTrendSvg(data.dates, data.national, {
     W: 1180, H: 380, marginL: 54, marginR: 20, marginT: 18, marginB: 30,
-    axisMin: r.axisMin, axisMax: r.axisMax, tickCount: r.ticks, monthStep: months, hover: true
+    axisMin: r.axisMin, axisMax: r.axisMax, tickCount: r.ticks, monthStep: months, mode: stSeriesMode, hover: true
   });
   var tooltip = document.getElementById("st-tooltip");
   attachStTooltip(root, data.dates, data.national, tooltip);
@@ -258,7 +258,7 @@ function renderSpotTrendAreas(data) {
     var box = document.getElementById("st-area-" + idx);
     box.innerHTML = buildSpotTrendSvg(data.dates, s, {
       W: 360, H: 170, marginL: 34, marginR: 8, marginT: 20, marginB: 22,
-      axisMin: stAreaScale.axisMin, axisMax: stAreaScale.axisMax, tickCount: stAreaScale.ticks,
+      axisMin: stAreaScale.axisMin, axisMax: stAreaScale.axisMax, tickCount: stAreaScale.ticks, mode: stSeriesMode,
       monthStep: months, title: a, hover: true
     });
     attachStTooltip(box, data.dates, s, tooltip);
@@ -275,7 +275,7 @@ function stEnlargeArea(idx) {
   var body = document.getElementById("st-modal-body");
   body.innerHTML = buildSpotTrendSvg(data.dates, s, {
     W: 980, H: 400, marginL: 54, marginR: 20, marginT: 24, marginB: 30,
-    axisMin: stAreaScale.axisMin, axisMax: stAreaScale.axisMax, tickCount: stAreaScale.ticks, monthStep: months,
+    axisMin: stAreaScale.axisMin, axisMax: stAreaScale.axisMax, tickCount: stAreaScale.ticks, monthStep: months, mode: stSeriesMode,
     title: a + "（エリアプライス）", hover: true
   }) + stSummaryHtml(data.dates, s);
   document.getElementById("st-modal-overlay").classList.add("open");
@@ -290,6 +290,25 @@ function stSetPeriod(mode) {
   stPeriodMode = mode;
   document.querySelectorAll(".period-toggle button").forEach(function (btn) {
     btn.classList.toggle("active", btn.getAttribute("data-period") === mode);
+  });
+  renderSpotTrend();
+}
+
+var stSeriesMode = "all";
+
+function stKeys() {
+  if (stSeriesMode === "price") return ["max", "min", "avg"];
+  if (stSeriesMode === "spread") return ["spread3h"];
+  return ["max", "min", "avg", "spread3h"];
+}
+
+function stSetMode(mode) {
+  stSeriesMode = mode;
+  document.querySelectorAll(".series-toggle button").forEach(function (btn) {
+    btn.classList.toggle("active", btn.getAttribute("data-mode") === mode);
+  });
+  document.querySelectorAll("[data-st]").forEach(function (el) {
+    el.style.display = (mode === "all" || el.getAttribute("data-st") === mode) ? "" : "none";
   });
   renderSpotTrend();
 }

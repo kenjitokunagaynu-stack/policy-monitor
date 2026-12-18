@@ -28,12 +28,17 @@
   <div class="chart-card" style="position:relative;">
     <div class="chart-toolbar">
       <div class="chart-legend">
-        <span class="legend-item"><span class="legend-swatch line" style="background:var(--series-3)"></span>最高価格（日次・赤線）</span>
-        <span class="legend-item"><span class="legend-swatch line" style="background:#2563c9"></span>最低価格（日次・青線）</span>
-        <span class="legend-item"><span class="legend-swatch line" style="background:var(--chart-ink)"></span>平均価格（日次・黒線）</span>
-        <span class="legend-item"><span class="legend-swatch" style="background:var(--series-2);opacity:.6"></span>3時間値差（日次・棒）</span>
+        <span class="legend-item" data-st="price"><span class="legend-swatch line" style="background:var(--series-3)"></span>最高価格（日次・赤線）</span>
+        <span class="legend-item" data-st="price"><span class="legend-swatch line" style="background:#2563c9"></span>最低価格（日次・青線）</span>
+        <span class="legend-item" data-st="price"><span class="legend-swatch line" style="background:var(--chart-ink)"></span>平均価格（日次・黒線）</span>
+        <span class="legend-item" data-st="spread"><span class="legend-swatch" style="background:var(--series-2);opacity:.6"></span>3時間値差（日次・棒）</span>
       </div>
       <div class="toolbar-controls">
+        <div class="series-toggle">
+          <button data-mode="all" class="active" onclick="stSetMode('all')">全部表示</button>
+          <button data-mode="price" onclick="stSetMode('price')">最高・最低・平均</button>
+          <button data-mode="spread" onclick="stSetMode('spread')">3時間値差のみ</button>
+        </div>
         <div class="period-toggle">
           <button data-period="long" class="active" onclick="stSetPeriod('long')">長期（2023年4月〜）</button>
           <button data-period="mid" onclick="stSetPeriod('mid')">中期（過去1年）</button>
