@@ -152,6 +152,7 @@ function rpChart(box, dates, layers, monthStep, minT, maxT, fixedRange) {
     out += '<line x1="' + xx + '" x2="' + xx + '" y1="' + (box.y + mT + ph) + '" y2="' + (box.y + mT + ph + 4) + '" stroke="#999" />';
     out += rpText(xx, box.y + box.h - 7, 15, dates[k].slice(0, 7), { anchor: "middle", fill: "#666" });
   }
+  if (r.own) out += rpText(box.x + box.w - 10, box.y + mT + 22, 17, "※このエリアのみ個別軸", { anchor: "end", bold: true, fill: "#d9433c" });
   return out;
 }
 
@@ -167,16 +168,21 @@ function rpBullets(x, y, w, items, size) {
 
 function rpBox(x, y, w, h, title, lines, size) {
   var out = '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="8" fill="#fff" stroke="' + RP_NAVY + '" stroke-width="2.5" />';
-  out += '<rect x="' + x + '" y="' + y + '" width="108" height="38" rx="8" fill="' + RP_NAVY + '" />';
-  out += '<rect x="' + (x + 90) + '" y="' + y + '" width="18" height="38" fill="' + RP_NAVY + '" />';
-  out += rpText(x + 54, y + 27, 22, title, { anchor: "middle", bold: true, fill: "#fff" });
-  var ty = y + 38 + size + 12, lh = size + 10, maxW = w - 36;
+  var tw = Math.round(rpTextWidth(title, 22, true)) + 40;
+  out += '<rect x="' + x + '" y="' + y + '" width="' + tw + '" height="38" rx="8" fill="' + RP_NAVY + '" />';
+  out += '<rect x="' + (x + tw - 18) + '" y="' + y + '" width="18" height="38" fill="' + RP_NAVY + '" />';
+  out += rpText(x + tw / 2, y + 27, 22, title, { anchor: "middle", bold: true, fill: "#fff" });
+  var ty = y + 38 + size + 14, lh = size + 11, maxW = w - 36;
   lines.forEach(function (ln) {
-    rpWrap(ln, maxW, size).forEach(function (seg, i) {
-      out += rpText(x + 18 + (i && /^[①②③④⑤]/.test(ln) ? size : 0), ty, size, seg);
+    var lab = ln.match(/^【[^】]*】/);
+    var indent = lab ? rpTextWidth(lab[0], size, true) : 0;
+    if (lab) out += rpText(x + 18, ty, size, lab[0], { bold: true, fill: RP_NAVY });
+    var body = lab ? ln.slice(lab[0].length) : ln;
+    rpWrap(body, maxW - indent, size).forEach(function (seg, i) {
+      out += rpText(x + 18 + indent, ty, size, seg);
       ty += lh;
     });
-    ty += 4;
+    ty += 6;
   });
   return out;
 }
@@ -213,26 +219,6 @@ function rpEprxStats(d) {
   };
 }
 
-function rpEprxText(S3) {
-  var L = S3[0], M = S3[1], S = S3[2];
-  function f2(v) { return rpFmt(v, 2); }
-  var l1 = "①平均落札価格は長期" + f2(L.avg) + "→中期" + f2(M.avg) + "→短期" + f2(S.avg) + "円/kW・30分（短期は中期比" + rpPctTxt(rpPct(S.avg, M.avg)) + "）。平均最高価格は" + f2(L.max) + "→" + f2(M.max) + "→" + f2(S.max) + "円。";
-  var l2 = "②平均募集量は" + rpFmt(L.boshu) + "→" + rpFmt(M.boshu) + "→" + rpFmt(S.boshu) + "MW、平均応札量は" + rpFmt(L.ouatsu) + "→" + rpFmt(M.ouatsu) + "→" + rpFmt(S.ouatsu) + "MW、平均充足率は" + rpFmt(L.fill, 1) + "→" + rpFmt(M.fill, 1) + "→" + rpFmt(S.fill, 1) + "%。";
-  var dFill = S.fill != null && M.fill != null ? S.fill - M.fill : null;
-  var l3 = "③短期は中期比で、募集量" + rpPctTxt(rpPct(S.boshu, M.boshu)) + "・応札量" + rpPctTxt(rpPct(S.ouatsu, M.ouatsu)) + "・平均単価" + rpPctTxt(rpPct(S.avg, M.avg)) + "・充足率" + (dFill == null ? "-" : (dFill >= 0 ? "+" : "") + rpFmt(dFill, 1) + "pt") + "。";
-  var pc = rpPct(S.avg, M.avg);
-  var trend = pc == null ? "判定不可" : pc <= -5 ? "下落基調" : pc >= 5 ? "上昇基調" : "横ばい";
-  var fillTxt = S.fill == null ? "-" : S.fill >= 150 ? "応札が募集量を大きく上回り供給余力は十分" : S.fill >= 100 ? "応札が募集量を上回り需給は充足" : "応札が募集量を下回り需給は逼迫";
-  var c1 = "直近3ヶ月の平均単価は中期比" + rpPctTxt(pc) + "で" + trend + "。充足率" + rpFmt(S.fill, 1) + "%（" + fillTxt + "）。";
-  var c2;
-  if (pc != null && pc <= -5 && dFill != null && dFill > 0) c2 = "応札増による競争激化で単価に下押し圧力。入札価格・量の戦略見直しが課題。";
-  else if (pc != null && pc >= 5 && dFill != null && dFill < 0) c2 = "需給が引き締まり単価は上昇。収益機会は拡大傾向。";
-  else if (pc != null && pc <= -5) c2 = "単価は低下しており、収益性への下押しに注意。";
-  else if (pc != null && pc >= 5) c2 = "単価は上昇しており、収益環境は改善傾向。";
-  else c2 = "単価・需給とも大きな変動はなく、現状水準で推移。";
-  return { analysis: [l1, l2, l3], conclusion: [c1, c2] };
-}
-
 function rpBuildEprx(area) {
   var ser = rpSeries("eprx", area);
   if (!ser) return null;
@@ -267,10 +253,8 @@ function rpBuildEprx(area) {
       ["平均価格", rpFmt(st.avg, 2) + " 円/kW・30分"]
     ], 23);
   });
-  var tx = rpEprxText(stats);
-  body += rpBox(40, 868, 1090, 290, "分析", tx.analysis, 22);
-  body += rpBox(1160, 868, 600, 290, "結論", tx.conclusion, 22);
-  body += rpText(40, 1186, 15, "出典: 電力需給調整力取引所（EPRX）取引結果（速報値）／一次調整力（複合市場）。価格は1日48コマの平均・最高を期間平均した値。充足率=平均応札量÷平均募集量。縦軸は価格が全レポート共通、数量は全国／エリア別でそれぞれ共通。", { fill: "#777" });
+  body += rpBox(40, 868, 1720, 290, "分析・結論", rpEprxText(stats, { dates: ser.raw.dates, s: ser.s }), 23);
+  body += rpText(40, 1186, 15, "出典: 電力需給調整力取引所（EPRX）取引結果（速報値）／一次調整力（複合市場）。価格は1日48コマの平均・最高を期間平均した値。充足率=平均応札量÷平均募集量。縦軸は全レポート共通（異常値のあるエリアのみ個別軸）。", { fill: "#777" });
   var last = ser.raw.dates[ser.raw.dates.length - 1];
   return {
     svg: rpFrame("需給調整市場（一次）約定結果レポート｜" + (area === "全国" ? "全国" : area), "対象日 " + rpSlashDate(last) + "　系統用蓄電池情報ターミナル", body),
@@ -282,22 +266,6 @@ function rpBuildEprx(area) {
 function rpJepxStats(d) {
   var hi = rpMean(d.s.max), lo = rpMean(d.s.min);
   return { avg: rpMean(d.s.avg), hi: hi, lo: lo, spread: rpMean(d.s.spread3h), range: hi != null && lo != null ? hi - lo : null };
-}
-
-function rpJepxText(S3) {
-  var L = S3[0], M = S3[1], S = S3[2];
-  function f2(v) { return rpFmt(v, 2); }
-  var l1 = "①平均価格は長期" + f2(L.avg) + "→中期" + f2(M.avg) + "→短期" + f2(S.avg) + "円/kWh（短期は中期比" + rpPctTxt(rpPct(S.avg, M.avg)) + "）。平均最高価格は" + f2(L.hi) + "→" + f2(M.hi) + "→" + f2(S.hi) + "円、平均最低価格は" + f2(L.lo) + "→" + f2(M.lo) + "→" + f2(S.lo) + "円。";
-  var l2 = "②3時間値差（平均）は長期" + f2(L.spread) + "→中期" + f2(M.spread) + "→短期" + f2(S.spread) + "円/kWh（短期は中期比" + rpPctTxt(rpPct(S.spread, M.spread)) + "）。";
-  var l3 = "③日内レンジ（平均最高−平均最低）は" + f2(L.range) + "→" + f2(M.range) + "→" + f2(S.range) + "円/kWh（短期は中期比" + rpPctTxt(rpPct(S.range, M.range)) + "）。";
-  var pc = rpPct(S.avg, M.avg), sc = rpPct(S.spread, M.spread);
-  var pTrend = pc == null ? "判定不可" : pc <= -5 ? "低下" : pc >= 5 ? "上昇" : "横ばい";
-  var sTrend = sc == null ? "判定不可" : sc <= -5 ? "縮小" : sc >= 5 ? "拡大" : "ほぼ横ばい";
-  var c1 = "直近3ヶ月の平均価格は中期比" + rpPctTxt(pc) + "（" + pTrend + "）、3時間値差は同" + rpPctTxt(sc) + "で" + sTrend + "。";
-  var c2 = sc != null && sc >= 5 ? "日内の価格差が広がり、充放電による価格差収益の機会は拡大傾向。"
-    : sc != null && sc <= -5 ? "日内の価格差が縮小し、価格差収益の機会は縮小傾向。"
-    : "日内の価格差は概ね横ばいで、価格差収益の機会は従来水準。";
-  return { analysis: [l1, l2, l3], conclusion: [c1, c2] };
 }
 
 function rpBuildJepx(area) {
@@ -321,7 +289,7 @@ function rpBuildJepx(area) {
       { type: "line", vals: d.s.min, color: "#2563c9", width: 1.8 },
       { type: "line", vals: d.s.avg, color: "#111", width: 1.8 },
       { type: "line", vals: d.s.max, color: "#d9433c", width: 1.8 }
-    ], step, 4, 7, rpJepxRange());
+    ], step, 4, 7, rpJepxRange(area));
     body += rpBullets(x, 685, colW, [
       ["平均価格", rpFmt(st.avg, 2) + " 円/kWh"],
       ["平均最高価格", rpFmt(st.hi, 2) + " 円/kWh"],
@@ -329,10 +297,8 @@ function rpBuildJepx(area) {
       ["3時間値差（平均）", rpFmt(st.spread, 2) + " 円/kWh"]
     ], 23);
   });
-  var tx = rpJepxText(stats);
-  body += rpBox(40, 868, 1090, 290, "分析", tx.analysis, 22);
-  body += rpBox(1160, 868, 600, 290, "結論", tx.conclusion, 22);
-  body += rpText(40, 1186, 15, "出典: 日本卸電力取引所（JEPX）スポット市場 約定価格。全国=システムプライス。各日48コマから最高・最低・平均を算出し期間平均。3時間値差=最高値・最低値コマ前後3コマ平均の差。縦軸は全レポート共通。", { fill: "#777" });
+  body += rpBox(40, 868, 1720, 290, "分析・結論", rpJepxText(stats, { dates: ser.raw.dates, s: ser.s }), 23);
+  body += rpText(40, 1186, 15, "出典: 日本卸電力取引所（JEPX）スポット市場 約定価格。全国=システムプライス。各日48コマから最高・最低・平均を算出し期間平均。3時間値差=最高値・最低値コマ前後3コマ平均の差。縦軸は全レポート共通（異常値のあるエリアのみ個別軸）。", { fill: "#777" });
   var last = ser.raw.dates[ser.raw.dates.length - 1];
   return {
     svg: rpFrame("電力卸売市場（スポット）価格レポート｜" + (area === "全国" ? "全国（システムプライス）" : area), "対象日 " + rpSlashDate(last) + "　系統用蓄電池情報ターミナル", body),
@@ -471,32 +437,139 @@ function rpInit() {
   rpRender();
 }
 
-/* ---------- unified y-axis ranges (comparable across areas and periods) ---------- */
-var rpRangeCache = {};
 
-function rpAllSeries(raw) {
-  var list = [raw.national];
-  (raw.areaOrder || []).forEach(function (a) { if (raw.areas[a]) list.push(raw.areas[a]); });
+/* ---------- unified y-axis (outlier series get their own axis) ---------- */
+var rpAxisCache = {};
+
+function rpArrMax(a) {
+  var m = 0;
+  for (var i = 0; i < a.length; i++) { if (a[i] != null && a[i] > m) m = a[i]; }
+  return m;
+}
+
+// entries: [{id, arrays}]. One shared axis for all entries, except series whose peak is
+// more than thr (default 1.5x; 2x for EPRX area volumes, which differ in size) the median peak get their own axis.
+function rpAxisFor(key, entries, minT, maxT, id, thr) {
+  if (!rpAxisCache[key]) {
+    var peaks = entries.map(function (e) { return Math.max.apply(null, e.arrays.map(rpArrMax)); });
+    var sorted = peaks.slice().sort(function (a, b) { return a - b; });
+    var med = sorted[Math.floor(sorted.length / 2)];
+    var plan = { own: {}, base: null };
+    var baseArrays = [];
+    entries.forEach(function (e, i) {
+      if (entries.length >= 4 && peaks[i] > med * (thr || 1.5)) {
+        var r = rpRange(e.arrays, minT, maxT);
+        r.own = true;
+        plan.own[e.id] = r;
+      } else {
+        e.arrays.forEach(function (a) { baseArrays.push(a); });
+      }
+    });
+    plan.base = rpRange(baseArrays, minT, maxT);
+    rpAxisCache[key] = plan;
+  }
+  return rpAxisCache[key].own[id] || rpAxisCache[key].base;
+}
+
+function rpAllEntries(raw, pick) {
+  var list = [{ id: "全国", arrays: pick(raw.national) }];
+  (raw.areaOrder || []).forEach(function (a) { if (raw.areas[a]) list.push({ id: a, arrays: pick(raw.areas[a]) }); });
   return list;
 }
 
-// EPRX: price axis shared by every report; volume axis shared by the 9 areas (national has its own,
-// since it is the sum of the areas). Ranges are taken over the full history, so all three periods match.
 function rpEprxRange(kind, area) {
-  var key = "eprx-" + kind + (kind === "vol" ? (area === "全国" ? "-nat" : "-area") : "");
-  if (rpRangeCache[key]) return rpRangeCache[key];
-  var raw = window.EPRX_TREND_DATA, arrays = [];
-  var list = kind === "price" ? rpAllSeries(raw) : area === "全国" ? [raw.national] : rpAllSeries(raw).slice(1);
-  list.forEach(function (s) {
-    if (kind === "price") { arrays.push(s.avgHeikin, s.maxSaikou); } else { arrays.push(s.avgBoshu, s.avgOuatsu); }
-  });
-  return (rpRangeCache[key] = rpRange(arrays, 3, 5));
+  var raw = window.EPRX_TREND_DATA;
+  if (kind === "price") return rpAxisFor("eprx-price", rpAllEntries(raw, function (s) { return [s.avgHeikin, s.maxSaikou]; }), 3, 5, area);
+  var vol = rpAllEntries(raw, function (s) { return [s.avgBoshu, s.avgOuatsu]; });
+  if (area === "全国") return rpAxisFor("eprx-vol-nat", vol.slice(0, 1), 3, 5, area);
+  return rpAxisFor("eprx-vol-area", vol.slice(1), 3, 5, area, 2.0);
 }
 
-// JEPX: one axis for national and all 9 areas, over the full history.
-function rpJepxRange() {
-  if (rpRangeCache.jepx) return rpRangeCache.jepx;
-  var arrays = [];
-  rpAllSeries(window.SPOT_TREND_DATA).forEach(function (s) { arrays.push(s.max, s.min, s.avg, s.spread3h); });
-  return (rpRangeCache.jepx = rpRange(arrays, 4, 7));
+function rpJepxRange(area) {
+  return rpAxisFor("jepx", rpAllEntries(window.SPOT_TREND_DATA, function (s) { return [s.max, s.min, s.avg, s.spread3h]; }), 4, 7, area);
+}
+
+/* ---------- merged analysis & conclusion text ---------- */
+function rpMonthly(dates, vals) {
+  var order = [], by = {};
+  for (var i = 0; i < dates.length; i++) {
+    if (vals[i] == null) continue;
+    var m = dates[i].slice(0, 7);
+    if (!by[m]) { by[m] = { s: 0, n: 0 }; order.push(m); }
+    by[m].s += vals[i]; by[m].n++;
+  }
+  return order.map(function (m) { return { m: m, avg: by[m].s / by[m].n }; });
+}
+function rpMonthJa(m) { return m.slice(0, 4) + "年" + (+m.slice(5, 7)) + "月"; }
+function rpPeak(mon) {
+  var b = mon[0];
+  mon.forEach(function (x) { if (x.avg > b.avg) b = x; });
+  return b;
+}
+// last 30 days vs the 60 days before it
+function rpRecent(vals) {
+  var n = vals.length;
+  return { r30: rpMean(vals.slice(Math.max(0, n - 30), n)), r60: rpMean(vals.slice(Math.max(0, n - 90), Math.max(0, n - 30))) };
+}
+function rpDir(v, up, down) { return v >= 0 ? up : down; }
+function rpSeason(m) {
+  if (m === 12 || m <= 2) return "冬季の暖房需要";
+  if (m >= 6 && m <= 9) return "夏季の冷房需要";
+  if (m >= 3 && m <= 5) return "春季の軽負荷期と太陽光出力の増加";
+  return "秋から冬への需要移行";
+}
+
+function rpEprxText(S3, full) {
+  var S = S3[2], M = S3[1];
+  function f2(v) { return rpFmt(v, 2); }
+  var dates = full.dates, s = full.s;
+  var mp = rpMonthly(dates, s.avgHeikin), mb = rpMonthly(dates, s.avgBoshu), mo = rpMonthly(dates, s.avgOuatsu);
+  var p0 = mp[0], pk = rpPeak(mp), b0 = mb[0].avg, o0 = mo[0].avg;
+  var f0 = b0 ? o0 / b0 * 100 : null;
+  var peakTxt = pk.m !== p0.m && pk.m !== mp[mp.length - 1].m ? rpMonthJa(pk.m) + "に" + f2(pk.avg) + "円でピークをつけ、" : "";
+  var pL = rpPct(S.avg, p0.avg), oL = rpPct(S.ouatsu, o0), bL = rpPct(S.boshu, b0);
+  var l1 = "【長期】平均落札価格は" + rpMonthJa(p0.m) + "の" + f2(p0.avg) + "円から" + peakTxt + "直近は" + f2(S.avg) + "円（期初比" + rpPctTxt(pL) + "）。募集量" + rpFmt(b0) + "→" + rpFmt(S.boshu) + "MW、応札量" + rpFmt(o0) + "→" + rpFmt(S.ouatsu) + "MW、充足率" + rpFmt(f0, 1) + "→" + rpFmt(S.fill, 1) + "%。";
+  var rp = rpRecent(s.avgHeikin), rb = rpRecent(s.avgBoshu), ro = rpRecent(s.avgOuatsu);
+  var pR = rpPct(rp.r30, rp.r60), bR = rpPct(rb.r30, rb.r60), oR = rpPct(ro.r30, ro.r60);
+  var l2 = "【足元】直近3ヶ月の平均落札価格は" + f2(S.avg) + "円（中期比" + rpPctTxt(rpPct(S.avg, M.avg)) + "）。直近30日は" + f2(rp.r30) + "円で、その前60日（" + f2(rp.r60) + "円）比" + rpPctTxt(pR) + "。募集量" + rpPctTxt(bR) + "・応札量" + rpPctTxt(oR) + "、充足率" + rpFmt(rb.r30 ? ro.r30 / rb.r30 * 100 : null, 1) + "%。";
+  // reference point for the cause analysis: the peak month when the peak is interior and the price has since fallen/risen >=10%, else the first month
+  var pkInterior = pk.m !== p0.m && pk.m !== mp[mp.length - 1].m && Math.abs(rpPct(S.avg, pk.avg)) >= 10;
+  var refM = pkInterior ? pk.m : p0.m, refName = rpMonthJa(refM) + (pkInterior ? "のピーク" : "");
+  function monAt(mon, m) { for (var i = 0; i < mon.length; i++) { if (mon[i].m === m) return mon[i].avg; } return null; }
+  var qP = rpPct(S.avg, monAt(mp, refM)), qO = rpPct(S.ouatsu, monAt(mo, refM)), qB = rpPct(S.boshu, monAt(mb, refM));
+  var rb0 = monAt(mb, refM), ro0 = monAt(mo, refM), qF = rb0 ? ro0 / rb0 * 100 : null;
+  var lc;
+  if (qP != null && qP <= -10) lc = qO != null && qO >= 20 ? "応札量の拡大（蓄電池など新規参入による供給増）で需給が緩み単価が下落" : qB != null && qB <= -20 ? "募集量の縮小で必要量が減り単価が下落" : "応札競争の激化で単価が下落";
+  else if (qP != null && qP >= 10) lc = S.fill != null && qF != null && S.fill > qF + 10 ? "応札超過が拡大する中でも単価が上昇しており、需給以外（商品要件・調達方式の見直し等）が背景" : qO != null && qO <= -10 ? "応札量の減少で需給が引き締まり単価が上昇" : qB != null && qB >= 20 ? "募集量の増加で単価が上昇" : "需給の引き締まりで単価が上昇";
+  else lc = "長期では単価・数量とも大きな構造変化は見られない";
+  if (qB != null && Math.abs(qB) >= 40) lc += "の可能性。募集量は" + refName + "比" + rpPctTxt(qB) + "と大幅に" + rpDir(qB, "拡大", "縮小") + "しており、制度・商品要件の見直し等の影響";
+  var rc;
+  if (pR != null && Math.abs(pR) >= 5) {
+    var why = oR != null && Math.abs(oR) >= 5 ? "応札量の" + rpDir(oR, "増加", "減少") : bR != null && Math.abs(bR) >= 5 ? "募集量の" + rpDir(bR, "増加", "減少") : "需給バランスの変化";
+    rc = "足元の" + rpDir(pR, "上昇", "下落") + "は" + why + "が背景の可能性";
+  } else rc = "足元は横ばいで変化は小さい";
+  return [l1, l2, "【考察】" + lc + "の可能性。" + rc + "。"];
+}
+
+function rpJepxText(S3, full) {
+  var S = S3[2], M = S3[1];
+  function f2(v) { return rpFmt(v, 2); }
+  var dates = full.dates, s = full.s;
+  var mp = rpMonthly(dates, s.avg), ms = rpMonthly(dates, s.spread3h);
+  var p0 = mp[0], pk = rpPeak(mp), s0 = ms[0].avg;
+  var peakTxt = pk.m !== p0.m && pk.m !== mp[mp.length - 1].m ? rpMonthJa(pk.m) + "に" + f2(pk.avg) + "円でピークをつけ、" : "";
+  var pL = rpPct(S.avg, p0.avg), sL = rpPct(S.spread, s0);
+  var l1 = "【長期】平均価格は" + rpMonthJa(p0.m) + "の" + f2(p0.avg) + "円から" + peakTxt + "直近は" + f2(S.avg) + "円（期初比" + rpPctTxt(pL) + "）。3時間値差は" + f2(s0) + "→" + f2(S.spread) + "円（期初比" + rpPctTxt(sL) + "）、平均最高価格は" + f2(S.hi) + "円。";
+  var rp = rpRecent(s.avg), rs = rpRecent(s.spread3h);
+  var pR = rpPct(rp.r30, rp.r60), sR = rpPct(rs.r30, rs.r60);
+  var l2 = "【足元】直近3ヶ月の平均価格は" + f2(S.avg) + "円（中期比" + rpPctTxt(rpPct(S.avg, M.avg)) + "）。直近30日は" + f2(rp.r30) + "円で、その前60日（" + f2(rp.r60) + "円）比" + rpPctTxt(pR) + "。3時間値差は直近30日" + f2(rs.r30) + "円（前60日比" + rpPctTxt(sR) + "）。";
+  var lastM = +dates[dates.length - 1].slice(5, 7), parts = [];
+  if (pL != null && pL >= 10) parts.push("長期の価格水準の切り上がりは燃料価格や需給逼迫が背景の可能性");
+  else if (pL != null && pL <= -10) parts.push("長期の水準低下は燃料価格の低下や再エネ増が背景の可能性");
+  if (pR != null && pR >= 5) parts.push("足元の上昇は" + rpSeason(lastM) + "による需要増の可能性");
+  else if (pR != null && pR <= -5) parts.push("足元の下落は需要期の後退や再エネ出力増の可能性");
+  if (sR != null && sR >= 10) parts.push("日内の価格差拡大は太陽光の昼間出力増と夕方の需要ピークが背景の可能性");
+  else if (sR != null && sR <= -10) parts.push("日内の価格差縮小は蓄電池等による平準化の可能性");
+  if (!parts.length) parts.push("価格・値差とも大きな変化はなく、需給・燃料価格に構造変化は見られない");
+  return [l1, l2, "【考察】" + parts.join("。") + "。"];
 }
