@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-12-08",
+  "collectedAt": "2026-12-18",
   "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,310 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261216_mlit_kaihatsu_kyoka_qa",
+      "companies": [],
+      "image": "https://bessnews.jp/regulations/standard/4637202203001/img/thumbnail.jpg",
+      "date": "2026-12-16",
+      "genre": "policy",
+      "title": "国交省、系統用蓄電池の開発許可Q&Aを自治体へ通知 ─ 安全性は開発許可で審査せず、市街化調整区域は自治体の審査基準で",
+      "subtitle": "12月16日付の技術的助言（国都計第137号）、Q1〜Q6で第一種特定工作物の該当性・発電事業要件・調整区域の扱いを整理",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/regulations/standard/4637202203001/",
+      "topics": [
+        {
+          "theme": "開発許可制度上の取扱い",
+          "conclusion": "国土交通省都市計画課長が2026年12月16日付で、系統用蓄電池の開発許可制度上の取扱いに関する質疑応答（Q1〜Q6）を技術的助言として自治体に通知した。開発許可の手続では蓄電池の技術基準適合性など安全性の確認までは求められないと示した。",
+          "detail": "電気事業の用に供する電気工作物に当たらず危険物を含有するものは第一種特定工作物に該当し得る一方、発電事業（発電等用電気工作物からの電力合計が1万kW超など）の要件を満たすと適用除外になり得る。市街化調整区域は「一般的には周辺の市街化を促進しない」としつつ自治体の審査基準に委ねる。経産省電力安全課・資源エネルギー庁電力基盤整備課と調整済み。"
+        }
+      ]
+    },
+    {
+      "id": "n20261215_occto_denngen_kaihatsu_doukou",
+      "companies": [],
+      "image": "https://bessnews.jp/technology/standard/4637102405001/img/thumbnail.jpg",
+      "date": "2026-12-15",
+      "genre": "policy",
+      "title": "OCCTO、電源等開発動向調査を開始 ─ 系統用蓄電池も対象、未届出の案件は2027年2月15日17時までに回答",
+      "subtitle": "次期マスタープラン（広域系統長期方針）の策定に向け、供給計画に載っていない50kW以上の企画・構想段階の案件を調査",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/technology/standard/4637102405001/",
+      "topics": [
+        {
+          "theme": "電源等開発動向調査の内容",
+          "conclusion": "OCCTOが調査期間2026年12月15日〜2027年2月15日で「電源等開発動向調査」を開始。供給計画で届け出ていない50kW以上の発電設備等（系統用蓄電池を含む、企画・構想段階も対象）の案件を、調査票（Excel）で回答する。",
+          "detail": "回答は次期マスタープラン（広域系統長期方針）の策定や広域連系系統整備の具体化に使われ、一般送配電事業者のローカル系統増強計画への活用も検討される。供給計画に載らない構想段階の蓄電所案件を将来の系統増強の前提に反映できる窓口。対象案件がなければ回答は不要。"
+        }
+      ]
+    },
+    {
+      "id": "n20261211_bunkatsu_settchi_taisaku_faq",
+      "companies": [],
+      "image": "https://bessnews.jp/institutional/proffessional/4636703102001/img/thumbnail.jpg",
+      "date": "2026-12-11",
+      "genre": "policy",
+      "title": "蓄電池の分割設置対策、新しいFAQ公表後の申込みから適用の案 ─ 太陽光の隣の蓄電池は例外から外す",
+      "subtitle": "次世代電力系統WG第14回（11/20）で、土地分割を使った回避への対応（5年遡り）と特段の理由5（異種設備）の見直し等を具体化",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/institutional/proffessional/4636703102001/",
+      "topics": [
+        {
+          "theme": "分割設置対策の見直し案",
+          "conclusion": "第13回（10月6日）で示された「土地分割を使った回避への対応（1年遡り→5年遡り）」「異種設備の例外（特段の理由5）から蓄電設備を外す」が、第14回で文言に具体化され、特段の理由4・6の見直しと追加資料の請求が加わった。新ルールは新しいFAQの公表後の申込みから適用する案。",
+          "detail": "太陽光の隣に別区画で蓄電池を置く形は従来、特段の理由5で分割設置を免れていたが、案が通れば同じ設置者・地権者のままでは分割設置と見られる側になる。これから申込む案件は、設置予定地と隣接地の登記簿（5年分）の確認や置き方の見直しが必要。資料によると系統用蓄電池は2026年9月末時点で連系済み169万kW、接続検討受付済み約2.22億kW、契約申込み受付済み約4,400万kW。"
+        }
+      ]
+    },
+    {
+      "id": "n20261211_ldes_takusou_tokubetsu_sochi",
+      "companies": [],
+      "image": "https://bessnews.jp/institutional/proffessional/4636703102002/img/thumbnail.jpg",
+      "date": "2026-12-11",
+      "genre": "policy",
+      "title": "LDES（長期エネルギー貯蔵）にも蓄電池と同じ託送料金の特別措置を当てる案 ─ 外部から足した熱・水素の増加分は課金",
+      "subtitle": "蓄電池・揚水に限られてきた託送料金の二重払い回避の特別措置を拡大、ロス率の決め方・省令の書き方の方向も提示",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/institutional/proffessional/4636703102002/",
+      "topics": [
+        {
+          "theme": "託送料金の特別措置の拡大案",
+          "conclusion": "蓄電池と揚水に限られてきた託送料金の特別措置（需要側はロス分のみ課金、発電側課金は従量料金を免除）を、系統から充電して系統へ戻すLDESにも当てる案が示された。外部から足した熱や水素で増えた分は課金対象とする。",
+          "detail": "案が通ればLDESも蓄電池と同様に託送料金の二重払いを避けられる。LDES事業者は、外部から足すエネルギー量と系統由来・外部由来の放電を分けて測る方法、ロス率の根拠を事業計画に織り込む必要がある。"
+        }
+      ]
+    },
+    {
+      "id": "n20261210_eprx_h1_2026_results",
+      "companies": [],
+      "image": "https://bessnews.jp/market/standard/4636602001001/img/thumbnail.jpg",
+      "date": "2026-12-10",
+      "genre": "policy",
+      "title": "EPRX、2026年度上期の取引実績を公表 ─ 蓄電池の落札単価は一次調整力で4月9.02円→9月5.16円に低下",
+      "subtitle": "一次調整力の不足率は上期21.9%（2025年度60.4%）に改善、9月1日実需給分から複合・一次・二次①の上限価格は15円→10円",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/market/standard/4636602001001/",
+      "topics": [
+        {
+          "theme": "上期実績と単価の低下",
+          "conclusion": "EPRXが2026年12月10日に「2026年度上期の取引実績」を公表。調達不足率は一次調整力21.9%（2025年度60.4%）、複合市場商品10.2%（同22.0%）に下がり、蓄電池の平均落札単価は一次で4月9.02円→9月5.16円、二次調整力①で9.54円→2.14円に低下した。",
+          "detail": "改善の理由として、前日取引化で応札が増えたこと、揚水発電機を用いたΔkW随意契約で募集量を段階的に減らしたことが挙げられている。2026年9月1日実需給分から複合・一次・二次①の上限価格が15.00円から10.00円に下がっており、アグリゲーター・投資家は9月以降の水準で単価の前提を引き直す必要がある。"
+        }
+      ]
+    },
+    {
+      "id": "n20261209_occto_bess_dual_application",
+      "companies": [],
+      "image": "https://bessnews.jp/institutional/standard/4636502102001/img/thumbnail.jpg",
+      "date": "2026-12-09",
+      "genre": "policy",
+      "title": "OCCTO、系統用蓄電池は発電側・需要側の契約申込みを同時に求める指針変更案を意見募集（2027年4月〜）",
+      "subtitle": "需要側（充電側）の契約申込み書類の提出を発電側の契約申込みの受付要件に、意見募集は2027年1月5日17時まで",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/institutional/standard/4636502102001/",
+      "topics": [
+        {
+          "theme": "系統用蓄電池の契約申込み受付要件",
+          "conclusion": "OCCTOが2026年12月9日、定款・業務規程・送配電等業務指針の変更案の意見募集を開始。系統用蓄電池について、需要側（充電側）の契約申込み書類の提出が、発電側の契約申込みの受付要件になる（2027年4月以降の申込みが対象）。",
+          "detail": "これまでは需要側の接続供給申込みが出されず手続きが止まり、対策工事が変わって採算に響く例があった。一括検討プロセスでは片方の不備で両方とも受け付けられない。開発事業者・EPCは受電側の契約電力・受電地点を発電側と同時に固める段取りが必要。変更案には容量市場（補完オークション・長期脱炭素電源オークションの他市場収益の還付）に関する規定追加なども含まれる。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_taoke_yokkaichi_2mw",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/103834/51/103834-51-7dedbf3ba346101c7c92dc6306829453-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-17",
+      "genre": "operation",
+      "title": "TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所が系統連系を完了",
+      "subtitle": "定格出力2MW・定格容量8.14MWh、2026年12月7日に連系、2027年春をめどにGK-TKスキームでの投資形態への移行を計画",
+      "sourceName": "PR TIMES（TAOKE ENERGY株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000051.000103834.html",
+      "topics": [
+        {
+          "theme": "系統連系完了の内容",
+          "conclusion": "TAOKE ENERGYが自社投資案件として開発してきた三重県四日市市生桑町の2MW蓄電所（8.14MWh）が2026年12月7日に系統連系を完了した。",
+          "detail": "設備導入（SI）・エネルギーマネジメント（EM）・市場運用（アグリゲーション）を同社が一体で担い、連系後の市場運用も引き続き担当する。2027年春をめどにGK-TKスキームを活用した投資形態への移行を計画しており、資金調達手段の多様化を図る。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_fps_fukugou_yakujou",
+      "companies": [],
+      "date": "2026-12-17",
+      "genre": "operation",
+      "title": "FPS、系統用蓄電池で需給調整市場の複合商品の約定が成立",
+      "subtitle": "一次・二次①・二次②・三次①のうち2つ以上を組み合わせた複合商品で約定、取引商品選択の幅を拡大",
+      "sourceName": "PR TIMES（株式会社FPS）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000010.000140000.html",
+      "topics": [
+        {
+          "theme": "複合商品の約定",
+          "conclusion": "FPSが運用する系統用蓄電池で、需給調整市場の複合商品（一次調整力、二次調整力①②、三次調整力①のうち2つ以上を組み合わせた商品）の約定が成立した。",
+          "detail": "約定価格が変化する中で収益を最大化するには取引する調整力商品の適切な選択が重要として、卸電力市場・需給調整市場・容量市場を組み合わせた運用高度化を進める。蓄電池アグリゲーション事業者の運用戦略を示す事例。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_storage_am_shimonoseki_fund",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/195132/4/195132-4-e5576ec0a72e7cbc9822e06ef6375217-1200x800.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-17",
+      "genre": "capital",
+      "title": "ストレージ・アセットマネジメント、蓄電所の「接続権」に投資するファンドの募集を開始（山口県下関市）",
+      "subtitle": "下関第二蓄電所（最大受電電力1,998kW）の接続権を取得・譲渡、募集総額1.28億円、想定年利36%（目標値・元本保証なし）",
+      "sourceName": "PR TIMES（株式会社ストレージ・アセットマネジメント）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000004.000195132.html",
+      "topics": [
+        {
+          "theme": "接続権投資ファンドの内容",
+          "conclusion": "中国電力NWから系統連系契約の承諾（2026年1月）を得て工事費負担金も支払済みの下関第二蓄電所の接続権を取得し、運用期間中に第三者へ譲渡して売却益を分配する私募ファンド「接続権利ファンド ― 下関第二蓄電所案件 ―」の募集が始まった。",
+          "detail": "募集総額1億2,800万円（1口100万円・128口）、運用期間は2027年2月から4か月、想定利回りは年率36%（税引前の目標値、元本保証なし）。系統接続枠が希少化する中、「接続権」自体が投資対象として売買される動きを示す。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_joa_low_voltage_500",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/80655/26/80655-26-163d8f024cf11ce7c48d21f8fecb2863-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-17",
+      "genre": "entry",
+      "title": "JOAホールディング、系統用低圧蓄電池の設置用地が累計約500件に",
+      "subtitle": "2026年6月に選定基準と事前調査窓口を公開して以降、用地確保を進め、機器選定・施工計画の具体化とアグリゲーター選定を並行",
+      "sourceName": "PR TIMES（株式会社JOAホールディング）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000026.000080655.html",
+      "topics": [
+        {
+          "theme": "低圧用地確保の進捗",
+          "conclusion": "JOAホールディングの系統用低圧蓄電池の設置用地が、累計契約・確保件数で約500件に達した。",
+          "detail": "確保した用地ごとに機器を選定し設備配置・施工計画を具体化。蓄電池メーカーと調達・保守条件を、アグリゲーターと稼働後の運用を確認しつつ、収益試算の前提や下振れ時の影響を案件ごとに整理して投資判断を支援するとしている。"
+        }
+      ]
+    },
+    {
+      "id": "n20261215_qenest_yorii",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/126341/35/126341-35-e20d7f4b44e627906f2ca4ec6b13d2fd-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-15",
+      "genre": "operation",
+      "title": "Q.ENESTホールディングス、埼玉県寄居町で2拠点目の系統用蓄電所の運用を開始",
+      "subtitle": "「Q.ENEST寄居高圧蓄電所」がJEPXでの充放電運用を開始、CATL製蓄電池・ダイヘン製PCS・ニシム電子工業製EMSを採用",
+      "sourceName": "PR TIMES（Q.ENESTホールディングス株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000035.000126341.html",
+      "topics": [
+        {
+          "theme": "2拠点目の運用開始",
+          "conclusion": "Q.ENESTホールディングスが2026年12月15日、埼玉県大里郡寄居町の「Q.ENEST寄居高圧蓄電所」の運用を開始した（1拠点目は栃木県佐野市、2026年5月に卸電力市場で運用開始、同10月に需給調整市場へ参入）。",
+          "detail": "1拠点目とは異なるメーカーの蓄電池・PCSを採用し、異なる設備構成に対応する運用ノウハウを蓄積して蓄電池アグリゲーションサービスの対応領域を広げる。当面はJEPXでの取引に基づく充放電運用を行う。"
+        }
+      ]
+    },
+    {
+      "id": "n20261215_energybank_2000",
+      "companies": [],
+      "date": "2026-12-15",
+      "genre": "entry",
+      "title": "エネルギーバンク、系統用低圧蓄電池の開発組成が2,000件を完了",
+      "subtitle": "標準構成（49.9kW/200kWh）換算で約100MW・400MWh相当、RENON POWER等のパートナーと用地開発・案件組成を推進",
+      "sourceName": "PR TIMES（エネルギーバンク株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000001.000196657.html",
+      "topics": [
+        {
+          "theme": "低圧案件組成の規模",
+          "conclusion": "エネルギーバンクが系統用低圧蓄電池の開発組成件数が2,000件に到達したと発表した。標準構成で合計出力約99.8MW・容量400MWh相当。",
+          "detail": "全国の土地オーナー・不動産事業者およびRENON POWER、ジュニアテックなどパートナー企業との連携で用地開発・案件組成を進めてきた。今後は組成済み案件の販売・流通と導入支援を加速する方針。"
+        }
+      ]
+    },
+    {
+      "id": "n20261211_sustainable_raptor_primary",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/96742/346/96742-346-e67c3d675ffa84b21754fe375d6d621b-1672x941.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-11",
+      "genre": "operation",
+      "title": "サステナブルHD、系統用蓄電池「Raptor」導入案件が需給調整市場の一次調整力の審査に合格",
+      "subtitle": "現在は一次調整力の提供に向けた運用開始の準備段階（審査合格・取引開始・運用開始は別の段階）",
+      "sourceName": "PR TIMES（サステナブルホールディングス株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000346.000096742.html",
+      "topics": [
+        {
+          "theme": "一次調整力の審査合格",
+          "conclusion": "サステナブルホールディングスの系統用蓄電池「Raptor」の導入案件が、需給調整市場の一次調整力に関する審査に合格した。",
+          "detail": "同社は審査合格・取引開始・運用開始を別段階として位置づけ、今回は審査合格の段階で、一次調整力提供に向けた運用準備に入っているとしている。"
+        }
+      ]
+    },
+    {
+      "id": "n20261211_bluefield_200mw",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/174524/56/174524-56-d1fa4db59e9b6f57a3c61a6624ba1994-1731x909.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-11",
+      "genre": "entry",
+      "title": "Bluefield Energyのアグリゲーションサービス、採用決定容量が200MWを突破",
+      "subtitle": "2026年6月の50MW、10月の150MWから拡大、半年で4倍（正式契約前の内示を含む）",
+      "sourceName": "PR TIMES（Bluefield Energy株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000056.000174524.html",
+      "topics": [
+        {
+          "theme": "アグリゲーション受託規模の拡大",
+          "conclusion": "Bluefield Energyが提供する太陽光・風力・系統用蓄電所向けアグリゲーションサービスの採用決定容量が2026年12月に200MWを突破した。",
+          "detail": "採用決定容量はアグリゲーション業務の受託と「BF Cloud アグリ」提供を通じて運用・管理する容量の合計（正式契約前の内示を含む）。2026年6月の50MWから約半年で4倍に拡大しており、蓄電池・再エネ運用の外部委託ニーズの高まりを示す。"
+        }
+      ]
+    },
+    {
+      "id": "n20261210_nuvve_taiNai_hiraki",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/163695/9/163695-9-23a0f982fbdf7eeb9a1e8c7e6f80963e-3900x2878.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-10",
+      "genre": "operation",
+      "title": "NUVVE JAPAN、新潟県胎内市の系統用蓄電所（1,999kW/9,158kWh）でJEPX運用を開始",
+      "subtitle": "テクノナガイソラーレの「胎内市平木田蓄電所」を12月9日から商用運用、需給調整市場・容量市場への参入を順次進める",
+      "sourceName": "PR TIMES（NUVVE JAPAN株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000009.000163695.html",
+      "topics": [
+        {
+          "theme": "JEPXでの商用運用開始",
+          "conclusion": "NUVVE JAPANがアグリゲーターとして、テクノナガイソラーレの新潟県胎内市の蓄電所（定格出力1,999kW・定格容量9,158kWh）で2026年12月9日からJEPX（スポット・時間前市場）での商用運用を始めた。",
+          "detail": "今後は需給調整市場・容量市場への参入を順次進め、価格予測AI「Astrea」で複数市場の同時最適化（マルチユース運用）を行う。2026年3月の前日・30分単位取引への移行や9月からの上限価格引き下げ（10円/ΔkW・30分）を踏まえ、単一市場依存を避ける運用を打ち出している。"
+        }
+      ]
+    },
+    {
+      "id": "n20261209_rs_saft_100mwh_x2",
+      "companies": ["RSアセットアドバイザーズ"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/154894/18/154894-18-20a1253bb9cd0fa8c9ef259a1c95609d-1327x423.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-09",
+      "genre": "epc",
+      "title": "RSアセットアドバイザーズ、Saftと系統用蓄電池システムの供給契約 ─ 東電管内の特別高圧2案件（各50MW/100MWh）",
+      "subtitle": "総容量3GWhのパイプラインの第1歩、JC-STAR準拠の「I-Flex」に20年間の長期サービス契約（LTSA）を付帯",
+      "sourceName": "PR TIMES（RSアセットアドバイザーズ株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000018.000154894.html",
+      "topics": [
+        {
+          "theme": "大型BESSの機器供給契約",
+          "conclusion": "RSアセットアドバイザーズが、仏Saftと東京電力管内の特別高圧系統用蓄電池2案件（各50MW/100MWh）の蓄電システム供給契約を締結した。全国で展開する総容量3GWhのプロジェクトパイプラインの第1歩と位置づけている。",
+          "detail": "Saftの「I-Flex」（日本市場の要件に対応したJC-STAR準拠のフルインテグレーション型）を採用し、20年間の長期サービス契約（LTSA）を付帯して長期の安定運用を目指す。"
+        }
+      ]
+    },
+    {
+      "id": "n20261209_bluebank_ownersfund_energy_1",
+      "companies": [],
+      "image": "https://prcdn.freetls.fastly.net/release_image/49194/43/49194-43-71331d6389092358945267e9d475930b-1920x1280.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-09",
+      "genre": "capital",
+      "title": "BlueBank、経営者向け蓄電池ファンド「OwnersFund Energy」第1号案件が運転開始（宮城県登米市）",
+      "subtitle": "1口100万円から出資可能、運転開始にあわせ12月9日に現地で竣工式を実施",
+      "sourceName": "PR TIMES（BlueBank株式会社）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000043.000049194.html",
+      "topics": [
+        {
+          "theme": "個人・経営者向け蓄電池ファンドの第1号案件",
+          "conclusion": "BlueBankの「OwnersFund」の新シリーズ「OwnersFund Energy」の第1号案件（宮城県登米市の系統用蓄電所）が組成され、運転を開始した。",
+          "detail": "系統用蓄電池を保有・運用し、電力市場で得た収益を出資者に分配する経営者向けファンドで、1口100万円から出資できる。これまで大手事業者・機関投資家中心だった系統用蓄電池投資の裾野が、経営者層に広がっていることを示す。"
+        }
+      ]
+    },
     {
       "id": "n20261207_pacifico_oita_green_project_bond",
       "date": "2026-12-07",
