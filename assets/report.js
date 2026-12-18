@@ -111,10 +111,10 @@ function rpLegend(x, y, items) {
 }
 
 // layers: [{type:"bar"|"line", vals, color, width}]
-function rpChart(box, dates, layers, monthStep, minT, maxT) {
+function rpChart(box, dates, layers, monthStep, minT, maxT, fixedRange) {
   var mL = 54, mR = 8, mT = 8, mB = 26;
   var pw = box.w - mL - mR, ph = box.h - mT - mB;
-  var r = rpRange(layers.map(function (l) { return l.vals; }), minT || 4, maxT || 6);
+  var r = fixedRange || rpRange(layers.map(function (l) { return l.vals; }), minT || 4, maxT || 6);
   var n = dates.length, slot = pw / Math.max(1, n - 1);
   function xAt(i) { return box.x + mL + i * slot; }
   function yAt(v) { return box.y + mT + ph - ((v - r.min) / ((r.max - r.min) || 1)) * ph; }
@@ -252,13 +252,13 @@ function rpBuildEprx(area) {
     body += rpChart({ x: x, y: 182, w: colW, h: 215 }, d.dates, [
       { type: "line", vals: d.s.avgHeikin, color: "#5aa9e6", width: 2.2 },
       { type: "line", vals: d.s.maxSaikou, color: "#d9433c", width: 2.2 }
-    ], step, 3, 5);
+    ], step, 3, 5, rpEprxRange("price", area));
     body += rpLegend(x + 4, 424, [{ color: "#8b93a1", label: "平均募集量" }, { color: "#5aa9e6", label: "平均応札量" }]);
     body += rpText(x + colW - 4, 424, 15, "MW", { anchor: "end", fill: "#666" });
     body += rpChart({ x: x, y: 434, w: colW, h: 215 }, d.dates, [
       { type: "line", vals: d.s.avgBoshu, color: "#8b93a1", width: 2.2 },
       { type: "line", vals: d.s.avgOuatsu, color: "#5aa9e6", width: 2.2 }
-    ], step, 3, 5);
+    ], step, 3, 5, rpEprxRange("vol", area));
     body += rpBullets(x, 690, colW, [
       ["平均募集量", rpFmt(st.boshu) + " MW"],
       ["平均応札量", rpFmt(st.ouatsu) + " MW"],
@@ -270,7 +270,7 @@ function rpBuildEprx(area) {
   var tx = rpEprxText(stats);
   body += rpBox(40, 868, 1090, 290, "分析", tx.analysis, 22);
   body += rpBox(1160, 868, 600, 290, "結論", tx.conclusion, 22);
-  body += rpText(40, 1186, 15, "出典: 電力需給調整力取引所（EPRX）取引結果（速報値）／一次調整力（複合市場）。価格は1日48コマの平均・最高を期間平均した値。充足率=平均応札量÷平均募集量。", { fill: "#777" });
+  body += rpText(40, 1186, 15, "出典: 電力需給調整力取引所（EPRX）取引結果（速報値）／一次調整力（複合市場）。価格は1日48コマの平均・最高を期間平均した値。充足率=平均応札量÷平均募集量。縦軸は価格が全レポート共通、数量は全国／エリア別でそれぞれ共通。", { fill: "#777" });
   var last = ser.raw.dates[ser.raw.dates.length - 1];
   return {
     svg: rpFrame("需給調整市場（一次）約定結果レポート｜" + (area === "全国" ? "全国" : area), "対象日 " + rpSlashDate(last) + "　系統用蓄電池情報ターミナル", body),
@@ -321,7 +321,7 @@ function rpBuildJepx(area) {
       { type: "line", vals: d.s.min, color: "#2563c9", width: 1.8 },
       { type: "line", vals: d.s.avg, color: "#111", width: 1.8 },
       { type: "line", vals: d.s.max, color: "#d9433c", width: 1.8 }
-    ], step, 4, 7);
+    ], step, 4, 7, rpJepxRange());
     body += rpBullets(x, 685, colW, [
       ["平均価格", rpFmt(st.avg, 2) + " 円/kWh"],
       ["平均最高価格", rpFmt(st.hi, 2) + " 円/kWh"],
@@ -332,7 +332,7 @@ function rpBuildJepx(area) {
   var tx = rpJepxText(stats);
   body += rpBox(40, 868, 1090, 290, "分析", tx.analysis, 22);
   body += rpBox(1160, 868, 600, 290, "結論", tx.conclusion, 22);
-  body += rpText(40, 1186, 15, "出典: 日本卸電力取引所（JEPX）スポット市場 約定価格。全国=システムプライス。各日48コマから最高・最低・平均を算出し期間平均。3時間値差=最高値・最低値コマ前後3コマ平均の差。", { fill: "#777" });
+  body += rpText(40, 1186, 15, "出典: 日本卸電力取引所（JEPX）スポット市場 約定価格。全国=システムプライス。各日48コマから最高・最低・平均を算出し期間平均。3時間値差=最高値・最低値コマ前後3コマ平均の差。縦軸は全レポート共通。", { fill: "#777" });
   var last = ser.raw.dates[ser.raw.dates.length - 1];
   return {
     svg: rpFrame("電力卸売市場（スポット）価格レポート｜" + (area === "全国" ? "全国（システムプライス）" : area), "対象日 " + rpSlashDate(last) + "　系統用蓄電池情報ターミナル", body),
@@ -469,4 +469,34 @@ function rpInit() {
     return '<button data-area="' + a + '" onclick="rpSetArea(\'' + a + '\')">' + a + '</button>';
   }).join("");
   rpRender();
+}
+
+/* ---------- unified y-axis ranges (comparable across areas and periods) ---------- */
+var rpRangeCache = {};
+
+function rpAllSeries(raw) {
+  var list = [raw.national];
+  (raw.areaOrder || []).forEach(function (a) { if (raw.areas[a]) list.push(raw.areas[a]); });
+  return list;
+}
+
+// EPRX: price axis shared by every report; volume axis shared by the 9 areas (national has its own,
+// since it is the sum of the areas). Ranges are taken over the full history, so all three periods match.
+function rpEprxRange(kind, area) {
+  var key = "eprx-" + kind + (kind === "vol" ? (area === "全国" ? "-nat" : "-area") : "");
+  if (rpRangeCache[key]) return rpRangeCache[key];
+  var raw = window.EPRX_TREND_DATA, arrays = [];
+  var list = kind === "price" ? rpAllSeries(raw) : area === "全国" ? [raw.national] : rpAllSeries(raw).slice(1);
+  list.forEach(function (s) {
+    if (kind === "price") { arrays.push(s.avgHeikin, s.maxSaikou); } else { arrays.push(s.avgBoshu, s.avgOuatsu); }
+  });
+  return (rpRangeCache[key] = rpRange(arrays, 3, 5));
+}
+
+// JEPX: one axis for national and all 9 areas, over the full history.
+function rpJepxRange() {
+  if (rpRangeCache.jepx) return rpRangeCache.jepx;
+  var arrays = [];
+  rpAllSeries(window.SPOT_TREND_DATA).forEach(function (s) { arrays.push(s.max, s.min, s.avg, s.spread3h); });
+  return (rpRangeCache.jepx = rpRange(arrays, 4, 7));
 }
