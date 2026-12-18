@@ -257,7 +257,7 @@ function trendSliceSeries(seriesObj, startIdx) {
 function trendGetActiveData() {
   var raw = window.EPRX_TREND_DATA;
   if (trendPeriodMode === "long") return raw;
-  var startIdx = trendCutoffIndex(raw.dates, 3);
+  var startIdx = trendCutoffIndex(raw.dates, trendPeriodMode === "mid" ? 12 : 3);
   var dates = raw.dates.slice(startIdx);
   var areas = {};
   raw.areaOrder.forEach(function (area) {

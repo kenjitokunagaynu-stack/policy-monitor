@@ -29,11 +29,11 @@ var stSeriesDef = [
 var stPeriodMode = "long";
 
 // first index within the last 12 months of the data
-function stMidStartIndex(dates) {
+function stStartIndex(dates, months) {
   if (!dates.length) return 0;
   var last = new Date(dates[dates.length - 1] + "T00:00:00");
   var cutoff = new Date(last);
-  cutoff.setFullYear(cutoff.getFullYear() - 1);
+  cutoff.setMonth(cutoff.getMonth() - months);
   var y = cutoff.getFullYear(), m = ("0" + (cutoff.getMonth() + 1)).slice(-2), d = ("0" + cutoff.getDate()).slice(-2);
   var cutoffStr = y + "-" + m + "-" + d;
   for (var i = 0; i < dates.length; i++) {
@@ -51,7 +51,7 @@ function stSlice(seriesObj, startIdx) {
 function stActiveData() {
   var raw = window.SPOT_TREND_DATA;
   if (stPeriodMode === "long") return raw;
-  var s = stMidStartIndex(raw.dates);
+  var s = stStartIndex(raw.dates, stPeriodMode === "mid" ? 12 : 3);
   var areas = {};
   raw.areaOrder.forEach(function (a) { if (raw.areas[a]) areas[a] = stSlice(raw.areas[a], s); });
   return {
@@ -188,20 +188,20 @@ function attachStTooltip(container, dates, s, tooltip) {
 
 // 表示期間内のサマリー（平均価格・最高/最低価格とその日・3時間値差の平均）
 function stSummaryHtml(dates, s) {
-  var sumAvg = 0, nAvg = 0, sumSp = 0, nSp = 0, mx = null, mxD = "", mn = null, mnD = "";
+  var sumAvg = 0, nAvg = 0, sumSp = 0, nSp = 0, sumMx = 0, nMx = 0, sumMn = 0, nMn = 0;
   for (var i = 0; i < dates.length; i++) {
     if (s.avg[i] != null) { sumAvg += s.avg[i]; nAvg++; }
     if (s.spread3h[i] != null) { sumSp += s.spread3h[i]; nSp++; }
-    if (s.max[i] != null && (mx == null || s.max[i] > mx)) { mx = s.max[i]; mxD = dates[i]; }
-    if (s.min[i] != null && (mn == null || s.min[i] < mn)) { mn = s.min[i]; mnD = dates[i]; }
+    if (s.max[i] != null) { sumMx += s.max[i]; nMx++; }
+    if (s.min[i] != null) { sumMn += s.min[i]; nMn++; }
   }
   function item(label, val) {
     return '<div class="analysis-item"><span class="analysis-label">' + label + '</span><span class="analysis-val">' + val + '</span></div>';
   }
   return '<div class="chart-analysis"><div class="analysis-metrics">'
     + (stSeriesMode !== "spread" ? item("平均価格", nAvg ? stFmt(sumAvg / nAvg, 2) + " 円/kWh" : "-") : "")
-    + (stSeriesMode !== "spread" ? item("最高価格", mx != null ? stFmt(mx, 2) + " 円/kWh（" + mxD + "）" : "-") : "")
-    + (stSeriesMode !== "spread" ? item("最低価格", mn != null ? stFmt(mn, 2) + " 円/kWh（" + mnD + "）" : "-") : "")
+    + (stSeriesMode !== "spread" ? item("平均最高価格", nMx ? stFmt(sumMx / nMx, 2) + " 円/kWh" : "-") : "")
+    + (stSeriesMode !== "spread" ? item("平均最低価格", nMn ? stFmt(sumMn / nMn, 2) + " 円/kWh" : "-") : "")
     + (stSeriesMode !== "price" ? item("3時間値差（平均）", nSp ? stFmt(sumSp / nSp, 2) + " 円/kWh" : "-") : "")
     + '</div></div>';
 }
@@ -216,7 +216,7 @@ function renderSpotTrend() {
     return;
   }
   var data = stActiveData();
-  var months = stPeriodMode === "long" ? 3 : 1;
+  var months = { long: 3, mid: 1, short: 1 }[stPeriodMode];
 
   var rangeEl = document.getElementById("st-range");
   if (rangeEl) rangeEl.textContent = stJaDate(data.startDate) + "〜" + stJaDate(data.endDate);
@@ -240,7 +240,7 @@ function renderSpotTrendAreas(data) {
   var list = [];
   data.areaOrder.forEach(function (a) { if (data.areas[a]) list.push(data.areas[a]); });
   stAreaScale = stRange(list, 3, 5);
-  var months = stPeriodMode === "long" ? 6 : 3;
+  var months = { long: 6, mid: 3, short: 1 }[stPeriodMode];
   var tooltip = document.getElementById("st-tooltip");
 
   grid.innerHTML = data.areaOrder.map(function (a, idx) {
@@ -271,7 +271,7 @@ function stEnlargeArea(idx) {
   var a = data.areaOrder[idx];
   var s = data.areas[a];
   if (!s) return;
-  var months = stPeriodMode === "long" ? 3 : 1;
+  var months = { long: 3, mid: 1, short: 1 }[stPeriodMode];
   var body = document.getElementById("st-modal-body");
   body.innerHTML = buildSpotTrendSvg(data.dates, s, {
     W: 980, H: 400, marginL: 54, marginR: 20, marginT: 24, marginB: 30,
