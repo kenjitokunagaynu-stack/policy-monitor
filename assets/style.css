@@ -1067,3 +1067,12 @@ table.players-table th:nth-child(6) {
 .chart-modal svg {
   display: block;
 }
+
+/* spot price trend (daily max / min / avg lines + 3-hour spread bars) */
+.line-st-max { stroke: var(--series-3); stroke-width: 1.4; }
+.line-st-min { stroke: #2563c9; stroke-width: 1.4; }
+.line-st-avg { stroke: var(--chart-ink); stroke-width: 1.4; }
+.bar-st-spread { fill: var(--series-2); opacity: 0.55; }
+@media (prefers-color-scheme: dark) {
+  .line-st-min { stroke: #6aa7ff; }
+}

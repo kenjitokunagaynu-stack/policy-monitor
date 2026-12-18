@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>系統用蓄電池情報ターミナル｜電力卸売市場（スポット）価格推移</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="site-band" href="news.html"><div class="site-band-inner">系統用蓄電池情報ターミナル</div></a>
+<div class="container wide">
+  <nav class="top-nav">
+    <a href="news.html">Ⅰ．業界ニュース</a>
+    <a href="index.html">Ⅱ．政策関連情報</a>
+    <a href="eprx.html">Ⅲ．需給調整市場約定結果（速報）</a>
+    <a href="eprx-trend.html">Ⅳ．需給調整市場約定結果（推移）</a>
+    <a href="spot.html">Ⅴ．電力卸売市場（スポット）価格</a>
+    <a href="spot-trend.html" class="active">Ⅵ．電力卸売市場（スポット）価格推移</a>
+    <a href="players.html">Ⅶ．投資プレイヤー</a>
+  </nav>
+  <header class="page-header">
+    <h1>電力卸売市場（スポット市場）価格推移</h1>
+    <div class="sub">
+      対象期間: <span id="st-range">-</span>　｜　取得: <span id="st-generated">-</span>
+    </div>
+  </header>
+
+  <div class="chart-card" style="position:relative;">
+    <div class="chart-toolbar">
+      <div class="chart-legend">
+        <span class="legend-item"><span class="legend-swatch line" style="background:var(--series-3)"></span>最高価格（日次・赤線）</span>
+        <span class="legend-item"><span class="legend-swatch line" style="background:#2563c9"></span>最低価格（日次・青線）</span>
+        <span class="legend-item"><span class="legend-swatch line" style="background:var(--chart-ink)"></span>平均価格（日次・黒線）</span>
+        <span class="legend-item"><span class="legend-swatch" style="background:var(--series-2);opacity:.6"></span>3時間値差（日次・棒）</span>
+      </div>
+      <div class="toolbar-controls">
+        <div class="period-toggle">
+          <button data-period="long" class="active" onclick="stSetPeriod('long')">長期（2023年4月〜）</button>
+          <button data-period="mid" onclick="stSetPeriod('mid')">中期（過去1年）</button>
+        </div>
+      </div>
+    </div>
+    <div class="chart-analysis-wrap" id="st-summary"></div>
+    <div class="chart-svg-wrap"><div id="st-main"></div></div>
+    <div class="chart-tooltip" id="st-tooltip"></div>
+
+    <div class="chart-note">
+      出典: 一般社団法人 日本卸電力取引所（JEPX）<a href="https://www.jepx.jp/electricpower/market-data/spot/" target="_blank" rel="noopener">スポット市場ページ</a>の約定価格CSV（2023年度〜）を1日1回取得して作成。全国=システムプライス。各日の値は48コマ（30分単位）から算出（最高価格=最大値、最低価格=最小値、平均価格=単純平均）。3時間値差は、その日の最高値コマ・最低値コマそれぞれの前後3コマ（計6コマ=3時間、当該コマ自身は含まない）平均値の差分で、日境界をまたぐ場合は前日・翌日のコマを参照します（最新日は翌日分が未確定のため、端のコマが少ない場合があります）。縦軸はいずれも円/kWh。3時間値差がわずかにマイナスの日は棒を表示していません（ツールチップには実数を表示）。
+    </div>
+  </div>
+
+  <div class="area-section">
+    <h2>エリア別推移（エリアプライス）</h2>
+    <div class="sub">9エリアとも同じ縦軸スケールで表示しています。各グラフにカーソルを合わせると日別の値、右上のボタンで拡大表示ができます。</div>
+    <div class="area-grid" id="st-area-grid"></div>
+  </div>
+</div>
+
+<div class="chart-modal-overlay" id="st-modal-overlay" onclick="if(event.target===this) stCloseModal()">
+  <div class="chart-modal">
+    <button class="chart-modal-close" onclick="stCloseModal()">✕</button>
+    <div id="st-modal-body"></div>
+  </div>
+</div>
+
+<script src="data/spot_trend_data.js"></script>
+<script src="assets/spot-trend.js"></script>
+<script>renderSpotTrend();</script>
+</body>
+</html>
