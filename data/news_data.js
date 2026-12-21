@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-12-18",
+  "collectedAt": "2026-12-21",
   "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,203 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261218_bluefield_starseeds_teikei",
+      "companies": ["Bluefield Energy", "スターシーズ"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/174524/57/174524-57-99d176704e74246692e14f1bd6272338-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-18",
+      "genre": "capital",
+      "title": "Bluefield Energy、系統用蓄電所の開発とGPUサーバー事業を手がけるスターシーズと業務提携の基本合意書を締結",
+      "subtitle": "第1フェーズでスターシーズ開発の高圧蓄電所をBluefieldが運用し「運用実績付きの資産」に、第2フェーズで「GPU併設蓄電池」を共同開発",
+      "sourceName": "Bluefield Energy株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000057.000174524.html",
+      "topics": [
+        {
+          "theme": "運用実績による蓄電所のバリューアップ",
+          "conclusion": "Bluefield Energyと東証スタンダード上場のスターシーズが、系統用蓄電池のバリューアップとGPU併設蓄電池の共同開発に関する業務提携の基本合意書を締結した。",
+          "detail": "スターシーズは2025年7月から2MW/8MWh級の高圧蓄電所案件を取得・売却しており、これまで計5件を引き渡し済み。Bluefieldがアグリゲーターとして運用データを蓄積し、売買時に収益力を実データで示せる資産にする。需給調整市場の価格下落で運用の差が収益を左右するとの認識が背景。個別案件の条件は今後協議。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_powerx_kinan_heisetsu_juchu",
+      "companies": ["パワーエックス", "ニシム電子工業", "昭電テックス", "キナン", "日鉄エンジニアリング"],
+      "date": "2026-12-17",
+      "genre": "epc",
+      "title": "パワーエックスら、キナンの大分県宇佐市・熊本県益城町の太陽光発電所に併設する蓄電システム（7,521kWh・5,014kWh）を受注",
+      "subtitle": "FIP移行に合わせ「Mega Power 2500」計5台とニシム電子工業製EMSを導入、施工は昭電テックスで2027年4月着工・2028年1月運用開始予定、運用は日鉄エンジニアリング",
+      "sourceName": "株式会社パワーエックス（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000289.000109041.html",
+      "topics": [
+        {
+          "theme": "FIP転換太陽光への蓄電池併設",
+          "conclusion": "パワーエックス・ニシム電子工業・昭電テックスが、キナンの「セフレイ安心院第1太陽光発電所」と「益城太陽光発電所」に併設する蓄電システムを受注した。",
+          "detail": "安心院第1は7,521kWh（出力1,997kW、Mega Power 2500×3台）、益城は5,014kWh（出力1,490kW、同×2台）。資源エネルギー庁の令和7年度補正「再エネ電源併設蓄電システム等導入支援事業」に採択。日鉄エンジニアリングが「Think EMXS」で運用計画・需給管理・充放電と電力取引の最適運用を受託した。"
+        }
+      ]
+    },
+    {
+      "id": "n20261217_taoke_jalco_otawara_50mw",
+      "companies": ["TAOKE ENERGY", "JALCOホールディングス"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/103834/52/103834-52-ceb29a7468033a90e82de63d9c9cff95-1006x566.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-17",
+      "genre": "capital",
+      "title": "JALCOホールディングス、TAOKE ENERGYの栃木県大田原市の特別高圧蓄電所（50MW/約211.66MWh）への出資参画で合意",
+      "subtitle": "最大出資割合70%を予定し2027年2月26日に出資契約・初回払込み、2028年12月の商用運転開始を目指す。高圧「PP6号」「PP7号」の匿名組合持分も一部譲受",
+      "sourceName": "TAOKE ENERGY株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000052.000103834.html",
+      "topics": [
+        {
+          "theme": "特別高圧蓄電所への出資",
+          "conclusion": "JALCOホールディングスとTAOKE ENERGYが12月16日、「大田原50MW特別高圧蓄電所」へのJALCOの出資参画について合意書を締結した。",
+          "detail": "約10,000㎡の敷地に出力50MW・容量約211.66MWhを開発し、東京電力PGの66kV系統に接続する計画（受電開始2028年10月予定）。TAOKEが開発と蓄電池システム提供を担う。同日、高圧蓄電所各6カ所（計約24MW/96MWh、全12カ所で受電済み）の「PP6号」「PP7号」の匿名組合持分も一部をJALCOに譲渡し、JALCOの出資割合はPP7号で51.47%となった。"
+        }
+      ]
+    },
+    {
+      "id": "n20261216_digitalgrid_morioka_juden",
+      "companies": ["デジタルグリッド"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/45726/79/45726-79-e93007e620605da5267cfb5a6e12f7a3-3900x2925.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-16",
+      "genre": "operation",
+      "title": "デジタルグリッド、子会社保有の岩手県盛岡市「盛岡市下田石羽根蓄電所」（1,990kW/8,231kWh）が受電開始",
+      "subtitle": "12月15日に系統接続・受電開始、グループで2027年7月末までにほか11件が受電予定で累計30MW超の見通し",
+      "sourceName": "デジタルグリッド株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000079.000045726.html",
+      "topics": [
+        {
+          "theme": "アグリゲーターの自社保有蓄電所",
+          "conclusion": "デジタルグリッドの子会社デジタルグリッドアセットマネジメントが保有する盛岡市の系統用蓄電所が12月15日に受電を開始し、商用運転に向けた準備に入った。",
+          "detail": "最大出力1,990kW、定格容量8,231kWh。アグリゲーション（運用受託）を本業とする同社が、自社グループでの蓄電所保有も進めている。2027年7月末までに本件を含め計12件が受電を開始する計画で、設備規模は累計30MWを超える見通し。"
+        }
+      ]
+    },
+    {
+      "id": "n20261216_soden_wakayama_kainan_unten",
+      "companies": ["操電", "マルエイコーポレーション"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/149386/25/149386-25-ae38ad47152b2e10c6cc7d890deea1b0-1600x900.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-16",
+      "genre": "operation",
+      "title": "操電、和歌山県海南市の系統用蓄電所「和歌山海南発電所」（約2,000kW/約8,000kWh）が運転開始",
+      "subtitle": "マルエイコーポレーション所有、12月15日に運転開始しJEPXで市場運用、今後は需給調整市場・容量市場にも参入予定",
+      "sourceName": "株式会社操電（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000025.000149386.html",
+      "topics": [
+        {
+          "theme": "事業企画からO&Mまでの一貫支援",
+          "conclusion": "操電が事業企画・アグリゲーション・O&Mを手がけるマルエイコーポレーション所有の海南市九品寺の蓄電所が、2026年12月15日に運転を開始した。",
+          "detail": "出力約2,000kW・容量約8,000kWh。操電が自社開発したVPPシステム、IoTゲートウェイ、ローカルEMSを導入。運転開始時はJEPXを通じた市場運用で、今後は需給調整市場・容量市場への参入も予定している。"
+        }
+      ]
+    },
+    {
+      "id": "n20261214_tess_2sites_nounyu",
+      "companies": ["テスホールディングス"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/143072/198/143072-198-c3f2b3aea8cf854ccf02e97a2667eaf7-1280x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-14",
+      "genre": "epc",
+      "title": "TESSグループ、国内の蓄電事業者向けに系統用蓄電所2件（各2,000kW/約8,100kWh）を納入",
+      "subtitle": "テス・エンジニアリングが10月に納入、累積受注容量414.0MWに対し累積施工容量は6.0MW、2030年に700MWを目標",
+      "sourceName": "テスホールディングス株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000198.000143072.html",
+      "topics": [
+        {
+          "theme": "EPCの施工実績",
+          "conclusion": "テスホールディングスの子会社テス・エンジニアリングが、社名非公表の国内蓄電事業者向けに系統用蓄電所2件（合計約16.3MWh）を納入した。",
+          "detail": "2件ともPCS出力2,000kW・容量約8,100kWhで納入時期は2026年10月、敷地は防音壁で囲っている。所在地は非公表。中期経営計画「TX2030」で2030年に累積施工容量700MWを掲げ、発表時点の累積施工容量6.0MW・累積受注容量414.0MWと、受注残の消化が今後の焦点。"
+        }
+      ]
+    },
+    {
+      "id": "n20261218_scix_sanji2_yoyu",
+      "companies": ["サイエンスエックス"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/195288/42/195288-42-6315b2a83c1a74ae6d6b7f1778b60f36-2400x1656.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-18",
+      "genre": "policy",
+      "title": "需給の余裕が小さい時間ほど三次調整力②の市場調達量は約6割少ない ─ 2026年3月14日〜8月は−61%、9〜11月は−56%（サイエンスエックス集計）",
+      "subtitle": "広域予備率10%未満見込みのコマを比較、12月6日〜12日の平均で余裕が小さいコマは北海道48（全コマ）、四国11",
+      "sourceName": "サイエンスエックス株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000042.000195288.html",
+      "topics": [
+        {
+          "theme": "需給ひっ迫時の調整力調達",
+          "conclusion": "EPRXの取引結果とOCCTOの翌々日広域予備率を突き合わせると、予備率10%未満と見込まれる時間帯は三次調整力②の市場調達量が約6割少なかった。",
+          "detail": "送配電会社のルールどおり、余裕が小さいときは市場外で確保する分が増え市場で買う量が減る構造。三次②は主に火力・揚水が売る商品で、蓄電池の多くは一次調整力の蓄電池向け枠に応札する。冬の節電要請局面でも調整力の市場調達が増えるとは限らない点を示すデータ。10月は速報値、11月は27日まで。"
+        }
+      ]
+    },
+    {
+      "id": "n20261218_jepx_fee_deposit_2027",
+      "companies": [],
+      "image": "https://bessnews.jp/market/standard/4637402001001/img/thumbnail.jpg",
+      "date": "2026-12-18",
+      "genre": "policy",
+      "title": "JEPX、2027年度から手数料を従量制に一本化 ─ 預託金は「買い約定量×3」の6段階に",
+      "subtitle": "年会費72万円、スポット0.002円/kWh・時間前0.003円/kWh（税抜）で定額制は廃止、充電で電気を買う蓄電池は買い約定量で預託金区分が決まる",
+      "sourceName": "bessnews",
+      "sourceUrl": "https://bessnews.jp/market/standard/4637402001001/",
+      "topics": [
+        {
+          "theme": "JEPXの費用体系見直し",
+          "conclusion": "日本卸電力取引所（JEPX）が2026年12月18日、2027年度からの年会費・売買手数料・預託金制度の見直し方針を公開した。",
+          "detail": "手数料はスポット0.002円/kWh・時間前0.003円/kWh（税抜）の従量制のみとなり定額制は廃止。必要預託金は、スポットと時間前の買い約定量合計の日量平均（売買の相殺なし）を3倍した値から6段階の表で決まる。充電のために電力を買う系統用蓄電池の運用者・アグリゲーターは、買い約定量で区分が決まるため資金計画への影響を確認する必要がある。"
+        }
+      ]
+    },
+    {
+      "id": "n20261210_powerx_banpu_aizuwakamatsu_nounyu",
+      "companies": ["パワーエックス", "バンプージャパン"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/109041/288/109041-288-d1b10137555aec6ddbf62364684a80d5-2048x1152.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-10",
+      "genre": "epc",
+      "title": "パワーエックス、バンプージャパン出資の福島県「会津若松蓄電所」に系統用蓄電システム40台（公称109.6MWh）を納入",
+      "subtitle": "「Mega Power 2700A」40台・PCS出力26MWの特別高圧蓄電所、系統接続を経て2027年度に運転開始予定",
+      "sourceName": "株式会社パワーエックス（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000288.000109041.html",
+      "topics": [
+        {
+          "theme": "国産蓄電システムの大型納入",
+          "conclusion": "パワーエックスが、会津若松バッテリー事業合同会社（バンプージャパン出資先）の特別高圧蓄電所向けに、系統用蓄電システム40台の納入・設置・検収を完了した。",
+          "detail": "「Mega Power 2700A」は20フィートコンテナ型のLFP電池で、1台あたり公称2,742kWh／定格2,468kWh、岡山県玉野市で生産。合計の公称容量109.6MWh、PCS出力26MW。電力系統への接続を経て2027年度に東北エリアで充放電を開始する予定。"
+        }
+      ]
+    },
+    {
+      "id": "n20261211_digitalgrid_300mw",
+      "companies": ["デジタルグリッド"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/45726/78/45726-78-89a0b959892e80b1f5250203012a0da8-1244x711.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-11",
+      "genre": "entry",
+      "title": "デジタルグリッド、系統用蓄電池の取扱量が300MWを突破",
+      "subtitle": "12月10日時点で300MW超、7月の150MW突破から約5カ月で倍増、メーカーを問わないアグリゲーションで拡大",
+      "sourceName": "デジタルグリッド株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000078.000045726.html",
+      "topics": [
+        {
+          "theme": "アグリゲーターの取扱規模拡大",
+          "conclusion": "デジタルグリッドの系統用蓄電池の取扱量（運用受託）が2026年12月10日時点で300MWを突破した。",
+          "detail": "2024年12月のアグリゲーションサービス開始から約2年での達成で、2026年7月の150MW突破から約5カ月で倍増した。複数の系統用蓄電池をまとめて制御・運用し、蓄電池設備のメーカーを限定しない点を特長に挙げる。同時期にBluefield Energyも採用決定容量200MW突破を発表しており、アグリゲーター間の規模競争が進む。"
+        }
+      ]
+    },
+    {
+      "id": "n20261208_tensor_fukushima_lv100",
+      "companies": ["Tensor Energy", "Univers", "novis", "ふくしまエナジー"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/96424/59/96424-59-35bf2c3878fb6a0612790f253c2be2cc-965x1286.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-08",
+      "genre": "entry",
+      "title": "Tensor Energy・Univers・novis・ふくしまエナジー、福島県内で低圧系統用蓄電所100カ所を共同展開 ─ 第1号が受電開始",
+      "subtitle": "合計4.95MW/21.7MWhの100カ所を2027年6月までに運用開始へ、第1号は12月1日に受電しTensor Energy初の運用案件",
+      "sourceName": "Tensor Energy株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000059.000096424.html",
+      "topics": [
+        {
+          "theme": "4社分業の低圧蓄電所モデル",
+          "conclusion": "4社が福島県内の低圧系統用蓄電所100カ所（合計出力4.95MW/容量21.7MWh）で協業し、第1号が2026年12月1日に受電を開始した。",
+          "detail": "novisが蓄電池・PCSの調達供給、ふくしまエナジーが用地確保から系統連系申請・施工までのEPC、UniversがローカルEMSとクラウド、Tensor Energyがアグリゲーターとして「Tensor Cloud」で需給調整市場（一次・三次・複合）とJEPXに入札・制御・精算を担う。ふくしまエナジーの既公表100カ所とは別の第2弾。"
+        }
+      ]
+    },
     {
       "id": "n20261216_mlit_kaihatsu_kyoka_qa",
       "companies": [],
