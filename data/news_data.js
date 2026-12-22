@@ -7,7 +7,7 @@
 // 2025年11月〜2026年6月分は、テーマ4「投資プレイヤー一覧」（players.html）の調査時に見つかった個別ニュースを統合したものです。
 // ジャンルは収集した実データから抽出した「候補」です。
 window.NEWS_DATA = {
-  "collectedAt": "2026-12-21",
+  "collectedAt": "2026-12-22",
   "periodLabel": "2025年11月〜2026年12月（試験収集、投資プレイヤー調査と統合、企業横断フォローアップ・蓄電池メーカー動向を追加調査）",
   "genres": [
     { "id": "all", "label": "すべて" },
@@ -18,6 +18,24 @@ window.NEWS_DATA = {
     { "id": "capital", "label": "資本・提携・M&A" }
   ],
   "items": [
+    {
+      "id": "n20261221_bluefield_kyushu_lv_renkei_kaito",
+      "companies": ["Bluefield Energy", "九州電力送配電"],
+      "image": "https://prcdn.freetls.fastly.net/release_image/174524/58/174524-58-cc6853089534a32cf9b5ec8d9a8aab7e-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "date": "2026-12-21",
+      "genre": "entry",
+      "title": "Bluefield Energy、自社開発の低圧系統用蓄電所で九州電力送配電から系統連系の回答を受領",
+      "subtitle": "九州エリアの自社低圧蓄電所で11月に工事費負担金の回答を受領、2027年春の運転開始を目指し、運開後は自社アグリゲーションで市場運用",
+      "sourceName": "Bluefield Energy株式会社（PR TIMES）",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000058.000174524.html",
+      "topics": [
+        {
+          "theme": "アグリゲーターが自社開発案件で低圧蓄電所の事業化へ",
+          "conclusion": "Bluefield Energyが九州エリアで自社開発する低圧系統用蓄電所について、九州電力送配電から系統連系申込みへの回答（工事費負担金の請求）を2026年11月に受領した。",
+          "detail": "今後は負担金の入金を経て連系工事と蓄電池設置を進め、2027年春の運転開始を目指す。運開後は同社のアグリゲーションサービスで市場運用する。2026年4月の制度改正で低圧蓄電池もアグリゲーター経由で需給調整市場に参加可能になり、低圧の契約申込みは8月末時点で約2,800件・約13万kW。申請代行の実務にも自社案件の知見を生かすとしている。"
+        }
+      ]
+    },
     {
       "id": "n20261218_bluefield_starseeds_teikei",
       "companies": ["Bluefield Energy", "スターシーズ"],
