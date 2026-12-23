@@ -8,8 +8,8 @@
 // spread3h（3時間値差）は当日の最高値コマ・最低値コマそれぞれの前後3コマ（計6コマ=3時間、
 // 当該コマ自身は含まない）の平均値の差分。日境界をまたぐ場合は前日・翌日のコマを参照する。
 window.SPOT_DATA = {
-  "targetDate": "2026-12-22",
-  "fetchedAt": "2026-12-22T13:52:29+09:00",
+  "targetDate": "2026-12-23",
+  "fetchedAt": "2026-12-23T13:01:02+09:00",
   "sourceUrl": "https://www.jepx.jp/electricpower/market-data/spot/",
   "avgWindowLabel": "過去30日平均",
   "national": {
@@ -18,302 +18,302 @@ window.SPOT_DATA = {
       {
         "block": 1,
         "label": "00:00~00:30",
-        "price": 24.47,
-        "priceAvg30d": 23.87
+        "price": 23.39,
+        "priceAvg30d": 23.71
       },
       {
         "block": 2,
         "label": "00:30~01:00",
-        "price": 24.11,
-        "priceAvg30d": 23.1
+        "price": 23.23,
+        "priceAvg30d": 22.91
       },
       {
         "block": 3,
         "label": "01:00~01:30",
-        "price": 24.07,
-        "priceAvg30d": 22.82
+        "price": 22.88,
+        "priceAvg30d": 22.62
       },
       {
         "block": 4,
         "label": "01:30~02:00",
-        "price": 24.0,
-        "priceAvg30d": 22.9
+        "price": 22.87,
+        "priceAvg30d": 22.71
       },
       {
         "block": 5,
         "label": "02:00~02:30",
-        "price": 24.13,
-        "priceAvg30d": 23.11
+        "price": 23.24,
+        "priceAvg30d": 22.92
       },
       {
         "block": 6,
         "label": "02:30~03:00",
-        "price": 25.0,
-        "priceAvg30d": 23.94
+        "price": 23.04,
+        "priceAvg30d": 23.71
       },
       {
         "block": 7,
         "label": "03:00~03:30",
-        "price": 25.93,
-        "priceAvg30d": 24.13
+        "price": 23.04,
+        "priceAvg30d": 23.92
       },
       {
         "block": 8,
         "label": "03:30~04:00",
-        "price": 25.98,
-        "priceAvg30d": 24.32
+        "price": 23.2,
+        "priceAvg30d": 24.16
       },
       {
         "block": 9,
         "label": "04:00~04:30",
-        "price": 25.93,
-        "priceAvg30d": 24.61
+        "price": 23.13,
+        "priceAvg30d": 24.46
       },
       {
         "block": 10,
         "label": "04:30~05:00",
-        "price": 25.42,
-        "priceAvg30d": 24.73
+        "price": 23.23,
+        "priceAvg30d": 24.55
       },
       {
         "block": 11,
         "label": "05:00~05:30",
-        "price": 25.93,
-        "priceAvg30d": 25.27
+        "price": 23.43,
+        "priceAvg30d": 25.07
       },
       {
         "block": 12,
         "label": "05:30~06:00",
-        "price": 26.64,
-        "priceAvg30d": 25.63
+        "price": 24.25,
+        "priceAvg30d": 25.44
       },
       {
         "block": 13,
         "label": "06:00~06:30",
-        "price": 27.31,
-        "priceAvg30d": 27.24
+        "price": 25.89,
+        "priceAvg30d": 27.07
       },
       {
         "block": 14,
         "label": "06:30~07:00",
-        "price": 33.71,
-        "priceAvg30d": 28.45
+        "price": 29.36,
+        "priceAvg30d": 28.47
       },
       {
         "block": 15,
         "label": "07:00~07:30",
-        "price": 37.76,
-        "priceAvg30d": 29.09
+        "price": 30.11,
+        "priceAvg30d": 29.28
       },
       {
         "block": 16,
         "label": "07:30~08:00",
-        "price": 37.46,
-        "priceAvg30d": 28.57
+        "price": 30.21,
+        "priceAvg30d": 28.89
       },
       {
         "block": 17,
         "label": "08:00~08:30",
-        "price": 33.0,
-        "priceAvg30d": 28.67
+        "price": 30.21,
+        "priceAvg30d": 28.87
       },
       {
         "block": 18,
         "label": "08:30~09:00",
-        "price": 30.1,
-        "priceAvg30d": 28.1
+        "price": 30.21,
+        "priceAvg30d": 28.41
       },
       {
         "block": 19,
         "label": "09:00~09:30",
-        "price": 27.01,
-        "priceAvg30d": 25.59
+        "price": 27.57,
+        "priceAvg30d": 26.08
       },
       {
         "block": 20,
         "label": "09:30~10:00",
-        "price": 23.72,
-        "priceAvg30d": 23.39
+        "price": 23.98,
+        "priceAvg30d": 23.85
       },
       {
         "block": 21,
         "label": "10:00~10:30",
-        "price": 21.78,
-        "priceAvg30d": 21.97
+        "price": 22.36,
+        "priceAvg30d": 22.36
       },
       {
         "block": 22,
         "label": "10:30~11:00",
-        "price": 21.13,
-        "priceAvg30d": 20.42
+        "price": 21.03,
+        "priceAvg30d": 20.82
       },
       {
         "block": 23,
         "label": "11:00~11:30",
-        "price": 20.0,
-        "priceAvg30d": 19.66
+        "price": 20.3,
+        "priceAvg30d": 20.02
       },
       {
         "block": 24,
         "label": "11:30~12:00",
-        "price": 17.97,
-        "priceAvg30d": 18.84
+        "price": 20.69,
+        "priceAvg30d": 19.1
       },
       {
         "block": 25,
         "label": "12:00~12:30",
-        "price": 11.55,
-        "priceAvg30d": 17.43
+        "price": 19.01,
+        "priceAvg30d": 17.51
       },
       {
         "block": 26,
         "label": "12:30~13:00",
-        "price": 11.55,
-        "priceAvg30d": 17.3
+        "price": 19.01,
+        "priceAvg30d": 17.35
       },
       {
         "block": 27,
         "label": "13:00~13:30",
-        "price": 19.24,
-        "priceAvg30d": 20.38
+        "price": 21.77,
+        "priceAvg30d": 20.69
       },
       {
         "block": 28,
         "label": "13:30~14:00",
-        "price": 20.87,
-        "priceAvg30d": 22.18
+        "price": 22.63,
+        "priceAvg30d": 22.5
       },
       {
         "block": 29,
         "label": "14:00~14:30",
-        "price": 21.84,
-        "priceAvg30d": 23.02
+        "price": 23.5,
+        "priceAvg30d": 23.24
       },
       {
         "block": 30,
         "label": "14:30~15:00",
-        "price": 23.35,
-        "priceAvg30d": 25.2
+        "price": 24.39,
+        "priceAvg30d": 25.17
       },
       {
         "block": 31,
         "label": "15:00~15:30",
-        "price": 25.16,
-        "priceAvg30d": 27.71
+        "price": 27.32,
+        "priceAvg30d": 27.66
       },
       {
         "block": 32,
         "label": "15:30~16:00",
-        "price": 30.01,
-        "priceAvg30d": 30.39
+        "price": 30.19,
+        "priceAvg30d": 30.44
       },
       {
         "block": 33,
         "label": "16:00~16:30",
-        "price": 37.89,
-        "priceAvg30d": 32.09
+        "price": 32.59,
+        "priceAvg30d": 32.21
       },
       {
         "block": 34,
         "label": "16:30~17:00",
-        "price": 38.0,
-        "priceAvg30d": 32.97
+        "price": 30.91,
+        "priceAvg30d": 32.93
       },
       {
         "block": 35,
         "label": "17:00~17:30",
-        "price": 34.5,
-        "priceAvg30d": 32.82
+        "price": 32.09,
+        "priceAvg30d": 32.64
       },
       {
         "block": 36,
         "label": "17:30~18:00",
-        "price": 33.5,
-        "priceAvg30d": 32.53
+        "price": 32.25,
+        "priceAvg30d": 32.25
       },
       {
         "block": 37,
         "label": "18:00~18:30",
-        "price": 33.9,
-        "priceAvg30d": 31.98
+        "price": 30.22,
+        "priceAvg30d": 31.81
       },
       {
         "block": 38,
         "label": "18:30~19:00",
-        "price": 30.2,
-        "priceAvg30d": 31.58
+        "price": 34.0,
+        "priceAvg30d": 31.29
       },
       {
         "block": 39,
         "label": "19:00~19:30",
-        "price": 30.11,
-        "priceAvg30d": 31.18
+        "price": 30.18,
+        "priceAvg30d": 30.88
       },
       {
         "block": 40,
         "label": "19:30~20:00",
-        "price": 30.11,
-        "priceAvg30d": 30.76
+        "price": 30.02,
+        "priceAvg30d": 30.46
       },
       {
         "block": 41,
         "label": "20:00~20:30",
-        "price": 30.22,
-        "priceAvg30d": 30.73
+        "price": 30.0,
+        "priceAvg30d": 30.43
       },
       {
         "block": 42,
         "label": "20:30~21:00",
-        "price": 30.11,
-        "priceAvg30d": 30.19
+        "price": 29.36,
+        "priceAvg30d": 29.9
       },
       {
         "block": 43,
         "label": "21:00~21:30",
-        "price": 29.98,
-        "priceAvg30d": 29.82
+        "price": 27.24,
+        "priceAvg30d": 29.48
       },
       {
         "block": 44,
         "label": "21:30~22:00",
-        "price": 30.1,
-        "priceAvg30d": 28.82
+        "price": 26.97,
+        "priceAvg30d": 28.52
       },
       {
         "block": 45,
         "label": "22:00~22:30",
-        "price": 29.97,
-        "priceAvg30d": 28.34
+        "price": 25.03,
+        "priceAvg30d": 28.07
       },
       {
         "block": 46,
         "label": "22:30~23:00",
-        "price": 26.19,
-        "priceAvg30d": 26.6
+        "price": 23.93,
+        "priceAvg30d": 26.37
       },
       {
         "block": 47,
         "label": "23:00~23:30",
-        "price": 26.98,
-        "priceAvg30d": 26.36
+        "price": 24.1,
+        "priceAvg30d": 26.16
       },
       {
         "block": 48,
         "label": "23:30~24:00",
-        "price": 24.34,
-        "priceAvg30d": 23.84
+        "price": 23.16,
+        "priceAvg30d": 23.63
       }
     ],
-    "avg": 26.92,
-    "max": 38.0,
-    "maxBlock": 34,
-    "min": 11.55,
+    "avg": 25.85,
+    "max": 34.0,
+    "maxBlock": 38,
+    "min": 19.01,
     "minBlock": 25,
-    "spread3h": 14.03,
-    "spreadLowAvg": 18.46,
-    "spreadHighAvg": 32.49,
-    "avg30d": 26.1,
-    "spread30dAvg": 14.09,
+    "spread3h": 9.89,
+    "spreadLowAvg": 20.91,
+    "spreadHighAvg": 30.79,
+    "avg30d": 26.06,
+    "spread30dAvg": 13.62,
     "historyDays": 30
   },
   "areaOrder": [
@@ -334,302 +334,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 25.71,
-          "priceAvg30d": 28.73
+          "price": 24.88,
+          "priceAvg30d": 28.6
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 22.94,
-          "priceAvg30d": 23.72
+          "price": 30.0,
+          "priceAvg30d": 23.48
         },
         {
           "block": 3,
           "label": "01:00~01:30",
-          "price": 22.94,
-          "priceAvg30d": 23.15
+          "price": 27.33,
+          "priceAvg30d": 22.93
         },
         {
           "block": 4,
           "label": "01:30~02:00",
-          "price": 28.17,
-          "priceAvg30d": 23.75
+          "price": 28.22,
+          "priceAvg30d": 23.71
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 27.98,
-          "priceAvg30d": 24.24
+          "price": 27.61,
+          "priceAvg30d": 24.19
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 26.79,
-          "priceAvg30d": 25.01
+          "price": 23.2,
+          "priceAvg30d": 24.92
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 26.79,
-          "priceAvg30d": 25.36
+          "price": 28.17,
+          "priceAvg30d": 25.28
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 26.63,
-          "priceAvg30d": 25.75
+          "price": 28.14,
+          "priceAvg30d": 25.65
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.61,
-          "priceAvg30d": 25.65
+          "price": 28.16,
+          "priceAvg30d": 25.55
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.27,
-          "priceAvg30d": 25.97
+          "price": 28.27,
+          "priceAvg30d": 25.87
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 26.01,
-          "priceAvg30d": 26.72
+          "price": 28.8,
+          "priceAvg30d": 26.59
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 26.62,
-          "priceAvg30d": 27.52
+          "price": 30.87,
+          "priceAvg30d": 27.38
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 26.61,
-          "priceAvg30d": 28.92
+          "price": 43.23,
+          "priceAvg30d": 28.71
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 38.24,
-          "priceAvg30d": 31.93
+          "price": 50.0,
+          "priceAvg30d": 32.09
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 38.0,
-          "priceAvg30d": 28.75
+          "price": 45.71,
+          "priceAvg30d": 28.99
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 36.5,
-          "priceAvg30d": 29.0
+          "price": 45.71,
+          "priceAvg30d": 29.33
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.0,
-          "priceAvg30d": 28.0
+          "price": 27.91,
+          "priceAvg30d": 28.13
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 23.21,
-          "priceAvg30d": 27.15
+          "price": 37.0,
+          "priceAvg30d": 27.35
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 23.07,
-          "priceAvg30d": 25.41
+          "price": 23.2,
+          "priceAvg30d": 25.8
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 23.21,
-          "priceAvg30d": 22.82
+          "price": 22.57,
+          "priceAvg30d": 23.22
         },
         {
           "block": 21,
           "label": "10:00~10:30",
           "price": 22.57,
-          "priceAvg30d": 21.55
+          "priceAvg30d": 21.95
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 17.97,
-          "priceAvg30d": 21.03
+          "price": 22.57,
+          "priceAvg30d": 21.31
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 17.97,
-          "priceAvg30d": 21.87
+          "price": 22.57,
+          "priceAvg30d": 22.15
         },
         {
           "block": 24,
           "label": "11:30~12:00",
           "price": 22.57,
-          "priceAvg30d": 20.59
+          "priceAvg30d": 21.03
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 14.55,
-          "priceAvg30d": 19.92
+          "price": 16.5,
+          "priceAvg30d": 20.08
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 17.41,
-          "priceAvg30d": 18.65
+          "price": 15.01,
+          "priceAvg30d": 18.91
         },
         {
           "block": 27,
           "label": "13:00~13:30",
           "price": 22.57,
-          "priceAvg30d": 23.16
+          "priceAvg30d": 23.56
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 22.94,
-          "priceAvg30d": 26.26
+          "price": 23.42,
+          "priceAvg30d": 26.62
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 23.77,
-          "priceAvg30d": 27.28
+          "price": 26.17,
+          "priceAvg30d": 27.22
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 25.0,
-          "priceAvg30d": 31.32
+          "price": 27.47,
+          "priceAvg30d": 31.3
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 27.98,
-          "priceAvg30d": 32.1
+          "price": 31.01,
+          "priceAvg30d": 32.11
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 39.78,
-          "priceAvg30d": 36.27
+          "price": 43.83,
+          "priceAvg30d": 36.59
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 39.78,
-          "priceAvg30d": 37.21
+          "price": 43.28,
+          "priceAvg30d": 37.33
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 39.78,
-          "priceAvg30d": 37.36
+          "price": 43.28,
+          "priceAvg30d": 37.34
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 39.5,
-          "priceAvg30d": 37.07
+          "price": 38.44,
+          "priceAvg30d": 37.08
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 35.0,
-          "priceAvg30d": 37.14
+          "price": 38.44,
+          "priceAvg30d": 36.97
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 38.0,
-          "priceAvg30d": 36.5
+          "price": 38.44,
+          "priceAvg30d": 36.47
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 41.88,
-          "priceAvg30d": 34.1
+          "price": 37.0,
+          "priceAvg30d": 34.21
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 35.0,
-          "priceAvg30d": 33.07
+          "price": 33.0,
+          "priceAvg30d": 32.94
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 30.11,
-          "priceAvg30d": 31.44
+          "price": 38.44,
+          "priceAvg30d": 31.14
         },
         {
           "block": 41,
           "label": "20:00~20:30",
           "price": 35.0,
-          "priceAvg30d": 31.54
+          "priceAvg30d": 31.41
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 29.98,
-          "priceAvg30d": 30.57
+          "price": 37.0,
+          "priceAvg30d": 30.27
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 27.6,
-          "priceAvg30d": 29.79
+          "price": 24.34,
+          "priceAvg30d": 29.58
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 43.7,
-          "priceAvg30d": 29.09
+          "price": 37.33,
+          "priceAvg30d": 29.34
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 43.85,
-          "priceAvg30d": 27.57
+          "price": 30.0,
+          "priceAvg30d": 28.05
         },
         {
           "block": 46,
           "label": "22:30~23:00",
-          "price": 39.1,
-          "priceAvg30d": 25.41
+          "price": 25.32,
+          "priceAvg30d": 25.76
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 39.1,
-          "priceAvg30d": 27.66
+          "price": 27.07,
+          "priceAvg30d": 28.02
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 39.1,
-          "priceAvg30d": 24.3
+          "price": 26.06,
+          "priceAvg30d": 24.74
         }
       ],
-      "avg": 29.66,
-      "max": 43.85,
-      "maxBlock": 45,
-      "min": 14.55,
-      "minBlock": 25,
-      "spread3h": 16.19,
-      "spreadLowAvg": 20.24,
-      "spreadHighAvg": 36.43,
-      "avg30d": 27.86,
-      "spread30dAvg": 14.37,
+      "avg": 30.79,
+      "max": 50.0,
+      "maxBlock": 14,
+      "min": 15.01,
+      "minBlock": 26,
+      "spread3h": 14.74,
+      "spreadLowAvg": 22.3,
+      "spreadHighAvg": 37.04,
+      "avg30d": 27.94,
+      "spread30dAvg": 14.07,
       "historyDays": 30
     },
     "東北": {
@@ -638,302 +638,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 25.71,
-          "priceAvg30d": 23.56
+          "price": 24.41,
+          "priceAvg30d": 23.43
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 22.94,
-          "priceAvg30d": 20.55
+          "price": 22.78,
+          "priceAvg30d": 20.31
         },
         {
           "block": 3,
           "label": "01:00~01:30",
-          "price": 22.94,
-          "priceAvg30d": 21.17
+          "price": 22.8,
+          "priceAvg30d": 20.95
         },
         {
           "block": 4,
           "label": "01:30~02:00",
-          "price": 27.98,
-          "priceAvg30d": 21.79
+          "price": 22.94,
+          "priceAvg30d": 21.74
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 27.98,
-          "priceAvg30d": 22.92
+          "price": 22.94,
+          "priceAvg30d": 22.88
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 26.79,
-          "priceAvg30d": 23.93
+          "price": 23.2,
+          "priceAvg30d": 23.85
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 26.79,
-          "priceAvg30d": 24.54
+          "price": 24.18,
+          "priceAvg30d": 24.45
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 26.63,
-          "priceAvg30d": 24.6
+          "price": 24.18,
+          "priceAvg30d": 24.51
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.61,
-          "priceAvg30d": 24.56
+          "price": 24.25,
+          "priceAvg30d": 24.47
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.27,
-          "priceAvg30d": 24.69
+          "price": 24.69,
+          "priceAvg30d": 24.59
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 26.01,
-          "priceAvg30d": 25.21
+          "price": 24.69,
+          "priceAvg30d": 25.08
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 26.62,
-          "priceAvg30d": 25.89
+          "price": 25.9,
+          "priceAvg30d": 25.75
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 26.61,
-          "priceAvg30d": 26.9
+          "price": 26.33,
+          "priceAvg30d": 26.69
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 38.24,
-          "priceAvg30d": 28.56
+          "price": 38.44,
+          "priceAvg30d": 28.72
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 38.0,
-          "priceAvg30d": 27.66
+          "price": 38.44,
+          "priceAvg30d": 27.89
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 36.5,
-          "priceAvg30d": 26.56
+          "price": 37.0,
+          "priceAvg30d": 26.89
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.0,
-          "priceAvg30d": 26.13
+          "price": 23.21,
+          "priceAvg30d": 26.26
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 23.21,
-          "priceAvg30d": 25.23
+          "price": 37.0,
+          "priceAvg30d": 25.43
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 23.07,
-          "priceAvg30d": 23.07
+          "price": 23.2,
+          "priceAvg30d": 23.45
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 23.21,
-          "priceAvg30d": 20.7
+          "price": 20.31,
+          "priceAvg30d": 21.1
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 22.57,
-          "priceAvg30d": 18.39
+          "price": 15.17,
+          "priceAvg30d": 18.8
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 17.97,
-          "priceAvg30d": 17.03
+          "price": 15.6,
+          "priceAvg30d": 17.32
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 17.97,
-          "priceAvg30d": 16.23
+          "price": 13.42,
+          "priceAvg30d": 16.53
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 17.97,
-          "priceAvg30d": 16.31
+          "price": 13.38,
+          "priceAvg30d": 16.68
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 14.55,
-          "priceAvg30d": 15.84
+          "price": 10.72,
+          "priceAvg30d": 16.02
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 15.48,
-          "priceAvg30d": 15.25
+          "price": 10.82,
+          "priceAvg30d": 15.56
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 20.31,
-          "priceAvg30d": 17.3
+          "price": 13.98,
+          "priceAvg30d": 17.81
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 22.94,
-          "priceAvg30d": 20.02
+          "price": 18.78,
+          "priceAvg30d": 20.55
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 23.77,
-          "priceAvg30d": 22.09
+          "price": 20.31,
+          "priceAvg30d": 22.57
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 25.0,
-          "priceAvg30d": 25.94
+          "price": 24.97,
+          "priceAvg30d": 26.16
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 27.98,
-          "priceAvg30d": 28.95
+          "price": 31.01,
+          "priceAvg30d": 28.96
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 39.78,
-          "priceAvg30d": 31.93
+          "price": 38.44,
+          "priceAvg30d": 32.25
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 39.78,
-          "priceAvg30d": 33.29
+          "price": 38.5,
+          "priceAvg30d": 33.42
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 39.78,
-          "priceAvg30d": 34.22
+          "price": 38.44,
+          "priceAvg30d": 34.21
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 39.5,
-          "priceAvg30d": 33.68
+          "price": 38.44,
+          "priceAvg30d": 33.69
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 35.0,
-          "priceAvg30d": 33.55
+          "price": 38.44,
+          "priceAvg30d": 33.37
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 38.0,
-          "priceAvg30d": 33.38
+          "price": 38.44,
+          "priceAvg30d": 33.35
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 33.9,
-          "priceAvg30d": 32.39
+          "price": 37.0,
+          "priceAvg30d": 32.24
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 35.0,
-          "priceAvg30d": 32.04
+          "price": 33.0,
+          "priceAvg30d": 31.9
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 30.11,
-          "priceAvg30d": 31.21
+          "price": 38.44,
+          "priceAvg30d": 30.91
         },
         {
           "block": 41,
           "label": "20:00~20:30",
           "price": 35.0,
-          "priceAvg30d": 31.1
+          "priceAvg30d": 30.97
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 29.98,
-          "priceAvg30d": 29.92
+          "price": 37.0,
+          "priceAvg30d": 29.62
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 27.6,
-          "priceAvg30d": 28.7
+          "price": 24.34,
+          "priceAvg30d": 28.49
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 31.9,
-          "priceAvg30d": 29.38
+          "price": 37.33,
+          "priceAvg30d": 29.24
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 26.63,
-          "priceAvg30d": 27.19
+          "price": 30.0,
+          "priceAvg30d": 27.09
         },
         {
           "block": 46,
           "label": "22:30~23:00",
-          "price": 22.94,
-          "priceAvg30d": 24.73
+          "price": 25.32,
+          "priceAvg30d": 24.55
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 27.31,
-          "priceAvg30d": 24.17
+          "price": 24.4,
+          "priceAvg30d": 24.14
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 26.0,
-          "priceAvg30d": 22.66
+          "price": 24.06,
+          "priceAvg30d": 22.67
         }
       ],
-      "avg": 27.85,
-      "max": 39.78,
-      "maxBlock": 32,
-      "min": 14.55,
+      "avg": 26.99,
+      "max": 38.5,
+      "maxBlock": 33,
+      "min": 10.72,
       "minBlock": 25,
-      "spread3h": 13.86,
-      "spreadLowAvg": 18.77,
-      "spreadHighAvg": 32.63,
-      "avg30d": 25.31,
-      "spread30dAvg": 16.61,
+      "spread3h": 20.63,
+      "spreadLowAvg": 14.33,
+      "spreadHighAvg": 34.96,
+      "avg30d": 25.36,
+      "spread30dAvg": 16.21,
       "historyDays": 30
     },
     "東京": {
@@ -942,302 +942,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 40.98,
-          "priceAvg30d": 25.85
+          "price": 24.41,
+          "priceAvg30d": 26.23
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 27.98,
-          "priceAvg30d": 25.67
+          "price": 25.03,
+          "priceAvg30d": 25.6
         },
         {
           "block": 3,
           "label": "01:00~01:30",
-          "price": 27.98,
-          "priceAvg30d": 25.41
+          "price": 25.15,
+          "priceAvg30d": 25.35
         },
         {
           "block": 4,
           "label": "01:30~02:00",
-          "price": 27.98,
-          "priceAvg30d": 25.21
+          "price": 24.67,
+          "priceAvg30d": 25.17
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 27.98,
-          "priceAvg30d": 25.2
+          "price": 24.25,
+          "priceAvg30d": 25.15
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 26.79,
-          "priceAvg30d": 25.25
+          "price": 24.25,
+          "priceAvg30d": 25.16
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 26.79,
-          "priceAvg30d": 25.35
+          "price": 24.18,
+          "priceAvg30d": 25.26
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 26.63,
-          "priceAvg30d": 25.34
+          "price": 24.18,
+          "priceAvg30d": 25.25
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.61,
-          "priceAvg30d": 25.45
+          "price": 24.25,
+          "priceAvg30d": 25.36
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.27,
-          "priceAvg30d": 25.62
+          "price": 24.69,
+          "priceAvg30d": 25.51
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 26.01,
-          "priceAvg30d": 26.0
+          "price": 24.69,
+          "priceAvg30d": 25.87
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 26.62,
-          "priceAvg30d": 26.79
+          "price": 25.9,
+          "priceAvg30d": 26.65
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 26.61,
-          "priceAvg30d": 28.36
+          "price": 26.33,
+          "priceAvg30d": 28.15
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 38.24,
-          "priceAvg30d": 30.1
+          "price": 38.44,
+          "priceAvg30d": 30.26
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 38.0,
-          "priceAvg30d": 31.28
+          "price": 38.44,
+          "priceAvg30d": 31.48
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 36.5,
-          "priceAvg30d": 31.56
+          "price": 38.44,
+          "priceAvg30d": 31.85
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 30.74
+          "price": 38.44,
+          "priceAvg30d": 30.85
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 30.0,
-          "priceAvg30d": 30.4
+          "price": 37.0,
+          "priceAvg30d": 30.71
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 27.3,
-          "priceAvg30d": 29.89
+          "price": 29.98,
+          "priceAvg30d": 30.13
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 24.78,
-          "priceAvg30d": 28.34
+          "price": 24.62,
+          "priceAvg30d": 28.8
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 23.12,
-          "priceAvg30d": 27.64
+          "price": 23.96,
+          "priceAvg30d": 28.04
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 22.8,
-          "priceAvg30d": 26.42
+          "price": 23.42,
+          "priceAvg30d": 26.85
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 22.7,
-          "priceAvg30d": 25.59
+          "price": 23.42,
+          "priceAvg30d": 26.04
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 22.7,
-          "priceAvg30d": 25.04
+          "price": 23.49,
+          "priceAvg30d": 25.45
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 22.53,
-          "priceAvg30d": 24.05
+          "price": 23.04,
+          "priceAvg30d": 24.47
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 22.66,
-          "priceAvg30d": 24.04
+          "price": 23.04,
+          "priceAvg30d": 24.38
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 23.05,
-          "priceAvg30d": 26.56
+          "price": 23.88,
+          "priceAvg30d": 26.91
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 23.06,
-          "priceAvg30d": 28.11
+          "price": 23.9,
+          "priceAvg30d": 28.27
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 23.77,
-          "priceAvg30d": 28.12
+          "price": 24.69,
+          "priceAvg30d": 28.07
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 25.0,
-          "priceAvg30d": 29.93
+          "price": 24.97,
+          "priceAvg30d": 29.86
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 27.98,
-          "priceAvg30d": 31.54
+          "price": 31.01,
+          "priceAvg30d": 31.56
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 39.78,
-          "priceAvg30d": 33.91
+          "price": 38.44,
+          "priceAvg30d": 34.23
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 39.78,
-          "priceAvg30d": 35.07
+          "price": 38.5,
+          "priceAvg30d": 35.2
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 39.78,
-          "priceAvg30d": 36.23
+          "price": 38.44,
+          "priceAvg30d": 36.22
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 39.5,
-          "priceAvg30d": 35.52
+          "price": 38.44,
+          "priceAvg30d": 35.54
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 35.0,
-          "priceAvg30d": 35.16
+          "price": 38.44,
+          "priceAvg30d": 34.99
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 38.0,
-          "priceAvg30d": 34.46
+          "price": 38.44,
+          "priceAvg30d": 34.43
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 33.9,
-          "priceAvg30d": 34.29
+          "price": 38.44,
+          "priceAvg30d": 34.13
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 35.0,
-          "priceAvg30d": 33.93
+          "price": 38.44,
+          "priceAvg30d": 33.8
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 30.11,
-          "priceAvg30d": 33.59
+          "price": 38.44,
+          "priceAvg30d": 33.29
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 35.0,
-          "priceAvg30d": 33.47
+          "price": 38.44,
+          "priceAvg30d": 33.33
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 29.98,
-          "priceAvg30d": 32.34
+          "price": 37.0,
+          "priceAvg30d": 32.04
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 27.6,
-          "priceAvg30d": 30.76
+          "price": 26.59,
+          "priceAvg30d": 30.34
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 31.9,
-          "priceAvg30d": 31.99
+          "price": 37.33,
+          "priceAvg30d": 31.72
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 29.97,
-          "priceAvg30d": 31.42
+          "price": 37.57,
+          "priceAvg30d": 31.12
         },
         {
           "block": 46,
           "label": "22:30~23:00",
-          "price": 27.32,
-          "priceAvg30d": 28.41
+          "price": 26.33,
+          "priceAvg30d": 28.18
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 27.31,
-          "priceAvg30d": 27.64
+          "price": 24.4,
+          "priceAvg30d": 27.43
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 26.0,
-          "priceAvg30d": 26.14
+          "price": 24.06,
+          "priceAvg30d": 25.94
         }
       ],
-      "avg": 29.49,
-      "max": 40.98,
-      "maxBlock": 1,
-      "min": 22.53,
+      "avg": 29.87,
+      "max": 38.5,
+      "maxBlock": 33,
+      "min": 23.04,
       "minBlock": 25,
-      "spread3h": 3.72,
-      "spreadLowAvg": 22.83,
-      "spreadHighAvg": 26.55,
-      "avg30d": 29.15,
-      "spread30dAvg": 12.25,
+      "spread3h": 11.43,
+      "spreadLowAvg": 23.53,
+      "spreadHighAvg": 34.96,
+      "avg30d": 29.18,
+      "spread30dAvg": 11.56,
       "historyDays": 30
     },
     "中部": {
@@ -1246,302 +1246,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 24.87,
-          "priceAvg30d": 25.3
+          "price": 24.36,
+          "priceAvg30d": 25.14
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 26.32,
-          "priceAvg30d": 25.47
+          "price": 25.01,
+          "priceAvg30d": 25.25
         },
         {
           "block": 3,
           "label": "01:00~01:30",
-          "price": 26.61,
-          "priceAvg30d": 25.56
+          "price": 24.45,
+          "priceAvg30d": 25.33
         },
         {
           "block": 4,
           "label": "01:30~02:00",
-          "price": 26.58,
-          "priceAvg30d": 25.49
+          "price": 23.92,
+          "priceAvg30d": 25.26
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 26.32,
-          "priceAvg30d": 25.77
+          "price": 24.25,
+          "priceAvg30d": 25.54
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 26.6,
-          "priceAvg30d": 26.08
+          "price": 24.25,
+          "priceAvg30d": 25.85
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 26.62,
-          "priceAvg30d": 26.45
+          "price": 24.18,
+          "priceAvg30d": 26.17
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 26.6,
-          "priceAvg30d": 26.55
+          "price": 24.18,
+          "priceAvg30d": 26.32
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.61,
-          "priceAvg30d": 26.61
+          "price": 23.92,
+          "priceAvg30d": 26.38
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.27,
-          "priceAvg30d": 26.7
+          "price": 24.45,
+          "priceAvg30d": 26.46
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 26.01,
-          "priceAvg30d": 26.91
+          "price": 24.69,
+          "priceAvg30d": 26.67
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 26.62,
-          "priceAvg30d": 27.06
+          "price": 24.99,
+          "priceAvg30d": 26.84
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 26.61,
-          "priceAvg30d": 28.28
+          "price": 26.31,
+          "priceAvg30d": 28.07
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 30.08,
-          "priceAvg30d": 29.73
+          "price": 27.3,
+          "priceAvg30d": 29.63
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 30.82
+          "price": 27.62,
+          "priceAvg30d": 30.75
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 30.81
+          "price": 29.36,
+          "priceAvg30d": 30.98
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 30.94
+          "price": 30.1,
+          "priceAvg30d": 31.04
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 30.0,
-          "priceAvg30d": 29.52
+          "price": 30.09,
+          "priceAvg30d": 29.82
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 27.3,
-          "priceAvg30d": 28.32
+          "price": 29.98,
+          "priceAvg30d": 28.56
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 24.78,
-          "priceAvg30d": 26.47
+          "price": 24.62,
+          "priceAvg30d": 26.93
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 23.12,
-          "priceAvg30d": 25.55
+          "price": 23.96,
+          "priceAvg30d": 25.95
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 22.8,
-          "priceAvg30d": 24.58
+          "price": 22.92,
+          "priceAvg30d": 25.01
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 21.61,
-          "priceAvg30d": 24.38
+          "price": 21.77,
+          "priceAvg30d": 24.78
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 21.67,
-          "priceAvg30d": 23.33
+          "price": 22.93,
+          "priceAvg30d": 23.7
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 21.21,
-          "priceAvg30d": 22.03
+          "price": 22.36,
+          "priceAvg30d": 22.4
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 21.29,
-          "priceAvg30d": 22.13
+          "price": 22.92,
+          "priceAvg30d": 22.42
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 21.61,
-          "priceAvg30d": 24.4
+          "price": 23.88,
+          "priceAvg30d": 24.7
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 22.83,
-          "priceAvg30d": 25.62
+          "price": 23.9,
+          "priceAvg30d": 25.94
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 23.77,
-          "priceAvg30d": 25.93
+          "price": 24.69,
+          "priceAvg30d": 25.91
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 25.0,
-          "priceAvg30d": 27.95
+          "price": 24.97,
+          "priceAvg30d": 27.9
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 27.98,
-          "priceAvg30d": 30.08
+          "price": 29.98,
+          "priceAvg30d": 30.1
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 30.1,
+          "price": 30.02,
           "priceAvg30d": 32.01
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 37.83,
-          "priceAvg30d": 33.99
+          "price": 30.0,
+          "priceAvg30d": 34.05
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 37.13,
+          "price": 30.09,
           "priceAvg30d": 34.21
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 30.17,
-          "priceAvg30d": 34.42
+          "price": 30.09,
+          "priceAvg30d": 34.12
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 30.22,
-          "priceAvg30d": 34.16
+          "price": 30.08,
+          "priceAvg30d": 33.83
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 30.1,
-          "priceAvg30d": 33.24
+          "price": 29.99,
+          "priceAvg30d": 32.94
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 30.11,
-          "priceAvg30d": 33.12
+          "price": 30.1,
+          "priceAvg30d": 32.84
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 29.99,
-          "priceAvg30d": 32.46
+          "price": 30.01,
+          "priceAvg30d": 32.16
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 30.11,
-          "priceAvg30d": 32.03
+          "price": 27.33,
+          "priceAvg30d": 31.74
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 30.09,
-          "priceAvg30d": 31.92
+          "price": 29.99,
+          "priceAvg30d": 31.62
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 29.98,
-          "priceAvg30d": 31.72
+          "price": 27.59,
+          "priceAvg30d": 31.42
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 27.6,
-          "priceAvg30d": 31.46
+          "price": 26.59,
+          "priceAvg30d": 31.04
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 30.1,
-          "priceAvg30d": 30.93
+          "price": 26.97,
+          "priceAvg30d": 30.6
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 29.97,
-          "priceAvg30d": 30.8
+          "price": 26.59,
+          "priceAvg30d": 30.5
         },
         {
           "block": 46,
           "label": "22:30~23:00",
-          "price": 27.32,
-          "priceAvg30d": 28.27
+          "price": 24.41,
+          "priceAvg30d": 28.05
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 27.31,
-          "priceAvg30d": 27.78
+          "price": 24.4,
+          "priceAvg30d": 27.57
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 26.0,
-          "priceAvg30d": 26.19
+          "price": 22.82,
+          "priceAvg30d": 25.99
         }
       ],
-      "avg": 27.4,
-      "max": 37.83,
-      "maxBlock": 33,
-      "min": 21.21,
-      "minBlock": 25,
-      "spread3h": 8.13,
-      "spreadLowAvg": 21.97,
-      "spreadHighAvg": 30.1,
-      "avg30d": 28.41,
-      "spread30dAvg": 11.13,
+      "avg": 26.24,
+      "max": 30.1,
+      "maxBlock": 17,
+      "min": 21.77,
+      "minBlock": 23,
+      "spread3h": 4.88,
+      "spreadLowAvg": 23.29,
+      "spreadHighAvg": 28.16,
+      "avg30d": 28.34,
+      "spread30dAvg": 10.49,
       "historyDays": 30
     },
     "北陸": {
@@ -1550,302 +1550,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 16.98,
-          "priceAvg30d": 20.01
+          "price": 21.27,
+          "priceAvg30d": 19.59
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 11.29,
-          "priceAvg30d": 19.84
+          "price": 15.77,
+          "priceAvg30d": 19.33
         },
         {
           "block": 3,
           "label": "01:00~01:30",
           "price": 11.29,
-          "priceAvg30d": 18.28
+          "priceAvg30d": 17.74
         },
         {
           "block": 4,
           "label": "01:30~02:00",
           "price": 11.29,
-          "priceAvg30d": 18.22
+          "priceAvg30d": 17.74
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 11.29,
-          "priceAvg30d": 19.03
+          "price": 17.5,
+          "priceAvg30d": 18.49
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 21.57,
-          "priceAvg30d": 20.27
+          "price": 11.29,
+          "priceAvg30d": 19.92
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 25.0,
-          "priceAvg30d": 20.91
+          "price": 11.29,
+          "priceAvg30d": 20.58
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 25.93,
-          "priceAvg30d": 22.15
+          "price": 11.29,
+          "priceAvg30d": 22.02
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.12,
-          "priceAvg30d": 22.51
+          "price": 11.29,
+          "priceAvg30d": 22.26
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.12,
-          "priceAvg30d": 22.37
+          "price": 11.29,
+          "priceAvg30d": 22.12
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 25.42,
-          "priceAvg30d": 22.38
+          "price": 11.29,
+          "priceAvg30d": 22.12
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 25.32,
-          "priceAvg30d": 21.83
+          "price": 15.89,
+          "priceAvg30d": 21.56
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 25.93,
-          "priceAvg30d": 23.14
+          "price": 16.81,
+          "priceAvg30d": 22.91
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 29.36,
-          "priceAvg30d": 24.42
+          "price": 25.42,
+          "priceAvg30d": 24.29
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 25.51
+          "price": 27.24,
+          "priceAvg30d": 25.45
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 23.97
+          "price": 29.36,
+          "priceAvg30d": 24.14
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 24.49
+          "price": 28.58,
+          "priceAvg30d": 24.61
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 30.0,
-          "priceAvg30d": 24.85
+          "price": 25.93,
+          "priceAvg30d": 25.15
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 20.0,
-          "priceAvg30d": 24.11
+          "price": 29.98,
+          "priceAvg30d": 24.12
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 10.25,
-          "priceAvg30d": 21.67
+          "price": 24.62,
+          "priceAvg30d": 21.66
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 19.05,
-          "priceAvg30d": 21.09
+          "price": 14.75,
+          "priceAvg30d": 21.36
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 10.05,
-          "priceAvg30d": 20.04
+          "price": 10.49,
+          "priceAvg30d": 20.05
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 10.02,
-          "priceAvg30d": 20.47
+          "price": 20.0,
+          "priceAvg30d": 20.49
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 9.93,
-          "priceAvg30d": 20.44
+          "price": 17.9,
+          "priceAvg30d": 20.43
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 9.73,
+          "price": 10.25,
           "priceAvg30d": 17.09
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 9.03,
-          "priceAvg30d": 16.78
+          "price": 10.25,
+          "priceAvg30d": 16.67
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 9.93,
-          "priceAvg30d": 21.12
+          "price": 10.74,
+          "priceAvg30d": 21.03
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 10.05,
-          "priceAvg30d": 22.45
+          "price": 23.9,
+          "priceAvg30d": 22.34
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 10.25,
-          "priceAvg30d": 22.39
+          "price": 24.69,
+          "priceAvg30d": 21.92
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 10.25,
-          "priceAvg30d": 23.93
+          "price": 24.34,
+          "priceAvg30d": 23.39
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 10.05,
-          "priceAvg30d": 24.24
+          "price": 16.39,
+          "priceAvg30d": 23.67
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 10.61,
-          "priceAvg30d": 26.47
+          "price": 25.42,
+          "priceAvg30d": 26.0
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 11.29,
-          "priceAvg30d": 27.03
+          "price": 25.93,
+          "priceAvg30d": 26.41
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 22.91,
-          "priceAvg30d": 28.32
+          "price": 25.42,
+          "priceAvg30d": 27.85
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 20.3,
-          "priceAvg30d": 28.22
+          "price": 25.02,
+          "priceAvg30d": 27.6
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 23.2,
-          "priceAvg30d": 28.1
+          "price": 25.02,
+          "priceAvg30d": 27.53
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 25.02,
-          "priceAvg30d": 28.17
+          "price": 24.34,
+          "priceAvg30d": 27.7
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 25.02,
-          "priceAvg30d": 27.86
+          "price": 24.34,
+          "priceAvg30d": 27.41
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 25.02,
-          "priceAvg30d": 28.08
+          "price": 17.53,
+          "priceAvg30d": 27.62
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 23.2,
-          "priceAvg30d": 27.14
+          "price": 17.51,
+          "priceAvg30d": 26.61
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 27.24,
-          "priceAvg30d": 28.04
+          "price": 17.53,
+          "priceAvg30d": 27.65
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 26.81,
-          "priceAvg30d": 27.02
+          "price": 16.4,
+          "priceAvg30d": 26.61
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 26.12,
-          "priceAvg30d": 28.25
+          "price": 23.36,
+          "priceAvg30d": 27.78
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 23.34,
-          "priceAvg30d": 26.77
+          "price": 23.36,
+          "priceAvg30d": 26.22
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 25.32,
-          "priceAvg30d": 26.41
+          "price": 21.39,
+          "priceAvg30d": 25.95
         },
         {
           "block": 46,
           "label": "22:30~23:00",
           "price": 11.29,
-          "priceAvg30d": 22.63
+          "priceAvg30d": 21.87
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 11.29,
-          "priceAvg30d": 22.22
+          "price": 23.0,
+          "priceAvg30d": 21.48
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 10.61,
-          "priceAvg30d": 16.92
+          "price": 10.49,
+          "priceAvg30d": 16.27
         }
       ],
-      "avg": 19.03,
-      "max": 33.0,
-      "maxBlock": 16,
-      "min": 9.03,
-      "minBlock": 26,
-      "spread3h": 17.61,
-      "spreadLowAvg": 9.98,
-      "spreadHighAvg": 27.59,
-      "avg30d": 23.29,
-      "spread30dAvg": 12.03,
+      "avg": 18.95,
+      "max": 29.98,
+      "maxBlock": 19,
+      "min": 10.25,
+      "minBlock": 25,
+      "spread3h": 6.74,
+      "spreadLowAvg": 15.55,
+      "spreadHighAvg": 22.29,
+      "avg30d": 22.97,
+      "spread30dAvg": 11.74,
       "historyDays": 30
     },
     "関西": {
@@ -1854,302 +1854,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 16.98,
-          "priceAvg30d": 20.01
+          "price": 21.27,
+          "priceAvg30d": 19.59
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 11.29,
-          "priceAvg30d": 19.84
+          "price": 15.77,
+          "priceAvg30d": 19.33
         },
         {
           "block": 3,
           "label": "01:00~01:30",
           "price": 11.29,
-          "priceAvg30d": 18.28
+          "priceAvg30d": 17.74
         },
         {
           "block": 4,
           "label": "01:30~02:00",
           "price": 11.29,
-          "priceAvg30d": 18.21
+          "priceAvg30d": 17.73
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 11.29,
-          "priceAvg30d": 18.96
+          "price": 17.5,
+          "priceAvg30d": 18.42
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 21.57,
-          "priceAvg30d": 20.25
+          "price": 11.29,
+          "priceAvg30d": 19.9
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 25.0,
-          "priceAvg30d": 20.89
+          "price": 11.29,
+          "priceAvg30d": 20.56
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 25.93,
-          "priceAvg30d": 22.13
+          "price": 11.29,
+          "priceAvg30d": 22.0
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.12,
-          "priceAvg30d": 22.29
+          "price": 11.29,
+          "priceAvg30d": 22.25
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.12,
-          "priceAvg30d": 22.15
+          "price": 11.29,
+          "priceAvg30d": 22.11
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 25.42,
-          "priceAvg30d": 22.16
+          "price": 11.29,
+          "priceAvg30d": 22.09
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 25.32,
-          "priceAvg30d": 21.6
+          "price": 15.89,
+          "priceAvg30d": 21.49
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 25.93,
-          "priceAvg30d": 22.96
+          "price": 16.81,
+          "priceAvg30d": 22.82
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 29.36,
-          "priceAvg30d": 24.4
+          "price": 25.42,
+          "priceAvg30d": 24.29
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 25.51
+          "price": 27.24,
+          "priceAvg30d": 25.45
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 23.97
+          "price": 29.36,
+          "priceAvg30d": 24.14
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 24.49
+          "price": 28.58,
+          "priceAvg30d": 24.61
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 30.0,
-          "priceAvg30d": 24.85
+          "price": 25.93,
+          "priceAvg30d": 25.15
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 20.0,
-          "priceAvg30d": 24.11
+          "price": 29.98,
+          "priceAvg30d": 24.12
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 10.25,
-          "priceAvg30d": 21.67
+          "price": 24.62,
+          "priceAvg30d": 21.66
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 19.05,
-          "priceAvg30d": 21.09
+          "price": 14.75,
+          "priceAvg30d": 21.36
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 10.05,
-          "priceAvg30d": 20.04
+          "price": 10.49,
+          "priceAvg30d": 20.05
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 10.02,
-          "priceAvg30d": 20.47
+          "price": 20.0,
+          "priceAvg30d": 20.49
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 9.93,
-          "priceAvg30d": 20.44
+          "price": 17.9,
+          "priceAvg30d": 20.43
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 9.73,
+          "price": 10.25,
           "priceAvg30d": 17.09
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 9.03,
-          "priceAvg30d": 16.78
+          "price": 10.25,
+          "priceAvg30d": 16.67
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 9.93,
-          "priceAvg30d": 21.12
+          "price": 10.74,
+          "priceAvg30d": 21.03
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 10.05,
-          "priceAvg30d": 22.45
+          "price": 23.9,
+          "priceAvg30d": 22.34
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 10.25,
-          "priceAvg30d": 22.39
+          "price": 24.69,
+          "priceAvg30d": 21.92
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 10.25,
-          "priceAvg30d": 23.93
+          "price": 24.34,
+          "priceAvg30d": 23.39
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 10.05,
-          "priceAvg30d": 24.24
+          "price": 16.39,
+          "priceAvg30d": 23.67
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 10.61,
-          "priceAvg30d": 26.47
+          "price": 25.42,
+          "priceAvg30d": 26.0
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 11.29,
-          "priceAvg30d": 27.03
+          "price": 25.93,
+          "priceAvg30d": 26.41
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 22.91,
-          "priceAvg30d": 28.32
+          "price": 25.42,
+          "priceAvg30d": 27.85
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 20.3,
-          "priceAvg30d": 28.22
+          "price": 25.02,
+          "priceAvg30d": 27.6
         },
         {
           "block": 36,
           "label": "17:30~18:00",
-          "price": 23.2,
-          "priceAvg30d": 28.1
+          "price": 25.02,
+          "priceAvg30d": 27.53
         },
         {
           "block": 37,
           "label": "18:00~18:30",
-          "price": 25.02,
-          "priceAvg30d": 28.17
+          "price": 24.34,
+          "priceAvg30d": 27.7
         },
         {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 25.02,
-          "priceAvg30d": 27.86
+          "price": 24.34,
+          "priceAvg30d": 27.41
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 25.02,
-          "priceAvg30d": 28.08
+          "price": 17.53,
+          "priceAvg30d": 27.62
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 23.2,
-          "priceAvg30d": 27.14
+          "price": 17.51,
+          "priceAvg30d": 26.61
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 27.24,
-          "priceAvg30d": 28.04
+          "price": 17.53,
+          "priceAvg30d": 27.65
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 26.81,
-          "priceAvg30d": 27.02
+          "price": 16.4,
+          "priceAvg30d": 26.61
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 26.12,
-          "priceAvg30d": 28.25
+          "price": 23.36,
+          "priceAvg30d": 27.78
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 23.34,
-          "priceAvg30d": 26.77
+          "price": 23.36,
+          "priceAvg30d": 26.22
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 25.32,
-          "priceAvg30d": 26.41
+          "price": 21.39,
+          "priceAvg30d": 25.95
         },
         {
           "block": 46,
           "label": "22:30~23:00",
           "price": 11.29,
-          "priceAvg30d": 22.63
+          "priceAvg30d": 21.87
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 11.29,
-          "priceAvg30d": 22.22
+          "price": 23.0,
+          "priceAvg30d": 21.48
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 10.61,
-          "priceAvg30d": 16.92
+          "price": 10.49,
+          "priceAvg30d": 16.27
         }
       ],
-      "avg": 19.03,
-      "max": 33.0,
-      "maxBlock": 16,
-      "min": 9.03,
-      "minBlock": 26,
-      "spread3h": 17.61,
-      "spreadLowAvg": 9.98,
-      "spreadHighAvg": 27.59,
-      "avg30d": 23.26,
-      "spread30dAvg": 12.03,
+      "avg": 18.95,
+      "max": 29.98,
+      "maxBlock": 19,
+      "min": 10.25,
+      "minBlock": 25,
+      "spread3h": 6.74,
+      "spreadLowAvg": 15.55,
+      "spreadHighAvg": 22.29,
+      "avg30d": 22.97,
+      "spread30dAvg": 11.74,
       "historyDays": 30
     },
     "中国": {
@@ -2158,302 +2158,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 16.98,
-          "priceAvg30d": 18.85
+          "price": 21.27,
+          "priceAvg30d": 18.43
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 11.29,
-          "priceAvg30d": 17.82
+          "price": 15.77,
+          "priceAvg30d": 17.3
         },
         {
           "block": 3,
           "label": "01:00~01:30",
           "price": 11.29,
-          "priceAvg30d": 17.14
+          "priceAvg30d": 16.61
         },
         {
           "block": 4,
           "label": "01:30~02:00",
           "price": 11.29,
-          "priceAvg30d": 17.16
+          "priceAvg30d": 16.68
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 11.29,
-          "priceAvg30d": 17.76
+          "price": 17.5,
+          "priceAvg30d": 17.22
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 21.57,
-          "priceAvg30d": 19.04
+          "price": 11.29,
+          "priceAvg30d": 18.69
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 25.0,
-          "priceAvg30d": 19.7
+          "price": 11.29,
+          "priceAvg30d": 19.37
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 25.93,
-          "priceAvg30d": 20.47
+          "price": 11.29,
+          "priceAvg30d": 20.34
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.12,
-          "priceAvg30d": 20.5
+          "price": 11.29,
+          "priceAvg30d": 20.46
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.12,
-          "priceAvg30d": 20.75
+          "price": 11.29,
+          "priceAvg30d": 20.71
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 25.42,
-          "priceAvg30d": 20.74
+          "price": 11.29,
+          "priceAvg30d": 20.67
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 25.32,
-          "priceAvg30d": 20.65
+          "price": 15.89,
+          "priceAvg30d": 20.54
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 25.93,
-          "priceAvg30d": 21.97
+          "price": 16.81,
+          "priceAvg30d": 21.83
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 29.36,
-          "priceAvg30d": 23.25
+          "price": 25.42,
+          "priceAvg30d": 23.14
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 24.39
+          "price": 27.24,
+          "priceAvg30d": 24.33
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 23.3
+          "price": 29.36,
+          "priceAvg30d": 23.47
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 23.87
+          "price": 28.58,
+          "priceAvg30d": 23.99
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 28.87,
-          "priceAvg30d": 21.7
+          "price": 25.9,
+          "priceAvg30d": 21.96
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 11.29,
-          "priceAvg30d": 18.71
+          "price": 20.8,
+          "priceAvg30d": 18.72
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 10.25,
-          "priceAvg30d": 15.19
+          "price": 16.4,
+          "priceAvg30d": 15.23
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 10.05,
-          "priceAvg30d": 13.81
+          "price": 14.75,
+          "priceAvg30d": 13.86
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 10.05,
-          "priceAvg30d": 12.43
+          "price": 10.49,
+          "priceAvg30d": 12.44
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 10.02,
-          "priceAvg30d": 12.12
+          "price": 10.49,
+          "priceAvg30d": 12.14
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 9.93,
-          "priceAvg30d": 12.15
+          "price": 10.55,
+          "priceAvg30d": 12.14
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 9.73,
-          "priceAvg30d": 10.72
+          "price": 10.25,
+          "priceAvg30d": 10.71
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 9.03,
-          "priceAvg30d": 10.55
+          "price": 10.25,
+          "priceAvg30d": 10.52
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 9.93,
+          "price": 10.74,
           "priceAvg30d": 12.62
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 10.05,
-          "priceAvg30d": 14.46
+          "price": 16.87,
+          "priceAvg30d": 14.44
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 10.25,
-          "priceAvg30d": 14.39
+          "price": 24.69,
+          "priceAvg30d": 14.46
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 10.25,
-          "priceAvg30d": 16.2
+          "price": 24.34,
+          "priceAvg30d": 16.19
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 10.05,
-          "priceAvg30d": 18.54
+          "price": 16.39,
+          "priceAvg30d": 18.24
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 10.61,
-          "priceAvg30d": 21.97
+          "price": 25.42,
+          "priceAvg30d": 21.51
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 11.29,
-          "priceAvg30d": 24.31
+          "price": 25.93,
+          "priceAvg30d": 23.69
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 22.91,
-          "priceAvg30d": 26.4
+          "price": 25.42,
+          "priceAvg30d": 25.94
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 20.3,
-          "priceAvg30d": 26.79
-        },
-        {
-          "block": 36,
-          "label": "17:30~18:00",
-          "price": 23.2,
-          "priceAvg30d": 26.72
-        },
-        {
-          "block": 37,
-          "label": "18:00~18:30",
           "price": 25.02,
           "priceAvg30d": 26.16
         },
         {
+          "block": 36,
+          "label": "17:30~18:00",
+          "price": 25.02,
+          "priceAvg30d": 26.16
+        },
+        {
+          "block": 37,
+          "label": "18:00~18:30",
+          "price": 24.34,
+          "priceAvg30d": 25.69
+        },
+        {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 25.02,
-          "priceAvg30d": 25.82
+          "price": 24.34,
+          "priceAvg30d": 25.37
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 25.02,
-          "priceAvg30d": 25.72
+          "price": 17.53,
+          "priceAvg30d": 25.25
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 23.2,
-          "priceAvg30d": 25.11
+          "price": 17.51,
+          "priceAvg30d": 24.58
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 27.24,
-          "priceAvg30d": 25.72
+          "price": 17.53,
+          "priceAvg30d": 25.33
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 26.81,
-          "priceAvg30d": 25.02
+          "price": 16.4,
+          "priceAvg30d": 24.62
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 26.12,
-          "priceAvg30d": 25.58
+          "price": 23.36,
+          "priceAvg30d": 25.11
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 23.34,
-          "priceAvg30d": 24.11
+          "price": 23.36,
+          "priceAvg30d": 23.56
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 25.32,
-          "priceAvg30d": 23.96
+          "price": 21.39,
+          "priceAvg30d": 23.5
         },
         {
           "block": 46,
           "label": "22:30~23:00",
           "price": 11.29,
-          "priceAvg30d": 20.97
+          "priceAvg30d": 20.21
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 11.29,
-          "priceAvg30d": 20.72
+          "price": 23.0,
+          "priceAvg30d": 19.98
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 10.61,
-          "priceAvg30d": 16.56
+          "price": 10.49,
+          "priceAvg30d": 15.91
         }
       ],
-      "avg": 18.64,
-      "max": 33.0,
+      "avg": 18.09,
+      "max": 29.36,
       "maxBlock": 16,
-      "min": 9.03,
-      "minBlock": 26,
-      "spread3h": 15.97,
-      "spreadLowAvg": 9.98,
-      "spreadHighAvg": 25.95,
-      "avg30d": 20.05,
-      "spread30dAvg": 14.17,
+      "min": 10.25,
+      "minBlock": 25,
+      "spread3h": 12.56,
+      "spreadLowAvg": 11.56,
+      "spreadHighAvg": 24.12,
+      "avg30d": 19.79,
+      "spread30dAvg": 13.94,
       "historyDays": 30
     },
     "四国": {
@@ -2462,302 +2462,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 16.98,
-          "priceAvg30d": 17.82
+          "price": 8.46,
+          "priceAvg30d": 17.4
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 11.29,
-          "priceAvg30d": 16.79
+          "price": 8.41,
+          "priceAvg30d": 16.27
         },
         {
           "block": 3,
           "label": "01:00~01:30",
-          "price": 10.01,
-          "priceAvg30d": 16.37
+          "price": 8.41,
+          "priceAvg30d": 15.79
         },
         {
           "block": 4,
           "label": "01:30~02:00",
-          "price": 11.29,
-          "priceAvg30d": 16.46
+          "price": 8.41,
+          "priceAvg30d": 15.98
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 11.29,
-          "priceAvg30d": 17.14
+          "price": 8.34,
+          "priceAvg30d": 16.6
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 21.57,
-          "priceAvg30d": 18.32
+          "price": 8.41,
+          "priceAvg30d": 17.97
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 12.91,
-          "priceAvg30d": 19.4
+          "price": 8.46,
+          "priceAvg30d": 18.66
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 20.0,
-          "priceAvg30d": 20.18
+          "price": 9.16,
+          "priceAvg30d": 19.85
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.12,
-          "priceAvg30d": 20.36
+          "price": 9.32,
+          "priceAvg30d": 20.32
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.12,
-          "priceAvg30d": 20.62
+          "price": 9.53,
+          "priceAvg30d": 20.58
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 25.42,
-          "priceAvg30d": 20.47
+          "price": 9.53,
+          "priceAvg30d": 20.4
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 25.32,
-          "priceAvg30d": 20.2
+          "price": 12.17,
+          "priceAvg30d": 20.09
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 25.93,
-          "priceAvg30d": 20.78
+          "price": 12.17,
+          "priceAvg30d": 20.64
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 29.36,
-          "priceAvg30d": 22.55
+          "price": 12.91,
+          "priceAvg30d": 22.45
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 23.63
+          "price": 13.11,
+          "priceAvg30d": 23.57
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 22.65
+          "price": 20.59,
+          "priceAvg30d": 22.82
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 23.03
+          "price": 26.15,
+          "priceAvg30d": 23.15
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 28.87,
-          "priceAvg30d": 20.81
+          "price": 13.11,
+          "priceAvg30d": 21.08
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 11.29,
-          "priceAvg30d": 16.93
+          "price": 9.16,
+          "priceAvg30d": 17.21
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 9.53,
-          "priceAvg30d": 12.42
+          "price": 8.41,
+          "priceAvg30d": 12.73
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 9.05,
-          "priceAvg30d": 11.56
+          "price": 8.41,
+          "priceAvg30d": 11.86
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 2.5,
-          "priceAvg30d": 9.87
+          "price": 8.34,
+          "priceAvg30d": 9.95
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 2.5,
-          "priceAvg30d": 9.91
+          "price": 8.34,
+          "priceAvg30d": 9.69
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 8.41,
-          "priceAvg30d": 8.94
+          "price": 8.28,
+          "priceAvg30d": 8.88
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 8.28,
-          "priceAvg30d": 7.89
+          "price": 2.9,
+          "priceAvg30d": 7.84
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 2.5,
-          "priceAvg30d": 7.85
+          "price": 5.01,
+          "priceAvg30d": 7.6
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 0.01,
-          "priceAvg30d": 10.42
+          "price": 8.39,
+          "priceAvg30d": 10.09
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 2.5,
-          "priceAvg30d": 11.54
+          "price": 8.46,
+          "priceAvg30d": 11.62
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 8.13,
-          "priceAvg30d": 11.73
+          "price": 8.15,
+          "priceAvg30d": 12.0
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 8.41,
-          "priceAvg30d": 13.72
+          "price": 8.42,
+          "priceAvg30d": 14.0
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 8.1,
-          "priceAvg30d": 15.64
+          "price": 8.42,
+          "priceAvg30d": 15.82
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 8.45,
-          "priceAvg30d": 20.88
+          "price": 25.42,
+          "priceAvg30d": 20.34
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 11.29,
-          "priceAvg30d": 24.11
+          "price": 25.93,
+          "priceAvg30d": 23.48
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 22.91,
-          "priceAvg30d": 26.4
+          "price": 25.42,
+          "priceAvg30d": 25.94
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 20.3,
-          "priceAvg30d": 26.79
-        },
-        {
-          "block": 36,
-          "label": "17:30~18:00",
-          "price": 23.2,
-          "priceAvg30d": 26.72
-        },
-        {
-          "block": 37,
-          "label": "18:00~18:30",
           "price": 25.02,
           "priceAvg30d": 26.16
         },
         {
+          "block": 36,
+          "label": "17:30~18:00",
+          "price": 25.02,
+          "priceAvg30d": 26.16
+        },
+        {
+          "block": 37,
+          "label": "18:00~18:30",
+          "price": 24.34,
+          "priceAvg30d": 25.69
+        },
+        {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 25.02,
-          "priceAvg30d": 25.82
+          "price": 24.34,
+          "priceAvg30d": 25.37
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 12.91,
-          "priceAvg30d": 25.72
+          "price": 17.53,
+          "priceAvg30d": 24.85
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 12.17,
-          "priceAvg30d": 25.09
+          "price": 17.51,
+          "priceAvg30d": 24.2
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 9.53,
-          "priceAvg30d": 25.38
+          "price": 17.53,
+          "priceAvg30d": 24.39
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 12.91,
-          "priceAvg30d": 24.88
+          "price": 16.4,
+          "priceAvg30d": 24.01
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 26.12,
-          "priceAvg30d": 25.2
+          "price": 23.36,
+          "priceAvg30d": 24.73
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 12.91,
-          "priceAvg30d": 23.6
+          "price": 23.36,
+          "priceAvg30d": 22.7
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 9.53,
-          "priceAvg30d": 22.99
+          "price": 21.39,
+          "priceAvg30d": 22.01
         },
         {
           "block": 46,
           "label": "22:30~23:00",
-          "price": 8.46,
-          "priceAvg30d": 19.82
+          "price": 11.29,
+          "priceAvg30d": 18.97
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 8.46,
-          "priceAvg30d": 19.71
+          "price": 13.11,
+          "priceAvg30d": 18.87
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 8.41,
-          "priceAvg30d": 16.37
+          "price": 10.49,
+          "priceAvg30d": 15.65
         }
       ],
-      "avg": 15.3,
-      "max": 33.0,
-      "maxBlock": 16,
-      "min": 0.01,
-      "minBlock": 27,
-      "spread3h": 19.58,
-      "spreadLowAvg": 6.37,
-      "spreadHighAvg": 25.95,
-      "avg30d": 18.99,
-      "spread30dAvg": 15.92,
+      "avg": 13.64,
+      "max": 26.15,
+      "maxBlock": 17,
+      "min": 2.9,
+      "minBlock": 25,
+      "spread3h": 5.08,
+      "spreadLowAvg": 7.8,
+      "spreadHighAvg": 12.88,
+      "avg30d": 18.68,
+      "spread30dAvg": 15.66,
       "historyDays": 30
     },
     "九州": {
@@ -2766,302 +2766,302 @@ window.SPOT_DATA = {
         {
           "block": 1,
           "label": "00:00~00:30",
-          "price": 12.0,
-          "priceAvg30d": 18.53
+          "price": 16.92,
+          "priceAvg30d": 17.95
         },
         {
           "block": 2,
           "label": "00:30~01:00",
-          "price": 11.29,
-          "priceAvg30d": 17.67
+          "price": 15.77,
+          "priceAvg30d": 17.15
         },
         {
           "block": 3,
           "label": "01:00~01:30",
           "price": 11.29,
-          "priceAvg30d": 17.03
+          "priceAvg30d": 16.49
         },
         {
           "block": 4,
           "label": "01:30~02:00",
           "price": 11.29,
-          "priceAvg30d": 17.08
+          "priceAvg30d": 16.6
         },
         {
           "block": 5,
           "label": "02:00~02:30",
-          "price": 11.29,
-          "priceAvg30d": 17.76
+          "price": 16.0,
+          "priceAvg30d": 17.22
         },
         {
           "block": 6,
           "label": "02:30~03:00",
-          "price": 17.53,
-          "priceAvg30d": 19.04
+          "price": 11.29,
+          "priceAvg30d": 18.55
         },
         {
           "block": 7,
           "label": "03:00~03:30",
-          "price": 25.0,
-          "priceAvg30d": 19.7
+          "price": 11.29,
+          "priceAvg30d": 19.37
         },
         {
           "block": 8,
           "label": "03:30~04:00",
-          "price": 25.93,
-          "priceAvg30d": 20.47
+          "price": 11.29,
+          "priceAvg30d": 20.34
         },
         {
           "block": 9,
           "label": "04:00~04:30",
-          "price": 26.12,
-          "priceAvg30d": 20.5
+          "price": 11.29,
+          "priceAvg30d": 20.46
         },
         {
           "block": 10,
           "label": "04:30~05:00",
-          "price": 26.12,
-          "priceAvg30d": 20.75
+          "price": 11.29,
+          "priceAvg30d": 20.71
         },
         {
           "block": 11,
           "label": "05:00~05:30",
-          "price": 25.42,
-          "priceAvg30d": 20.74
+          "price": 11.29,
+          "priceAvg30d": 20.67
         },
         {
           "block": 12,
           "label": "05:30~06:00",
-          "price": 25.32,
-          "priceAvg30d": 20.65
+          "price": 15.89,
+          "priceAvg30d": 20.54
         },
         {
           "block": 13,
           "label": "06:00~06:30",
-          "price": 25.93,
-          "priceAvg30d": 21.97
+          "price": 16.81,
+          "priceAvg30d": 21.83
         },
         {
           "block": 14,
           "label": "06:30~07:00",
-          "price": 29.36,
-          "priceAvg30d": 23.25
+          "price": 25.42,
+          "priceAvg30d": 23.14
         },
         {
           "block": 15,
           "label": "07:00~07:30",
-          "price": 30.19,
-          "priceAvg30d": 24.39
+          "price": 27.24,
+          "priceAvg30d": 24.33
         },
         {
           "block": 16,
           "label": "07:30~08:00",
-          "price": 33.0,
-          "priceAvg30d": 23.3
+          "price": 29.36,
+          "priceAvg30d": 23.47
         },
         {
           "block": 17,
           "label": "08:00~08:30",
-          "price": 30.09,
-          "priceAvg30d": 23.71
+          "price": 28.58,
+          "priceAvg30d": 23.84
         },
         {
           "block": 18,
           "label": "08:30~09:00",
-          "price": 28.87,
-          "priceAvg30d": 21.29
+          "price": 25.9,
+          "priceAvg30d": 21.55
         },
         {
           "block": 19,
           "label": "09:00~09:30",
-          "price": 11.29,
-          "priceAvg30d": 18.13
+          "price": 20.8,
+          "priceAvg30d": 18.14
         },
         {
           "block": 20,
           "label": "09:30~10:00",
-          "price": 10.25,
-          "priceAvg30d": 14.93
+          "price": 16.4,
+          "priceAvg30d": 14.97
         },
         {
           "block": 21,
           "label": "10:00~10:30",
-          "price": 10.05,
-          "priceAvg30d": 13.41
+          "price": 11.29,
+          "priceAvg30d": 13.46
         },
         {
           "block": 22,
           "label": "10:30~11:00",
-          "price": 10.05,
-          "priceAvg30d": 12.27
+          "price": 10.49,
+          "priceAvg30d": 12.28
         },
         {
           "block": 23,
           "label": "11:00~11:30",
-          "price": 10.02,
-          "priceAvg30d": 11.76
+          "price": 10.49,
+          "priceAvg30d": 11.79
         },
         {
           "block": 24,
           "label": "11:30~12:00",
-          "price": 9.93,
-          "priceAvg30d": 11.79
+          "price": 10.55,
+          "priceAvg30d": 11.78
         },
         {
           "block": 25,
           "label": "12:00~12:30",
-          "price": 9.73,
+          "price": 10.25,
           "priceAvg30d": 10.36
         },
         {
           "block": 26,
           "label": "12:30~13:00",
-          "price": 9.03,
-          "priceAvg30d": 10.22
+          "price": 10.25,
+          "priceAvg30d": 10.19
         },
         {
           "block": 27,
           "label": "13:00~13:30",
-          "price": 9.93,
+          "price": 10.74,
           "priceAvg30d": 12.42
         },
         {
           "block": 28,
           "label": "13:30~14:00",
-          "price": 10.05,
-          "priceAvg30d": 13.71
+          "price": 11.29,
+          "priceAvg30d": 13.69
         },
         {
           "block": 29,
           "label": "14:00~14:30",
-          "price": 10.25,
-          "priceAvg30d": 13.78
+          "price": 11.29,
+          "priceAvg30d": 13.86
         },
         {
           "block": 30,
           "label": "14:30~15:00",
-          "price": 10.25,
-          "priceAvg30d": 15.88
+          "price": 10.74,
+          "priceAvg30d": 15.86
         },
         {
           "block": 31,
           "label": "15:00~15:30",
-          "price": 10.05,
-          "priceAvg30d": 18.15
+          "price": 11.29,
+          "priceAvg30d": 17.85
         },
         {
           "block": 32,
           "label": "15:30~16:00",
-          "price": 10.61,
-          "priceAvg30d": 21.96
+          "price": 17.53,
+          "priceAvg30d": 21.5
         },
         {
           "block": 33,
           "label": "16:00~16:30",
-          "price": 11.29,
-          "priceAvg30d": 24.31
+          "price": 25.93,
+          "priceAvg30d": 23.69
         },
         {
           "block": 34,
           "label": "16:30~17:00",
-          "price": 22.91,
-          "priceAvg30d": 26.4
+          "price": 25.42,
+          "priceAvg30d": 25.94
         },
         {
           "block": 35,
           "label": "17:00~17:30",
-          "price": 20.3,
-          "priceAvg30d": 26.79
-        },
-        {
-          "block": 36,
-          "label": "17:30~18:00",
-          "price": 23.2,
-          "priceAvg30d": 26.72
-        },
-        {
-          "block": 37,
-          "label": "18:00~18:30",
           "price": 25.02,
           "priceAvg30d": 26.16
         },
         {
+          "block": 36,
+          "label": "17:30~18:00",
+          "price": 25.02,
+          "priceAvg30d": 26.16
+        },
+        {
+          "block": 37,
+          "label": "18:00~18:30",
+          "price": 24.34,
+          "priceAvg30d": 25.69
+        },
+        {
           "block": 38,
           "label": "18:30~19:00",
-          "price": 25.02,
-          "priceAvg30d": 25.82
+          "price": 24.34,
+          "priceAvg30d": 25.37
         },
         {
           "block": 39,
           "label": "19:00~19:30",
-          "price": 25.02,
-          "priceAvg30d": 25.72
+          "price": 17.53,
+          "priceAvg30d": 25.25
         },
         {
           "block": 40,
           "label": "19:30~20:00",
-          "price": 23.2,
-          "priceAvg30d": 25.11
+          "price": 17.51,
+          "priceAvg30d": 24.58
         },
         {
           "block": 41,
           "label": "20:00~20:30",
-          "price": 27.24,
-          "priceAvg30d": 25.72
+          "price": 17.53,
+          "priceAvg30d": 25.33
         },
         {
           "block": 42,
           "label": "20:30~21:00",
-          "price": 26.81,
-          "priceAvg30d": 25.02
+          "price": 16.4,
+          "priceAvg30d": 24.62
         },
         {
           "block": 43,
           "label": "21:00~21:30",
-          "price": 26.12,
-          "priceAvg30d": 25.42
+          "price": 23.36,
+          "priceAvg30d": 24.95
         },
         {
           "block": 44,
           "label": "21:30~22:00",
-          "price": 23.34,
-          "priceAvg30d": 23.87
+          "price": 23.36,
+          "priceAvg30d": 23.31
         },
         {
           "block": 45,
           "label": "22:00~22:30",
-          "price": 25.32,
-          "priceAvg30d": 23.68
+          "price": 21.39,
+          "priceAvg30d": 23.22
         },
         {
           "block": 46,
           "label": "22:30~23:00",
           "price": 11.29,
-          "priceAvg30d": 20.97
+          "priceAvg30d": 20.21
         },
         {
           "block": 47,
           "label": "23:00~23:30",
-          "price": 11.29,
-          "priceAvg30d": 20.72
+          "price": 18.15,
+          "priceAvg30d": 19.98
         },
         {
           "block": 48,
           "label": "23:30~24:00",
-          "price": 10.61,
-          "priceAvg30d": 16.56
+          "price": 10.49,
+          "priceAvg30d": 15.91
         }
       ],
-      "avg": 18.45,
-      "max": 33.0,
+      "avg": 16.85,
+      "max": 29.36,
       "maxBlock": 16,
-      "min": 9.03,
-      "minBlock": 26,
-      "spread3h": 15.97,
-      "spreadLowAvg": 9.98,
-      "spreadHighAvg": 25.95,
-      "avg30d": 19.91,
-      "spread30dAvg": 14.22,
+      "min": 10.25,
+      "minBlock": 25,
+      "spread3h": 13.49,
+      "spreadLowAvg": 10.63,
+      "spreadHighAvg": 24.12,
+      "avg30d": 19.64,
+      "spread30dAvg": 13.99,
       "historyDays": 30
     }
   }
