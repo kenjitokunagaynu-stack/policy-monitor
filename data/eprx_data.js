@@ -2,14 +2,14 @@
 // 出典: 一般社団法人 電力需給調整力取引所（EPRX）「取引結果・連系線確保量結果ダウンロード（速報値）」
 //   https://www.eprx.or.jp/information/results.php （年度別 一次調整力 複合取引 速報値CSV, zip一括ダウンロード）
 // 取得方法: 上記ページのCSV一括ダウンロードリンクから1日1回だけ取得（GitHub Actions、scripts/eprx_fetch_and_process.sh）。
-// boshuAvg30d / heikinAvg30d は対象日を含まない直近30日間（本データでは2026/11/22〜2026/12/21）の
+// boshuAvg30d / heikinAvg30d は対象日を含まない直近30日間（本データでは2026/11/23〜2026/12/22）の
 // 同一コマの単純平均値。EPRXサイトの利用規約上、自動的な大量取得には事前承諾が必要なため、
 // このファイルは毎日1回のGitHub Actionsワークフロー（.github/workflows/eprx-daily.yml）でのみ更新されます。
 window.EPRX_DATA = {
   "product": "一次調整力（複合市場）",
-  "targetDate": "2026-12-22",
-  "fetchedAt": "2026-12-22",
-  "avgWindowLabel": "過去30日平均（2026/11/22〜2026/12/21）",
+  "targetDate": "2026-12-23",
+  "fetchedAt": "2026-12-23",
+  "avgWindowLabel": "過去30日平均（2026/11/23〜2026/12/22）",
   "sourceUrl": "https://www.eprx.or.jp/information/results.php",
   "units": {
     "boshu": "MW",
@@ -30,481 +30,481 @@ window.EPRX_DATA = {
       "block": 1,
       "label": "00:00~00:30",
       "boshu": 988,
-      "ouatsu": 1395.866,
-      "saikou": 10,
-      "heikin": 2.95,
-      "boshuAvg30d": 1037.8,
-      "heikinAvg30d": 2.283
+      "ouatsu": 1665.702,
+      "saikou": 9.6,
+      "heikin": 2.06,
+      "boshuAvg30d": 1036.8,
+      "heikinAvg30d": 2.308
     },
     {
       "block": 2,
       "label": "00:30~01:00",
       "boshu": 988,
-      "ouatsu": 1540.544,
-      "saikou": 9.91,
-      "heikin": 2.7,
-      "boshuAvg30d": 1037.8,
-      "heikinAvg30d": 2.331
+      "ouatsu": 1888.274,
+      "saikou": 10,
+      "heikin": 2.13,
+      "boshuAvg30d": 1036.8,
+      "heikinAvg30d": 2.359
     },
     {
       "block": 3,
       "label": "01:00~01:30",
       "boshu": 988,
-      "ouatsu": 1525.77,
-      "saikou": 9.6,
-      "heikin": 2.27,
-      "boshuAvg30d": 1037.8,
-      "heikinAvg30d": 2.188
+      "ouatsu": 1824.353,
+      "saikou": 10,
+      "heikin": 1.93,
+      "boshuAvg30d": 1036.8,
+      "heikinAvg30d": 2.204
     },
     {
       "block": 4,
       "label": "01:30~02:00",
       "boshu": 987,
-      "ouatsu": 1588.655,
-      "saikou": 9.91,
-      "heikin": 2.7,
-      "boshuAvg30d": 1036.8,
-      "heikinAvg30d": 2.219
+      "ouatsu": 1846.638,
+      "saikou": 10,
+      "heikin": 2.3,
+      "boshuAvg30d": 1035.8,
+      "heikinAvg30d": 2.251
     },
     {
       "block": 5,
       "label": "02:00~02:30",
       "boshu": 982,
-      "ouatsu": 1603.467,
-      "saikou": 9.91,
-      "heikin": 2.63,
-      "boshuAvg30d": 1031.5,
-      "heikinAvg30d": 2.231
+      "ouatsu": 1885.241,
+      "saikou": 10,
+      "heikin": 2.22,
+      "boshuAvg30d": 1030.5,
+      "heikinAvg30d": 2.264
     },
     {
       "block": 6,
       "label": "02:30~03:00",
       "boshu": 982,
-      "ouatsu": 1658.038,
-      "saikou": 9.6,
-      "heikin": 3.11,
-      "boshuAvg30d": 1031.1,
-      "heikinAvg30d": 2.34
+      "ouatsu": 1727.935,
+      "saikou": 10,
+      "heikin": 1.88,
+      "boshuAvg30d": 1030.2,
+      "heikinAvg30d": 2.363
     },
     {
       "block": 7,
       "label": "03:00~03:30",
       "boshu": 978,
-      "ouatsu": 1745.652,
+      "ouatsu": 1781.375,
       "saikou": 9.91,
-      "heikin": 2.87,
-      "boshuAvg30d": 1035.6,
-      "heikinAvg30d": 2.448
+      "heikin": 2.33,
+      "boshuAvg30d": 1034.7,
+      "heikinAvg30d": 2.454
     },
     {
       "block": 8,
       "label": "03:30~04:00",
       "boshu": 980,
-      "ouatsu": 1759.69,
-      "saikou": 9.91,
-      "heikin": 2.94,
-      "boshuAvg30d": 1038.2,
-      "heikinAvg30d": 2.49
+      "ouatsu": 1755.135,
+      "saikou": 10,
+      "heikin": 2.34,
+      "boshuAvg30d": 1037.2,
+      "heikinAvg30d": 2.515
     },
     {
       "block": 9,
       "label": "04:00~04:30",
       "boshu": 981,
-      "ouatsu": 1735.418,
-      "saikou": 9.3,
-      "heikin": 2.62,
-      "boshuAvg30d": 1038.9,
-      "heikinAvg30d": 2.465
+      "ouatsu": 1729.505,
+      "saikou": 10,
+      "heikin": 2.02,
+      "boshuAvg30d": 1037.9,
+      "heikinAvg30d": 2.48
     },
     {
       "block": 10,
       "label": "04:30~05:00",
       "boshu": 983,
-      "ouatsu": 1750.987,
+      "ouatsu": 1749.112,
       "saikou": 9.91,
-      "heikin": 2.75,
-      "boshuAvg30d": 1040.9,
-      "heikinAvg30d": 2.405
+      "heikin": 2.42,
+      "boshuAvg30d": 1039.9,
+      "heikinAvg30d": 2.435
     },
     {
       "block": 11,
       "label": "05:00~05:30",
       "boshu": 983,
-      "ouatsu": 1659.362,
-      "saikou": 9.7,
-      "heikin": 2.43,
-      "boshuAvg30d": 1040.9,
-      "heikinAvg30d": 2.452
+      "ouatsu": 1658.872,
+      "saikou": 10,
+      "heikin": 2.01,
+      "boshuAvg30d": 1039.9,
+      "heikinAvg30d": 2.461
     },
     {
       "block": 12,
       "label": "05:30~06:00",
       "boshu": 983,
-      "ouatsu": 1700.049,
-      "saikou": 9.91,
-      "heikin": 2.82,
-      "boshuAvg30d": 1040.9,
-      "heikinAvg30d": 2.475
+      "ouatsu": 1654.317,
+      "saikou": 10,
+      "heikin": 2.39,
+      "boshuAvg30d": 1039.9,
+      "heikinAvg30d": 2.49
     },
     {
       "block": 13,
       "label": "06:00~06:30",
       "boshu": 1044,
-      "ouatsu": 1636.36,
-      "saikou": 10,
-      "heikin": 2.43,
-      "boshuAvg30d": 1101.3,
-      "heikinAvg30d": 2.59
+      "ouatsu": 1639.815,
+      "saikou": 9.7,
+      "heikin": 2.05,
+      "boshuAvg30d": 1100.4,
+      "heikinAvg30d": 2.575
     },
     {
       "block": 14,
       "label": "06:30~07:00",
       "boshu": 1067,
-      "ouatsu": 1500.502,
-      "saikou": 9.91,
-      "heikin": 3.07,
-      "boshuAvg30d": 1124.9,
-      "heikinAvg30d": 2.878
+      "ouatsu": 1628.874,
+      "saikou": 10,
+      "heikin": 2.61,
+      "boshuAvg30d": 1123.9,
+      "heikinAvg30d": 2.882
     },
     {
       "block": 15,
       "label": "07:00~07:30",
       "boshu": 1087,
-      "ouatsu": 1472.353,
-      "saikou": 10,
-      "heikin": 3.12,
-      "boshuAvg30d": 1145.3,
-      "heikinAvg30d": 3.042
+      "ouatsu": 1651.55,
+      "saikou": 9.7,
+      "heikin": 2.77,
+      "boshuAvg30d": 1144.4,
+      "heikinAvg30d": 3.033
     },
     {
       "block": 16,
       "label": "07:30~08:00",
       "boshu": 1101,
-      "ouatsu": 1672.496,
+      "ouatsu": 1812.859,
       "saikou": 10,
-      "heikin": 3.43,
-      "boshuAvg30d": 1159.6,
-      "heikinAvg30d": 2.983
+      "heikin": 3.4,
+      "boshuAvg30d": 1158.6,
+      "heikinAvg30d": 3.003
     },
     {
       "block": 17,
       "label": "08:00~08:30",
       "boshu": 1101,
-      "ouatsu": 1686.172,
+      "ouatsu": 1821.542,
       "saikou": 9.7,
-      "heikin": 2.61,
-      "boshuAvg30d": 1159.6,
-      "heikinAvg30d": 2.923
+      "heikin": 2.83,
+      "boshuAvg30d": 1158.6,
+      "heikinAvg30d": 2.918
     },
     {
       "block": 18,
       "label": "08:30~09:00",
       "boshu": 1101,
-      "ouatsu": 1470.888,
-      "saikou": 10,
-      "heikin": 2.9,
-      "boshuAvg30d": 1159.6,
-      "heikinAvg30d": 2.949
+      "ouatsu": 1744.368,
+      "saikou": 9.91,
+      "heikin": 3.22,
+      "boshuAvg30d": 1158.6,
+      "heikinAvg30d": 2.968
     },
     {
       "block": 19,
       "label": "09:00~09:30",
       "boshu": 1030,
-      "ouatsu": 1510.286,
-      "saikou": 9.99,
-      "heikin": 2.59,
-      "boshuAvg30d": 1103.5,
-      "heikinAvg30d": 2.829
+      "ouatsu": 1715.829,
+      "saikou": 9.6,
+      "heikin": 2.32,
+      "boshuAvg30d": 1102.5,
+      "heikinAvg30d": 2.841
     },
     {
       "block": 20,
       "label": "09:30~10:00",
       "boshu": 1035,
-      "ouatsu": 1509.927,
+      "ouatsu": 1654.434,
       "saikou": 9.7,
-      "heikin": 2.21,
-      "boshuAvg30d": 1108.6,
-      "heikinAvg30d": 2.95
+      "heikin": 2.17,
+      "boshuAvg30d": 1107.6,
+      "heikinAvg30d": 2.94
     },
     {
       "block": 21,
       "label": "10:00~10:30",
       "boshu": 1041,
-      "ouatsu": 1664.878,
-      "saikou": 10,
-      "heikin": 2.33,
-      "boshuAvg30d": 1108.3,
-      "heikinAvg30d": 2.965
+      "ouatsu": 1705.958,
+      "saikou": 9.7,
+      "heikin": 2.29,
+      "boshuAvg30d": 1107.4,
+      "heikinAvg30d": 2.938
     },
     {
       "block": 22,
       "label": "10:30~11:00",
       "boshu": 1042,
-      "ouatsu": 1436.239,
-      "saikou": 10,
-      "heikin": 2.09,
-      "boshuAvg30d": 1110.2,
-      "heikinAvg30d": 2.865
+      "ouatsu": 1779.275,
+      "saikou": 9.6,
+      "heikin": 2.14,
+      "boshuAvg30d": 1109.2,
+      "heikinAvg30d": 2.836
     },
     {
       "block": 23,
       "label": "11:00~11:30",
       "boshu": 1038,
-      "ouatsu": 1487.758,
-      "saikou": 10,
-      "heikin": 2.34,
-      "boshuAvg30d": 1105.5,
-      "heikinAvg30d": 2.762
+      "ouatsu": 1815.633,
+      "saikou": 9.7,
+      "heikin": 2.07,
+      "boshuAvg30d": 1104.5,
+      "heikinAvg30d": 2.759
     },
     {
       "block": 24,
       "label": "11:30~12:00",
       "boshu": 1038,
-      "ouatsu": 1524.377,
-      "saikou": 10,
-      "heikin": 2.03,
-      "boshuAvg30d": 1105.5,
-      "heikinAvg30d": 2.732
+      "ouatsu": 1659.3,
+      "saikou": 9.1,
+      "heikin": 2.07,
+      "boshuAvg30d": 1104.5,
+      "heikinAvg30d": 2.703
     },
     {
       "block": 25,
       "label": "12:00~12:30",
       "boshu": 1027,
-      "ouatsu": 1906.371,
-      "saikou": 6.42,
-      "heikin": 1.68,
-      "boshuAvg30d": 1094.9,
-      "heikinAvg30d": 2.444
+      "ouatsu": 1894.005,
+      "saikou": 6.2,
+      "heikin": 1.98,
+      "boshuAvg30d": 1094.2,
+      "heikinAvg30d": 2.416
     },
     {
       "block": 26,
       "label": "12:30~13:00",
       "boshu": 1027,
-      "ouatsu": 1817.461,
-      "saikou": 10,
-      "heikin": 1.84,
-      "boshuAvg30d": 1094.9,
-      "heikinAvg30d": 2.527
+      "ouatsu": 1921.627,
+      "saikou": 5.88,
+      "heikin": 1.89,
+      "boshuAvg30d": 1094.2,
+      "heikinAvg30d": 2.487
     },
     {
       "block": 27,
       "label": "13:00~13:30",
       "boshu": 1027,
-      "ouatsu": 1543.977,
-      "saikou": 10,
-      "heikin": 2.07,
-      "boshuAvg30d": 1094.9,
-      "heikinAvg30d": 2.682
+      "ouatsu": 1746.307,
+      "saikou": 8.9,
+      "heikin": 1.99,
+      "boshuAvg30d": 1094.2,
+      "heikinAvg30d": 2.669
     },
     {
       "block": 28,
       "label": "13:30~14:00",
       "boshu": 1021,
-      "ouatsu": 1478.599,
-      "saikou": 10,
-      "heikin": 1.84,
-      "boshuAvg30d": 1089.5,
-      "heikinAvg30d": 2.928
+      "ouatsu": 1783.533,
+      "saikou": 7.04,
+      "heikin": 2.01,
+      "boshuAvg30d": 1088.8,
+      "heikinAvg30d": 2.903
     },
     {
       "block": 29,
       "label": "14:00~14:30",
       "boshu": 1020,
-      "ouatsu": 1466.29,
-      "saikou": 10,
-      "heikin": 2.31,
-      "boshuAvg30d": 1085.7,
-      "heikinAvg30d": 2.901
+      "ouatsu": 1721.49,
+      "saikou": 7.48,
+      "heikin": 2.02,
+      "boshuAvg30d": 1084.9,
+      "heikinAvg30d": 2.893
     },
     {
       "block": 30,
       "label": "14:30~15:00",
       "boshu": 1016,
-      "ouatsu": 1414.295,
-      "saikou": 10,
-      "heikin": 2.73,
-      "boshuAvg30d": 1081.1,
+      "ouatsu": 1786.664,
+      "saikou": 8.4,
+      "heikin": 2.15,
+      "boshuAvg30d": 1080.4,
       "heikinAvg30d": 3.081
     },
     {
       "block": 31,
       "label": "15:00~15:30",
       "boshu": 1087,
-      "ouatsu": 1444.931,
-      "saikou": 10,
-      "heikin": 2.87,
-      "boshuAvg30d": 1143.5,
-      "heikinAvg30d": 3.075
+      "ouatsu": 1764.559,
+      "saikou": 9.39,
+      "heikin": 2.7,
+      "boshuAvg30d": 1142.8,
+      "heikinAvg30d": 3.067
     },
     {
       "block": 32,
       "label": "15:30~16:00",
       "boshu": 1088,
-      "ouatsu": 1495.99,
-      "saikou": 10,
-      "heikin": 4.06,
-      "boshuAvg30d": 1144.2,
-      "heikinAvg30d": 3.254
+      "ouatsu": 1891.141,
+      "saikou": 9.7,
+      "heikin": 2.24,
+      "boshuAvg30d": 1143.5,
+      "heikinAvg30d": 3.303
     },
     {
       "block": 33,
       "label": "16:00~16:30",
       "boshu": 1089,
-      "ouatsu": 1399.852,
-      "saikou": 10,
-      "heikin": 4.07,
-      "boshuAvg30d": 1144.9,
-      "heikinAvg30d": 3.397
+      "ouatsu": 1718.527,
+      "saikou": 9.91,
+      "heikin": 2.71,
+      "boshuAvg30d": 1144.2,
+      "heikinAvg30d": 3.416
     },
     {
       "block": 34,
       "label": "16:30~17:00",
       "boshu": 1085,
-      "ouatsu": 1221.846,
-      "saikou": 10,
-      "heikin": 4.6,
-      "boshuAvg30d": 1141.5,
-      "heikinAvg30d": 3.478
+      "ouatsu": 1575.091,
+      "saikou": 9.91,
+      "heikin": 3.07,
+      "boshuAvg30d": 1140.8,
+      "heikinAvg30d": 3.497
     },
     {
       "block": 35,
       "label": "17:00~17:30",
       "boshu": 1083,
-      "ouatsu": 1174.112,
-      "saikou": 10,
-      "heikin": 4.13,
-      "boshuAvg30d": 1138.5,
-      "heikinAvg30d": 3.485
+      "ouatsu": 1475.829,
+      "saikou": 9.98,
+      "heikin": 3.56,
+      "boshuAvg30d": 1137.8,
+      "heikinAvg30d": 3.486
     },
     {
       "block": 36,
       "label": "17:30~18:00",
       "boshu": 1078,
-      "ouatsu": 1136.653,
-      "saikou": 9.91,
-      "heikin": 4.07,
-      "boshuAvg30d": 1133.5,
-      "heikinAvg30d": 3.462
+      "ouatsu": 1386.998,
+      "saikou": 10,
+      "heikin": 3.56,
+      "boshuAvg30d": 1132.8,
+      "heikinAvg30d": 3.459
     },
     {
       "block": 37,
       "label": "18:00~18:30",
       "boshu": 1074,
-      "ouatsu": 1074.81,
-      "saikou": 10,
-      "heikin": 4.32,
-      "boshuAvg30d": 1129.9,
-      "heikinAvg30d": 3.436
+      "ouatsu": 1358.73,
+      "saikou": 9.7,
+      "heikin": 2.77,
+      "boshuAvg30d": 1129.2,
+      "heikinAvg30d": 3.443
     },
     {
       "block": 38,
       "label": "18:30~19:00",
       "boshu": 1073,
-      "ouatsu": 1183.676,
-      "saikou": 10,
-      "heikin": 4.18,
-      "boshuAvg30d": 1129.2,
-      "heikinAvg30d": 3.369
+      "ouatsu": 1327.727,
+      "saikou": 9.8,
+      "heikin": 2.58,
+      "boshuAvg30d": 1128.5,
+      "heikinAvg30d": 3.39
     },
     {
       "block": 39,
       "label": "19:00~19:30",
       "boshu": 1074,
-      "ouatsu": 1135.62,
-      "saikou": 9.95,
-      "heikin": 3.63,
-      "boshuAvg30d": 1129.9,
-      "heikinAvg30d": 3.221
+      "ouatsu": 1432.144,
+      "saikou": 10,
+      "heikin": 3.12,
+      "boshuAvg30d": 1129.2,
+      "heikinAvg30d": 3.218
     },
     {
       "block": 40,
       "label": "19:30~20:00",
       "boshu": 1071,
-      "ouatsu": 1178.17,
-      "saikou": 9.95,
-      "heikin": 3.51,
-      "boshuAvg30d": 1127.2,
-      "heikinAvg30d": 3.136
+      "ouatsu": 1399.504,
+      "saikou": 10,
+      "heikin": 2.97,
+      "boshuAvg30d": 1126.5,
+      "heikinAvg30d": 3.129
     },
     {
       "block": 41,
       "label": "20:00~20:30",
       "boshu": 1068,
-      "ouatsu": 1294.773,
-      "saikou": 9.91,
-      "heikin": 3.86,
-      "boshuAvg30d": 1123.0,
-      "heikinAvg30d": 3.071
+      "ouatsu": 1491.827,
+      "saikou": 10,
+      "heikin": 3.2,
+      "boshuAvg30d": 1122.4,
+      "heikinAvg30d": 3.088
     },
     {
       "block": 42,
       "label": "20:30~21:00",
       "boshu": 1067,
-      "ouatsu": 1225.676,
-      "saikou": 9.95,
-      "heikin": 3.03,
-      "boshuAvg30d": 1121.9,
-      "heikinAvg30d": 2.99
+      "ouatsu": 1497.361,
+      "saikou": 10,
+      "heikin": 3.04,
+      "boshuAvg30d": 1121.2,
+      "heikinAvg30d": 2.972
     },
     {
       "block": 43,
       "label": "21:00~21:30",
       "boshu": 977,
-      "ouatsu": 1259.643,
-      "saikou": 9.95,
-      "heikin": 2.62,
-      "boshuAvg30d": 1032.2,
-      "heikinAvg30d": 2.903
+      "ouatsu": 1684.414,
+      "saikou": 9.91,
+      "heikin": 2.31,
+      "boshuAvg30d": 1031.5,
+      "heikinAvg30d": 2.881
     },
     {
       "block": 44,
       "label": "21:30~22:00",
       "boshu": 978,
-      "ouatsu": 1382.678,
+      "ouatsu": 1749.023,
       "saikou": 9.7,
-      "heikin": 3.24,
-      "boshuAvg30d": 1033.8,
-      "heikinAvg30d": 2.989
+      "heikin": 3.28,
+      "boshuAvg30d": 1033.0,
+      "heikinAvg30d": 2.995
     },
     {
       "block": 45,
       "label": "22:00~22:30",
       "boshu": 978,
-      "ouatsu": 1499.544,
-      "saikou": 10,
-      "heikin": 3.46,
-      "boshuAvg30d": 1033.5,
-      "heikinAvg30d": 2.926
+      "ouatsu": 1740.587,
+      "saikou": 9.91,
+      "heikin": 2.83,
+      "boshuAvg30d": 1032.8,
+      "heikinAvg30d": 2.933
     },
     {
       "block": 46,
       "label": "22:30~23:00",
       "boshu": 969,
-      "ouatsu": 1525.965,
+      "ouatsu": 1536.563,
       "saikou": 9.7,
-      "heikin": 2.59,
-      "boshuAvg30d": 1025.1,
-      "heikinAvg30d": 2.663
+      "heikin": 1.96,
+      "boshuAvg30d": 1024.3,
+      "heikinAvg30d": 2.657
     },
     {
       "block": 47,
       "label": "23:00~23:30",
       "boshu": 959,
-      "ouatsu": 1619.812,
-      "saikou": 9.7,
-      "heikin": 3.21,
-      "boshuAvg30d": 1015.7,
-      "heikinAvg30d": 2.65
+      "ouatsu": 1552.042,
+      "saikou": 9.91,
+      "heikin": 2.34,
+      "boshuAvg30d": 1014.8,
+      "heikinAvg30d": 2.683
     },
     {
       "block": 48,
       "label": "23:30~24:00",
       "boshu": 951,
-      "ouatsu": 1411.751,
-      "saikou": 9.7,
-      "heikin": 2.47,
-      "boshuAvg30d": 1007.7,
-      "heikinAvg30d": 2.442
+      "ouatsu": 1533.703,
+      "saikou": 9.91,
+      "heikin": 2.32,
+      "boshuAvg30d": 1006.8,
+      "heikinAvg30d": 2.447
     }
   ],
   "areaOrder": [
@@ -524,481 +524,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 47,
-        "ouatsu": 32.808,
-        "saikou": 10,
-        "heikin": 9.1,
-        "boshuAvg30d": 47.9,
-        "heikinAvg30d": 5.657
+        "ouatsu": 144.308,
+        "saikou": 9.6,
+        "heikin": 3.84,
+        "boshuAvg30d": 47.8,
+        "heikinAvg30d": 5.771
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 47,
-        "ouatsu": 119.218,
-        "saikou": 9.91,
-        "heikin": 9.28,
-        "boshuAvg30d": 47.9,
-        "heikinAvg30d": 6.132
+        "ouatsu": 190.708,
+        "saikou": 10,
+        "heikin": 6.47,
+        "boshuAvg30d": 47.8,
+        "heikinAvg30d": 6.149
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 47,
-        "ouatsu": 115.936,
-        "saikou": 9.6,
-        "heikin": 7.11,
-        "boshuAvg30d": 47.9,
-        "heikinAvg30d": 5.779
+        "ouatsu": 160.59,
+        "saikou": 10,
+        "heikin": 4.8,
+        "boshuAvg30d": 47.8,
+        "heikinAvg30d": 5.748
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 47,
-        "ouatsu": 107.218,
-        "saikou": 9.91,
-        "heikin": 9.4,
-        "boshuAvg30d": 47.9,
-        "heikinAvg30d": 6.337
+        "ouatsu": 162.708,
+        "saikou": 10,
+        "heikin": 7.01,
+        "boshuAvg30d": 47.8,
+        "heikinAvg30d": 6.395
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 47,
-        "ouatsu": 111.108,
-        "saikou": 9.91,
-        "heikin": 9.39,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 6.217
+        "ouatsu": 216.708,
+        "saikou": 10,
+        "heikin": 6.23,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 6.283
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 47,
-        "ouatsu": 105.436,
-        "saikou": 9.6,
-        "heikin": 7.3,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 6.429
+        "ouatsu": 185.518,
+        "saikou": 10,
+        "heikin": 3.57,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 6.395
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 46,
-        "ouatsu": 151.208,
+        "ouatsu": 148.718,
         "saikou": 9.91,
-        "heikin": 9.23,
-        "boshuAvg30d": 46.9,
-        "heikinAvg30d": 7.039
+        "heikin": 9.22,
+        "boshuAvg30d": 46.8,
+        "heikinAvg30d": 7.102
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 46,
-        "ouatsu": 151.208,
-        "saikou": 9.91,
-        "heikin": 9.3,
-        "boshuAvg30d": 46.9,
-        "heikinAvg30d": 6.7
+        "ouatsu": 150.708,
+        "saikou": 10,
+        "heikin": 9.29,
+        "boshuAvg30d": 46.8,
+        "heikinAvg30d": 6.77
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 47,
-        "ouatsu": 123.908,
-        "saikou": 9.3,
-        "heikin": 6.82,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 7.02
+        "ouatsu": 118.498,
+        "saikou": 10,
+        "heikin": 6.87,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 6.947
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 47,
-        "ouatsu": 153.108,
+        "ouatsu": 150.708,
         "saikou": 9.91,
-        "heikin": 9.24,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 7.053
+        "heikin": 9.21,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 7.113
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 47,
-        "ouatsu": 115.378,
-        "saikou": 9.7,
-        "heikin": 7.38,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 7.039
+        "ouatsu": 120.488,
+        "saikou": 10,
+        "heikin": 7.09,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 7.109
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 47,
-        "ouatsu": 151.118,
-        "saikou": 9.91,
-        "heikin": 9.33,
-        "boshuAvg30d": 47.6,
-        "heikinAvg30d": 6.703
+        "ouatsu": 150.708,
+        "saikou": 10,
+        "heikin": 9.29,
+        "boshuAvg30d": 47.5,
+        "heikinAvg30d": 6.833
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 48,
-        "ouatsu": 118.598,
-        "saikou": 10,
-        "heikin": 7.48,
-        "boshuAvg30d": 48.6,
-        "heikinAvg30d": 6.733
+        "ouatsu": 114.448,
+        "saikou": 9.7,
+        "heikin": 6.9,
+        "boshuAvg30d": 48.5,
+        "heikinAvg30d": 6.743
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 48,
-        "ouatsu": 153.108,
-        "saikou": 9.91,
-        "heikin": 9.2,
-        "boshuAvg30d": 48.9,
-        "heikinAvg30d": 7.067
+        "ouatsu": 152.608,
+        "saikou": 10,
+        "heikin": 9.16,
+        "boshuAvg30d": 48.8,
+        "heikinAvg30d": 7.132
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 49,
-        "ouatsu": 114.567,
+        "ouatsu": 87.438,
         "saikou": 9.7,
-        "heikin": 7.25,
-        "boshuAvg30d": 49.6,
-        "heikinAvg30d": 6.927
+        "heikin": 7.3,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 6.878
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 49,
-        "ouatsu": 151.208,
-        "saikou": 9.91,
-        "heikin": 9.18,
-        "boshuAvg30d": 49.6,
-        "heikinAvg30d": 7.446
+        "ouatsu": 121.708,
+        "saikou": 10,
+        "heikin": 9.25,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 7.64
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 49,
-        "ouatsu": 118.748,
+        "ouatsu": 167.438,
         "saikou": 9.7,
-        "heikin": 7.3,
-        "boshuAvg30d": 49.6,
-        "heikinAvg30d": 6.776
+        "heikin": 4.97,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 6.894
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 49,
-        "ouatsu": 151.118,
+        "ouatsu": 171.308,
         "saikou": 9.91,
-        "heikin": 9.21,
-        "boshuAvg30d": 49.6,
-        "heikinAvg30d": 6.249
+        "heikin": 8.6,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 6.461
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 49,
-        "ouatsu": 113.858,
+        "ouatsu": 158.66,
         "saikou": 9.6,
-        "heikin": 7.08,
-        "boshuAvg30d": 49.9,
-        "heikinAvg30d": 6.559
+        "heikin": 3.29,
+        "boshuAvg30d": 49.8,
+        "heikinAvg30d": 6.684
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 50,
-        "ouatsu": 119.198,
+        "ouatsu": 155.418,
         "saikou": 9.7,
-        "heikin": 7.21,
-        "boshuAvg30d": 50.9,
-        "heikinAvg30d": 6.353
+        "heikin": 3.34,
+        "boshuAvg30d": 50.8,
+        "heikinAvg30d": 6.488
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 50,
-        "ouatsu": 118.828,
+        "ouatsu": 148.918,
         "saikou": 9.7,
-        "heikin": 7.2,
-        "boshuAvg30d": 50.9,
-        "heikinAvg30d": 6.391
+        "heikin": 3.29,
+        "boshuAvg30d": 50.8,
+        "heikinAvg30d": 6.451
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 51,
-        "ouatsu": 70.918,
+        "ouatsu": 172.148,
         "saikou": 9.6,
-        "heikin": 7.19,
-        "boshuAvg30d": 51.9,
-        "heikinAvg30d": 6.321
+        "heikin": 3.06,
+        "boshuAvg30d": 51.8,
+        "heikinAvg30d": 6.405
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 51,
-        "ouatsu": 87.898,
+        "ouatsu": 150.968,
         "saikou": 9.7,
-        "heikin": 7.16,
-        "boshuAvg30d": 51.9,
-        "heikinAvg30d": 6.41
+        "heikin": 3.11,
+        "boshuAvg30d": 51.8,
+        "heikinAvg30d": 6.529
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 51,
-        "ouatsu": 151,
+        "ouatsu": 150.968,
         "saikou": 9.1,
-        "heikin": 3.02,
-        "boshuAvg30d": 51.9,
-        "heikinAvg30d": 6.703
+        "heikin": 3,
+        "boshuAvg30d": 51.8,
+        "heikinAvg30d": 6.618
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 51,
-        "ouatsu": 166.835,
+        "ouatsu": 161.9,
         "saikou": 6.2,
-        "heikin": 2.24,
-        "boshuAvg30d": 51.6,
-        "heikinAvg30d": 4.995
+        "heikin": 2.17,
+        "boshuAvg30d": 51.5,
+        "heikinAvg30d": 4.979
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 51,
-        "ouatsu": 151,
-        "saikou": 4.6,
-        "heikin": 1.87,
-        "boshuAvg30d": 51.6,
-        "heikinAvg30d": 5.436
+        "ouatsu": 150.9,
+        "saikou": 4.74,
+        "heikin": 1.83,
+        "boshuAvg30d": 51.5,
+        "heikinAvg30d": 5.324
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 51,
-        "ouatsu": 151,
+        "ouatsu": 159.4,
         "saikou": 8.9,
-        "heikin": 2.78,
-        "boshuAvg30d": 51.6,
-        "heikinAvg30d": 6.028
+        "heikin": 3.01,
+        "boshuAvg30d": 51.5,
+        "heikinAvg30d": 6.022
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 50,
-        "ouatsu": 93.968,
+        "ouatsu": 148.468,
         "saikou": 6.89,
-        "heikin": 5.27,
-        "boshuAvg30d": 50.6,
-        "heikinAvg30d": 6.161
+        "heikin": 2.75,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 6.228
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 50,
-        "ouatsu": 98.968,
+        "ouatsu": 162.53,
         "saikou": 7.34,
-        "heikin": 4.08,
-        "boshuAvg30d": 50.6,
-        "heikinAvg30d": 5.652
+        "heikin": 3.73,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 5.703
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 50,
-        "ouatsu": 92,
+        "ouatsu": 201.5,
         "saikou": 8.4,
-        "heikin": 6.1,
+        "heikin": 4.47,
         "boshuAvg30d": 50.3,
-        "heikinAvg30d": 5.772
+        "heikinAvg30d": 5.896
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 50,
-        "ouatsu": 67,
+        "ouatsu": 96.5,
         "saikou": 9,
-        "heikin": 6.82,
+        "heikin": 6.8,
         "boshuAvg30d": 50.3,
-        "heikinAvg30d": 6.135
+        "heikinAvg30d": 6.154
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 50,
-        "ouatsu": 80.6,
+        "ouatsu": 123.468,
         "saikou": 9.7,
-        "heikin": 7.43,
+        "heikin": 7.11,
         "boshuAvg30d": 50.3,
-        "heikinAvg30d": 7.465
+        "heikinAvg30d": 7.476
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 51,
-        "ouatsu": 119.218,
+        "ouatsu": 110.708,
         "saikou": 9.91,
-        "heikin": 9.12,
+        "heikin": 9.18,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 7.865
+        "heikinAvg30d": 7.924
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 51,
-        "ouatsu": 91.598,
-        "saikou": 9.7,
-        "heikin": 7.2,
+        "ouatsu": 80.708,
+        "saikou": 9.91,
+        "heikin": 9.6,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 8.005
+        "heikinAvg30d": 7.991
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 51,
-        "ouatsu": 54.138,
+        "ouatsu": 52.5,
         "saikou": 9.7,
-        "heikin": 9.04,
+        "heikin": 7.12,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 7.703
+        "heikinAvg30d": 7.768
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 51,
-        "ouatsu": 111.108,
+        "ouatsu": 118.718,
         "saikou": 9.91,
-        "heikin": 9.31,
+        "heikin": 9.23,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 7.84
+        "heikinAvg30d": 7.923
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 51,
-        "ouatsu": 63.978,
+        "ouatsu": 94.398,
         "saikou": 9.7,
-        "heikin": 7.76,
+        "heikin": 6.88,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 7.229
+        "heikinAvg30d": 7.217
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 51,
-        "ouatsu": 149.218,
-        "saikou": 9.91,
-        "heikin": 9.09,
+        "ouatsu": 122.498,
+        "saikou": 9.7,
+        "heikin": 6.65,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 6.967
+        "heikinAvg30d": 7.101
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 51,
-        "ouatsu": 110.648,
-        "saikou": 9.7,
-        "heikin": 7.27,
+        "ouatsu": 148.718,
+        "saikou": 9.91,
+        "heikin": 9.05,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 6.804
+        "heikinAvg30d": 6.78
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 51,
-        "ouatsu": 151.118,
-        "saikou": 9.91,
-        "heikin": 9.06,
+        "ouatsu": 143.598,
+        "saikou": 9.5,
+        "heikin": 8.18,
         "boshuAvg30d": 51.0,
-        "heikinAvg30d": 6.366
+        "heikinAvg30d": 6.463
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 50,
-        "ouatsu": 149.218,
+        "ouatsu": 187.718,
         "saikou": 9.91,
-        "heikin": 9.02,
+        "heikin": 8.19,
         "boshuAvg30d": 50.0,
-        "heikinAvg30d": 5.772
+        "heikinAvg30d": 5.817
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 50,
-        "ouatsu": 112.681,
+        "ouatsu": 183.498,
         "saikou": 9.5,
-        "heikin": 7.11,
+        "heikin": 7.93,
         "boshuAvg30d": 50.0,
-        "heikinAvg30d": 6.366
+        "heikinAvg30d": 6.347
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 50,
-        "ouatsu": 100.918,
-        "saikou": 9.7,
-        "heikin": 7.03,
+        "ouatsu": 228.718,
+        "saikou": 9.91,
+        "heikin": 4.64,
         "boshuAvg30d": 50.0,
-        "heikinAvg30d": 6.613
+        "heikinAvg30d": 6.591
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 50,
-        "ouatsu": 114.668,
+        "ouatsu": 201.598,
         "saikou": 9.7,
-        "heikin": 6.96,
-        "boshuAvg30d": 50.6,
-        "heikinAvg30d": 6.865
+        "heikin": 7.91,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 6.845
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 50,
-        "ouatsu": 100.918,
-        "saikou": 9.7,
-        "heikin": 6.43,
+        "ouatsu": 228.718,
+        "saikou": 9.91,
+        "heikin": 6.46,
         "boshuAvg30d": 50.3,
-        "heikinAvg30d": 6.978
+        "heikinAvg30d": 6.881
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 50,
-        "ouatsu": 114.318,
+        "ouatsu": 201.598,
         "saikou": 9.7,
-        "heikin": 6.4,
-        "boshuAvg30d": 50.6,
-        "heikinAvg30d": 6.316
+        "heikin": 3.35,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 6.216
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 49,
-        "ouatsu": 102.818,
-        "saikou": 9.7,
-        "heikin": 7.26,
-        "boshuAvg30d": 49.6,
-        "heikinAvg30d": 6.868
+        "ouatsu": 228.718,
+        "saikou": 9.91,
+        "heikin": 6.84,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 6.821
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 50,
-        "ouatsu": 100.918,
-        "saikou": 9.7,
-        "heikin": 7.11,
-        "boshuAvg30d": 50.6,
-        "heikinAvg30d": 6.165
+        "ouatsu": 228.718,
+        "saikou": 9.91,
+        "heikin": 5.52,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 6.085
       }
     ],
     "東北": [
@@ -1006,481 +1006,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 120,
-        "ouatsu": 89.39,
-        "saikou": 3.89,
-        "heikin": 2.68,
-        "boshuAvg30d": 112.6,
-        "heikinAvg30d": 4.207
+        "ouatsu": 118.045,
+        "saikou": 4.4,
+        "heikin": 2.14,
+        "boshuAvg30d": 112.5,
+        "heikinAvg30d": 4.226
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 120,
-        "ouatsu": 101.86,
-        "saikou": 2.52,
-        "heikin": 1.91,
-        "boshuAvg30d": 112.6,
-        "heikinAvg30d": 4.578
+        "ouatsu": 164.08,
+        "saikou": 2.49,
+        "heikin": 1.97,
+        "boshuAvg30d": 112.5,
+        "heikinAvg30d": 4.568
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 120,
-        "ouatsu": 101.86,
-        "saikou": 2.49,
-        "heikin": 1.74,
-        "boshuAvg30d": 112.6,
-        "heikinAvg30d": 4.86
+        "ouatsu": 162.18,
+        "saikou": 2.5,
+        "heikin": 2.03,
+        "boshuAvg30d": 112.5,
+        "heikinAvg30d": 4.848
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 120,
-        "ouatsu": 151.82,
-        "saikou": 5.08,
-        "heikin": 3.53,
-        "boshuAvg30d": 112.6,
-        "heikinAvg30d": 4.543
+        "ouatsu": 172.003,
+        "saikou": 2.57,
+        "heikin": 1.9,
+        "boshuAvg30d": 112.5,
+        "heikinAvg30d": 4.59
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 119,
-        "ouatsu": 148.09,
-        "saikou": 5.09,
-        "heikin": 3.71,
-        "boshuAvg30d": 111.9,
-        "heikinAvg30d": 4.126
+        "ouatsu": 168.005,
+        "saikou": 2.57,
+        "heikin": 1.92,
+        "boshuAvg30d": 111.7,
+        "heikinAvg30d": 4.179
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 120,
-        "ouatsu": 150.02,
-        "saikou": 4.5,
-        "heikin": 3.27,
-        "boshuAvg30d": 112.6,
-        "heikinAvg30d": 4.187
+        "ouatsu": 172.003,
+        "saikou": 2.63,
+        "heikin": 2.07,
+        "boshuAvg30d": 112.5,
+        "heikinAvg30d": 4.226
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 119,
-        "ouatsu": 151.82,
-        "saikou": 4.5,
-        "heikin": 4.01,
-        "boshuAvg30d": 120.2,
-        "heikinAvg30d": 3.852
+        "ouatsu": 124.003,
+        "saikou": 4.51,
+        "heikin": 2.24,
+        "boshuAvg30d": 120.1,
+        "heikinAvg30d": 3.918
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 119,
-        "ouatsu": 150.02,
-        "saikou": 4.42,
-        "heikin": 4.28,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 3.746
+        "ouatsu": 124.003,
+        "saikou": 4.51,
+        "heikin": 2.19,
+        "boshuAvg30d": 120.3,
+        "heikinAvg30d": 3.812
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 119,
-        "ouatsu": 139.35,
-        "saikou": 4.41,
-        "heikin": 4.11,
-        "boshuAvg30d": 120.2,
-        "heikinAvg30d": 3.795
+        "ouatsu": 124.003,
+        "saikou": 4.47,
+        "heikin": 2.09,
+        "boshuAvg30d": 120.1,
+        "heikinAvg30d": 3.853
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 119,
-        "ouatsu": 139.25,
-        "saikou": 4.24,
-        "heikin": 3.26,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 4.111
+        "ouatsu": 111.433,
+        "saikou": 4.26,
+        "heikin": 2.29,
+        "boshuAvg30d": 120.3,
+        "heikinAvg30d": 4.131
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 119,
-        "ouatsu": 137.32,
-        "saikou": 4.11,
-        "heikin": 3.24,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 3.977
+        "ouatsu": 111.433,
+        "saikou": 4.26,
+        "heikin": 2.16,
+        "boshuAvg30d": 120.3,
+        "heikinAvg30d": 3.965
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 119,
-        "ouatsu": 151.82,
-        "saikou": 4.28,
-        "heikin": 2.97,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 3.766
+        "ouatsu": 124.003,
+        "saikou": 3.69,
+        "heikin": 2,
+        "boshuAvg30d": 120.3,
+        "heikinAvg30d": 3.751
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 126,
-        "ouatsu": 127.82,
-        "saikou": 4.09,
-        "heikin": 2.28,
-        "boshuAvg30d": 127.5,
-        "heikinAvg30d": 3.865
+        "ouatsu": 100.003,
+        "saikou": 3.49,
+        "heikin": 1.86,
+        "boshuAvg30d": 127.3,
+        "heikinAvg30d": 3.833
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 129,
-        "ouatsu": 100.055,
-        "saikou": 8.08,
-        "heikin": 4.16,
-        "boshuAvg30d": 130.5,
-        "heikinAvg30d": 3.649
+        "ouatsu": 92.14,
+        "saikou": 8.18,
+        "heikin": 4.22,
+        "boshuAvg30d": 130.3,
+        "heikinAvg30d": 3.672
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 132,
-        "ouatsu": 101.855,
-        "saikou": 7.96,
-        "heikin": 4.16,
-        "boshuAvg30d": 133.8,
-        "heikinAvg30d": 3.891
+        "ouatsu": 95.84,
+        "saikou": 8.18,
+        "heikin": 3.99,
+        "boshuAvg30d": 133.6,
+        "heikinAvg30d": 3.939
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 134,
-        "ouatsu": 89.285,
-        "saikou": 7.21,
-        "heikin": 4.14,
-        "boshuAvg30d": 135.8,
-        "heikinAvg30d": 4.151
+        "ouatsu": 89.233,
+        "saikou": 7.46,
+        "heikin": 3.98,
+        "boshuAvg30d": 135.6,
+        "heikinAvg30d": 4.169
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 134,
-        "ouatsu": 101.855,
-        "saikou": 3.96,
-        "heikin": 2.22,
-        "boshuAvg30d": 135.8,
-        "heikinAvg30d": 4.056
+        "ouatsu": 125.803,
+        "saikou": 4.97,
+        "heikin": 2.34,
+        "boshuAvg30d": 135.6,
+        "heikinAvg30d": 4.007
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 134,
-        "ouatsu": 101.855,
-        "saikou": 3.13,
-        "heikin": 1.92,
-        "boshuAvg30d": 135.8,
-        "heikinAvg30d": 4.374
+        "ouatsu": 125.803,
+        "saikou": 7.46,
+        "heikin": 4.13,
+        "boshuAvg30d": 135.6,
+        "heikinAvg30d": 4.215
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 55,
-        "ouatsu": 103.851,
-        "saikou": 6.53,
-        "heikin": 2.04,
-        "boshuAvg30d": 71.4,
-        "heikinAvg30d": 4.09
+        "ouatsu": 127.799,
+        "saikou": 4.97,
+        "heikin": 2.53,
+        "boshuAvg30d": 71.2,
+        "heikinAvg30d": 4.007
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 56,
-        "ouatsu": 101.855,
-        "saikou": 3.13,
-        "heikin": 1.91,
-        "boshuAvg30d": 72.4,
-        "heikinAvg30d": 4.297
+        "ouatsu": 119.799,
+        "saikou": 2.13,
+        "heikin": 1.85,
+        "boshuAvg30d": 72.2,
+        "heikinAvg30d": 4.196
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 58,
-        "ouatsu": 110.096,
-        "saikou": 2.38,
-        "heikin": 1.79,
-        "boshuAvg30d": 68.7,
-        "heikinAvg30d": 4.623
+        "ouatsu": 103.195,
+        "saikou": 3.38,
+        "heikin": 3.16,
+        "boshuAvg30d": 68.5,
+        "heikinAvg30d": 4.505
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 59,
-        "ouatsu": 82.156,
-        "saikou": 2.7,
-        "heikin": 2.35,
-        "boshuAvg30d": 69.7,
-        "heikinAvg30d": 4.536
+        "ouatsu": 88.119,
+        "saikou": 3.27,
+        "heikin": 3.07,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 4.445
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 60,
-        "ouatsu": 86.312,
-        "saikou": 2.7,
-        "heikin": 2.17,
-        "boshuAvg30d": 70.4,
-        "heikinAvg30d": 4.642
+        "ouatsu": 88.098,
+        "saikou": 3.8,
+        "heikin": 3.01,
+        "boshuAvg30d": 70.2,
+        "heikinAvg30d": 4.531
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 60,
-        "ouatsu": 73.742,
-        "saikou": 2.7,
-        "heikin": 2.54,
-        "boshuAvg30d": 70.4,
-        "heikinAvg30d": 4.714
+        "ouatsu": 73.598,
+        "saikou": 3.81,
+        "heikin": 3.69,
+        "boshuAvg30d": 70.2,
+        "heikinAvg30d": 4.606
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 56,
-        "ouatsu": 69.816,
-        "saikou": 3.53,
-        "heikin": 3.4,
-        "boshuAvg30d": 69.0,
-        "heikinAvg30d": 5.064
+        "ouatsu": 71.599,
+        "saikou": 4.46,
+        "heikin": 4.3,
+        "boshuAvg30d": 68.8,
+        "heikinAvg30d": 4.957
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 56,
-        "ouatsu": 71.746,
-        "saikou": 3.3,
-        "heikin": 3.3,
-        "boshuAvg30d": 69.0,
-        "heikinAvg30d": 4.989
+        "ouatsu": 71.599,
+        "saikou": 4.43,
+        "heikin": 4.27,
+        "boshuAvg30d": 68.8,
+        "heikinAvg30d": 4.887
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 56,
-        "ouatsu": 87.606,
-        "saikou": 2.6,
-        "heikin": 2.22,
-        "boshuAvg30d": 69.0,
-        "heikinAvg30d": 4.745
+        "ouatsu": 94.042,
+        "saikou": 3.67,
+        "heikin": 3.67,
+        "boshuAvg30d": 68.8,
+        "heikinAvg30d": 4.618
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 55,
-        "ouatsu": 85.706,
-        "saikou": 2.57,
-        "heikin": 2.17,
-        "boshuAvg30d": 68.0,
-        "heikinAvg30d": 4.87
+        "ouatsu": 81.472,
+        "saikou": 2.5,
+        "heikin": 2.43,
+        "boshuAvg30d": 67.8,
+        "heikinAvg30d": 4.737
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 56,
-        "ouatsu": 85.676,
-        "saikou": 6.49,
-        "heikin": 2.43,
-        "boshuAvg30d": 65.8,
-        "heikinAvg30d": 4.778
+        "ouatsu": 94.006,
+        "saikou": 2.13,
+        "heikin": 2.13,
+        "boshuAvg30d": 65.7,
+        "heikinAvg30d": 4.669
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 54,
-        "ouatsu": 137.516,
-        "saikou": 4.67,
-        "heikin": 2.63,
-        "boshuAvg30d": 64.1,
-        "heikinAvg30d": 3.99
+        "ouatsu": 113.448,
+        "saikou": 4.13,
+        "heikin": 2.32,
+        "boshuAvg30d": 63.9,
+        "heikinAvg30d": 3.949
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 136,
-        "ouatsu": 139.416,
-        "saikou": 6.49,
-        "heikin": 3.08,
-        "boshuAvg30d": 136.9,
-        "heikinAvg30d": 3.457
+        "ouatsu": 127.948,
+        "saikou": 4.46,
+        "heikin": 2.51,
+        "boshuAvg30d": 136.8,
+        "heikinAvg30d": 3.468
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 136,
-        "ouatsu": 139.452,
-        "saikou": 10,
-        "heikin": 7.09,
-        "boshuAvg30d": 136.9,
-        "heikinAvg30d": 3.439
+        "ouatsu": 127.783,
+        "saikou": 8.18,
+        "heikin": 4.97,
+        "boshuAvg30d": 136.8,
+        "heikinAvg30d": 3.602
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 136,
-        "ouatsu": 117.252,
-        "saikou": 10,
-        "heikin": 6.21,
-        "boshuAvg30d": 136.9,
-        "heikinAvg30d": 3.327
+        "ouatsu": 125.787,
+        "saikou": 8.21,
+        "heikin": 6.07,
+        "boshuAvg30d": 136.8,
+        "heikinAvg30d": 3.427
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 135,
-        "ouatsu": 59.711,
-        "saikou": 9.9,
-        "heikin": 7.23,
-        "boshuAvg30d": 136.2,
-        "heikinAvg30d": 3.06
+        "ouatsu": 101.443,
+        "saikou": 8.18,
+        "heikin": 5.79,
+        "boshuAvg30d": 136.1,
+        "heikinAvg30d": 3.188
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 134,
-        "ouatsu": 59.515,
-        "saikou": 9.95,
-        "heikin": 7.4,
-        "boshuAvg30d": 135.2,
-        "heikinAvg30d": 3.228
+        "ouatsu": 99.447,
+        "saikou": 8.18,
+        "heikin": 5.49,
+        "boshuAvg30d": 135.1,
+        "heikinAvg30d": 3.366
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 132,
-        "ouatsu": 83.716,
-        "saikou": 9.9,
-        "heikin": 6.15,
-        "boshuAvg30d": 133.2,
-        "heikinAvg30d": 3.002
+        "ouatsu": 94.099,
+        "saikou": 9.8,
+        "heikin": 5.76,
+        "boshuAvg30d": 133.1,
+        "heikinAvg30d": 3.092
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 131,
-        "ouatsu": 85.48,
-        "saikou": 9.95,
-        "heikin": 7.61,
-        "boshuAvg30d": 132.5,
-        "heikinAvg30d": 3.083
+        "ouatsu": 99.56,
+        "saikou": 8.85,
+        "heikin": 5.86,
+        "boshuAvg30d": 132.3,
+        "heikinAvg30d": 3.245
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 131,
-        "ouatsu": 85.48,
-        "saikou": 8.85,
-        "heikin": 5.64,
-        "boshuAvg30d": 132.5,
-        "heikinAvg30d": 2.948
+        "ouatsu": 80.01,
+        "saikou": 9.8,
+        "heikin": 5.43,
+        "boshuAvg30d": 132.3,
+        "heikinAvg30d": 3.066
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 131,
-        "ouatsu": 61.48,
+        "ouatsu": 81.36,
         "saikou": 9.95,
-        "heikin": 5.49,
-        "boshuAvg30d": 132.5,
-        "heikinAvg30d": 3.066
+        "heikin": 4.24,
+        "boshuAvg30d": 132.3,
+        "heikinAvg30d": 3.147
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 131,
-        "ouatsu": 61.48,
+        "ouatsu": 80.01,
         "saikou": 9.95,
-        "heikin": 3.62,
-        "boshuAvg30d": 132.2,
-        "heikinAvg30d": 3.176
+        "heikin": 6.18,
+        "boshuAvg30d": 132.1,
+        "heikinAvg30d": 3.193
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 130,
-        "ouatsu": 87.265,
-        "saikou": 6.46,
-        "heikin": 3.92,
-        "boshuAvg30d": 131.5,
-        "heikinAvg30d": 3.227
+        "ouatsu": 103.814,
+        "saikou": 9.95,
+        "heikin": 4.26,
+        "boshuAvg30d": 131.3,
+        "heikinAvg30d": 3.259
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 131,
-        "ouatsu": 99.865,
+        "ouatsu": 105.164,
         "saikou": 9.95,
-        "heikin": 2.61,
-        "boshuAvg30d": 132.2,
-        "heikinAvg30d": 3.26
+        "heikin": 4.37,
+        "boshuAvg30d": 132.1,
+        "heikinAvg30d": 3.233
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 42,
-        "ouatsu": 103.82,
-        "saikou": 9.95,
-        "heikin": 1.7,
-        "boshuAvg30d": 43.2,
-        "heikinAvg30d": 2.393
+        "ouatsu": 107.752,
+        "saikou": 1.93,
+        "heikin": 1.27,
+        "boshuAvg30d": 43.1,
+        "heikinAvg30d": 2.401
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 42,
-        "ouatsu": 88.12,
-        "saikou": 6.96,
-        "heikin": 4.11,
-        "boshuAvg30d": 43.2,
-        "heikinAvg30d": 3.135
+        "ouatsu": 87.454,
+        "saikou": 7.62,
+        "heikin": 6.01,
+        "boshuAvg30d": 43.1,
+        "heikinAvg30d": 3.16
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 42,
-        "ouatsu": 88.12,
-        "saikou": 4.3,
-        "heikin": 3.18,
-        "boshuAvg30d": 43.2,
-        "heikinAvg30d": 2.977
+        "ouatsu": 91.452,
+        "saikou": 3.96,
+        "heikin": 2.74,
+        "boshuAvg30d": 43.1,
+        "heikinAvg30d": 3.032
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 41,
-        "ouatsu": 77.45,
-        "saikou": 2.45,
-        "heikin": 1.89,
-        "boshuAvg30d": 42.2,
-        "heikinAvg30d": 3.985
+        "ouatsu": 91.452,
+        "saikou": 1.62,
+        "heikin": 1.45,
+        "boshuAvg30d": 42.1,
+        "heikinAvg30d": 3.964
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 39,
-        "ouatsu": 79.25,
-        "saikou": 4.76,
-        "heikin": 3.8,
-        "boshuAvg30d": 40.5,
-        "heikinAvg30d": 4.117
+        "ouatsu": 63.553,
+        "saikou": 2.09,
+        "heikin": 1.28,
+        "boshuAvg30d": 40.3,
+        "heikinAvg30d": 4.157
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 39,
-        "ouatsu": 79.25,
-        "saikou": 4.1,
-        "heikin": 2.2,
-        "boshuAvg30d": 40.2,
-        "heikinAvg30d": 4.903
+        "ouatsu": 91.452,
+        "saikou": 2.73,
+        "heikin": 1.68,
+        "boshuAvg30d": 40.1,
+        "heikinAvg30d": 4.861
       }
     ],
     "東京": [
@@ -1488,481 +1488,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 136,
-        "ouatsu": 314.876,
-        "saikou": 4.27,
-        "heikin": 1.58,
-        "boshuAvg30d": 162.6,
-        "heikinAvg30d": 0.842
+        "ouatsu": 394.803,
+        "saikou": 2.23,
+        "heikin": 0.7,
+        "boshuAvg30d": 161.9,
+        "heikinAvg30d": 0.866
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 136,
-        "ouatsu": 363.023,
-        "saikou": 0.85,
-        "heikin": 0.51,
-        "boshuAvg30d": 162.6,
-        "heikinAvg30d": 0.87
+        "ouatsu": 460.274,
+        "saikou": 0.48,
+        "heikin": 0.39,
+        "boshuAvg30d": 161.9,
+        "heikinAvg30d": 0.861
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 136,
-        "ouatsu": 350.201,
-        "saikou": 1.26,
-        "heikin": 0.61,
-        "boshuAvg30d": 162.6,
-        "heikinAvg30d": 0.8
+        "ouatsu": 484.692,
+        "saikou": 1.1,
+        "heikin": 0.58,
+        "boshuAvg30d": 161.9,
+        "heikinAvg30d": 0.793
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 135,
-        "ouatsu": 366.342,
-        "saikou": 1.12,
-        "heikin": 0.51,
-        "boshuAvg30d": 161.9,
-        "heikinAvg30d": 0.786
+        "ouatsu": 477.884,
+        "saikou": 1.07,
+        "heikin": 0.63,
+        "boshuAvg30d": 161.1,
+        "heikinAvg30d": 0.776
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 134,
-        "ouatsu": 399.552,
-        "saikou": 0.9,
-        "heikin": 0.47,
-        "boshuAvg30d": 160.6,
-        "heikinAvg30d": 0.722
+        "ouatsu": 475.599,
+        "saikou": 1.15,
+        "heikin": 0.73,
+        "boshuAvg30d": 159.9,
+        "heikinAvg30d": 0.716
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 133,
-        "ouatsu": 482.089,
-        "saikou": 0.54,
-        "heikin": 0.41,
-        "boshuAvg30d": 159.5,
-        "heikinAvg30d": 0.784
+        "ouatsu": 429.225,
+        "saikou": 1.28,
+        "heikin": 0.73,
+        "boshuAvg30d": 158.8,
+        "heikinAvg30d": 0.775
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 131,
-        "ouatsu": 452.381,
-        "saikou": 0.62,
-        "heikin": 0.42,
-        "boshuAvg30d": 157.1,
-        "heikinAvg30d": 0.729
+        "ouatsu": 449.999,
+        "saikou": 1.23,
+        "heikin": 0.65,
+        "boshuAvg30d": 156.4,
+        "heikinAvg30d": 0.723
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 133,
-        "ouatsu": 491.26,
-        "saikou": 0.67,
-        "heikin": 0.42,
-        "boshuAvg30d": 159.1,
-        "heikinAvg30d": 0.823
+        "ouatsu": 450.485,
+        "saikou": 1.21,
+        "heikin": 0.61,
+        "boshuAvg30d": 158.4,
+        "heikinAvg30d": 0.817
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 133,
-        "ouatsu": 504.989,
-        "saikou": 0.5,
-        "heikin": 0.38,
-        "boshuAvg30d": 159.1,
-        "heikinAvg30d": 0.763
+        "ouatsu": 473.984,
+        "saikou": 1.15,
+        "heikin": 0.61,
+        "boshuAvg30d": 158.4,
+        "heikinAvg30d": 0.761
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 134,
-        "ouatsu": 495.255,
-        "saikou": 0.69,
-        "heikin": 0.34,
-        "boshuAvg30d": 160.1,
-        "heikinAvg30d": 0.745
+        "ouatsu": 483.212,
+        "saikou": 1.22,
+        "heikin": 0.61,
+        "boshuAvg30d": 159.4,
+        "heikinAvg30d": 0.743
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 134,
-        "ouatsu": 440.874,
-        "saikou": 0.76,
-        "heikin": 0.39,
-        "boshuAvg30d": 160.1,
-        "heikinAvg30d": 0.744
+        "ouatsu": 398.85,
+        "saikou": 1.22,
+        "heikin": 0.54,
+        "boshuAvg30d": 159.4,
+        "heikinAvg30d": 0.74
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 134,
-        "ouatsu": 461.193,
-        "saikou": 0.57,
-        "heikin": 0.34,
-        "boshuAvg30d": 160.1,
-        "heikinAvg30d": 0.832
+        "ouatsu": 333.597,
+        "saikou": 1.37,
+        "heikin": 0.48,
+        "boshuAvg30d": 159.4,
+        "heikinAvg30d": 0.822
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 155,
-        "ouatsu": 432.532,
-        "saikou": 0.84,
-        "heikin": 0.48,
-        "boshuAvg30d": 180.8,
-        "heikinAvg30d": 1.205
+        "ouatsu": 318.415,
+        "saikou": 1.11,
+        "heikin": 0.55,
+        "boshuAvg30d": 180.1,
+        "heikinAvg30d": 1.165
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 163,
-        "ouatsu": 384.223,
-        "saikou": 3,
-        "heikin": 1.18,
-        "boshuAvg30d": 188.8,
-        "heikinAvg30d": 1.497
+        "ouatsu": 315.862,
+        "saikou": 4.47,
+        "heikin": 1.42,
+        "boshuAvg30d": 188.1,
+        "heikinAvg30d": 1.467
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 168,
-        "ouatsu": 360.793,
-        "saikou": 3.95,
-        "heikin": 1.97,
-        "boshuAvg30d": 194.2,
-        "heikinAvg30d": 1.705
+        "ouatsu": 365.677,
+        "saikou": 3.24,
+        "heikin": 1.38,
+        "boshuAvg30d": 193.6,
+        "heikinAvg30d": 1.698
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 172,
-        "ouatsu": 493.287,
-        "saikou": 3.6,
-        "heikin": 1.78,
-        "boshuAvg30d": 198.5,
-        "heikinAvg30d": 1.616
+        "ouatsu": 365.677,
+        "saikou": 8.44,
+        "heikin": 2.1,
+        "boshuAvg30d": 197.8,
+        "heikinAvg30d": 1.636
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 172,
-        "ouatsu": 507.32,
-        "saikou": 1.62,
-        "heikin": 0.94,
-        "boshuAvg30d": 198.5,
-        "heikinAvg30d": 1.265
+        "ouatsu": 373.233,
+        "saikou": 2.85,
+        "heikin": 1.14,
+        "boshuAvg30d": 197.8,
+        "heikinAvg30d": 1.243
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 172,
-        "ouatsu": 344.75,
-        "saikou": 2.36,
-        "heikin": 0.86,
-        "boshuAvg30d": 198.5,
-        "heikinAvg30d": 1.576
+        "ouatsu": 352.604,
+        "saikou": 7.97,
+        "heikin": 1.53,
+        "boshuAvg30d": 197.8,
+        "heikinAvg30d": 1.573
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 163,
-        "ouatsu": 352.879,
-        "saikou": 4.88,
-        "heikin": 1.12,
-        "boshuAvg30d": 189.8,
-        "heikinAvg30d": 1.414
+        "ouatsu": 363.571,
+        "saikou": 1.5,
+        "heikin": 0.89,
+        "boshuAvg30d": 189.1,
+        "heikinAvg30d": 1.418
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 163,
-        "ouatsu": 373.705,
-        "saikou": 2.73,
-        "heikin": 0.79,
-        "boshuAvg30d": 189.9,
-        "heikinAvg30d": 1.39
+        "ouatsu": 381.228,
+        "saikou": 2,
+        "heikin": 0.84,
+        "boshuAvg30d": 189.2,
+        "heikinAvg30d": 1.382
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 163,
-        "ouatsu": 507.75,
-        "saikou": 1.35,
-        "heikin": 0.92,
-        "boshuAvg30d": 189.9,
-        "heikinAvg30d": 1.289
+        "ouatsu": 472.766,
+        "saikou": 0.96,
+        "heikin": 0.73,
+        "boshuAvg30d": 189.2,
+        "heikinAvg30d": 1.287
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 162,
-        "ouatsu": 502.071,
-        "saikou": 1.34,
-        "heikin": 0.97,
-        "boshuAvg30d": 189.2,
-        "heikinAvg30d": 1.366
+        "ouatsu": 473.377,
+        "saikou": 1.11,
+        "heikin": 0.82,
+        "boshuAvg30d": 188.5,
+        "heikinAvg30d": 1.353
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 158,
-        "ouatsu": 494.329,
-        "saikou": 1.33,
-        "heikin": 0.92,
-        "boshuAvg30d": 185.4,
-        "heikinAvg30d": 1.324
+        "ouatsu": 486.317,
+        "saikou": 1.14,
+        "heikin": 0.87,
+        "boshuAvg30d": 184.6,
+        "heikinAvg30d": 1.295
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 159,
-        "ouatsu": 472.593,
-        "saikou": 1.29,
-        "heikin": 0.89,
-        "boshuAvg30d": 186.1,
-        "heikinAvg30d": 1.419
+        "ouatsu": 407.863,
+        "saikou": 1.04,
+        "heikin": 0.72,
+        "boshuAvg30d": 185.4,
+        "heikinAvg30d": 1.393
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 159,
-        "ouatsu": 738.781,
-        "saikou": 2.01,
-        "heikin": 1.04,
-        "boshuAvg30d": 185.5,
-        "heikinAvg30d": 0.912
+        "ouatsu": 616.254,
+        "saikou": 1.55,
+        "heikin": 1.06,
+        "boshuAvg30d": 184.8,
+        "heikinAvg30d": 0.925
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 159,
-        "ouatsu": 757.376,
-        "saikou": 1.91,
-        "heikin": 1.09,
-        "boshuAvg30d": 185.5,
-        "heikinAvg30d": 0.949
+        "ouatsu": 608.954,
+        "saikou": 1.59,
+        "heikin": 1.05,
+        "boshuAvg30d": 184.8,
+        "heikinAvg30d": 0.942
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 159,
-        "ouatsu": 528.436,
-        "saikou": 1.58,
-        "heikin": 1.08,
-        "boshuAvg30d": 185.5,
-        "heikinAvg30d": 1.331
+        "ouatsu": 485.097,
+        "saikou": 1.19,
+        "heikin": 0.53,
+        "boshuAvg30d": 184.8,
+        "heikinAvg30d": 1.327
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 158,
-        "ouatsu": 575.687,
-        "saikou": 1.45,
-        "heikin": 1.1,
-        "boshuAvg30d": 184.8,
-        "heikinAvg30d": 1.386
+        "ouatsu": 460.472,
+        "saikou": 1.22,
+        "heikin": 0.62,
+        "boshuAvg30d": 184.1,
+        "heikinAvg30d": 1.388
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 158,
-        "ouatsu": 476.803,
-        "saikou": 1.78,
-        "heikin": 0.91,
-        "boshuAvg30d": 184.5,
-        "heikinAvg30d": 1.203
+        "ouatsu": 400.391,
+        "saikou": 0.87,
+        "heikin": 0.38,
+        "boshuAvg30d": 183.8,
+        "heikinAvg30d": 1.209
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 158,
-        "ouatsu": 312.371,
-        "saikou": 1,
-        "heikin": 0.64,
-        "boshuAvg30d": 184.5,
-        "heikinAvg30d": 1.364
+        "ouatsu": 387.254,
+        "saikou": 1.03,
+        "heikin": 0.45,
+        "boshuAvg30d": 183.8,
+        "heikinAvg30d": 1.348
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 157,
-        "ouatsu": 312.052,
-        "saikou": 4,
-        "heikin": 0.66,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.195
+        "ouatsu": 429.02,
+        "saikou": 1.5,
+        "heikin": 0.94,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.193
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 157,
-        "ouatsu": 371.401,
-        "saikou": 8.73,
-        "heikin": 2.95,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.194
+        "ouatsu": 540.834,
+        "saikou": 2.21,
+        "heikin": 1.01,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.251
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 157,
-        "ouatsu": 396.749,
-        "saikou": 8.77,
-        "heikin": 2.93,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.129
+        "ouatsu": 435.598,
+        "saikou": 1.32,
+        "heikin": 0.7,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.187
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 157,
-        "ouatsu": 318.128,
-        "saikou": 9.71,
-        "heikin": 4.21,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.202
+        "ouatsu": 333.662,
+        "saikou": 1.4,
+        "heikin": 0.75,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.292
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 157,
-        "ouatsu": 242.988,
-        "saikou": 9.35,
-        "heikin": 3.77,
-        "boshuAvg30d": 182.2,
-        "heikinAvg30d": 1.14
+        "ouatsu": 274.989,
+        "saikou": 9.13,
+        "heikin": 4.25,
+        "boshuAvg30d": 181.6,
+        "heikinAvg30d": 1.222
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 157,
-        "ouatsu": 186.821,
-        "saikou": 6.75,
-        "heikin": 2.2,
-        "boshuAvg30d": 182.2,
-        "heikinAvg30d": 1.242
+        "ouatsu": 161.831,
+        "saikou": 8.93,
+        "heikin": 2.58,
+        "boshuAvg30d": 181.6,
+        "heikinAvg30d": 1.273
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 157,
-        "ouatsu": 196.053,
-        "saikou": 8.49,
-        "heikin": 3.63,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.082
+        "ouatsu": 257.904,
+        "saikou": 8.86,
+        "heikin": 1.92,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.175
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 157,
-        "ouatsu": 218.279,
-        "saikou": 6.33,
-        "heikin": 2.89,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.112
+        "ouatsu": 208.085,
+        "saikou": 3.6,
+        "heikin": 1.15,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.18
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 157,
-        "ouatsu": 229.244,
-        "saikou": 6.89,
-        "heikin": 3.02,
-        "boshuAvg30d": 183.2,
-        "heikinAvg30d": 1.054
+        "ouatsu": 192.271,
+        "saikou": 1.4,
+        "heikin": 0.74,
+        "boshuAvg30d": 182.6,
+        "heikinAvg30d": 1.125
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 156,
-        "ouatsu": 248.039,
-        "saikou": 4.33,
-        "heikin": 2.04,
-        "boshuAvg30d": 182.5,
-        "heikinAvg30d": 0.982
+        "ouatsu": 152.239,
+        "saikou": 1.4,
+        "heikin": 0.63,
+        "boshuAvg30d": 181.8,
+        "heikinAvg30d": 1.016
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 156,
-        "ouatsu": 266.159,
-        "saikou": 6.97,
-        "heikin": 3.49,
-        "boshuAvg30d": 182.2,
-        "heikinAvg30d": 0.911
+        "ouatsu": 154.159,
+        "saikou": 1.4,
+        "heikin": 0.75,
+        "boshuAvg30d": 181.6,
+        "heikinAvg30d": 0.998
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 156,
-        "ouatsu": 210.013,
-        "saikou": 4.13,
-        "heikin": 1.6,
-        "boshuAvg30d": 181.8,
-        "heikinAvg30d": 0.894
+        "ouatsu": 162.759,
+        "saikou": 1.4,
+        "heikin": 0.66,
+        "boshuAvg30d": 181.1,
+        "heikinAvg30d": 0.9
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 155,
-        "ouatsu": 163.408,
-        "saikou": 1.4,
-        "heikin": 0.55,
-        "boshuAvg30d": 180.8,
-        "heikinAvg30d": 0.77
+        "ouatsu": 173.417,
+        "saikou": 7.84,
+        "heikin": 0.87,
+        "boshuAvg30d": 180.1,
+        "heikinAvg30d": 0.758
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 155,
-        "ouatsu": 300.094,
-        "saikou": 5.61,
-        "heikin": 3.33,
-        "boshuAvg30d": 180.8,
-        "heikinAvg30d": 1.077
+        "ouatsu": 277.003,
+        "saikou": 8.15,
+        "heikin": 4.04,
+        "boshuAvg30d": 180.1,
+        "heikinAvg30d": 1.146
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 155,
-        "ouatsu": 314.154,
-        "saikou": 5.57,
-        "heikin": 2.79,
-        "boshuAvg30d": 180.8,
-        "heikinAvg30d": 0.95
+        "ouatsu": 233.767,
+        "saikou": 8.98,
+        "heikin": 2.99,
+        "boshuAvg30d": 180.1,
+        "heikinAvg30d": 1.007
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 153,
-        "ouatsu": 328.328,
-        "saikou": 3.82,
-        "heikin": 1.96,
-        "boshuAvg30d": 178.8,
-        "heikinAvg30d": 0.991
+        "ouatsu": 183.113,
+        "saikou": 1.4,
+        "heikin": 0.32,
+        "boshuAvg30d": 178.1,
+        "heikinAvg30d": 1.018
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 151,
-        "ouatsu": 412.275,
-        "saikou": 3.68,
-        "heikin": 1.92,
-        "boshuAvg30d": 176.8,
-        "heikinAvg30d": 1.029
+        "ouatsu": 179.095,
+        "saikou": 1.4,
+        "heikin": 0.32,
+        "boshuAvg30d": 176.1,
+        "heikinAvg30d": 1.065
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 150,
-        "ouatsu": 220.521,
-        "saikou": 3.14,
-        "heikin": 0.54,
-        "boshuAvg30d": 175.8,
-        "heikinAvg30d": 0.96
+        "ouatsu": 194.837,
+        "saikou": 1.3,
+        "heikin": 0.45,
+        "boshuAvg30d": 175.1,
+        "heikinAvg30d": 0.946
       }
     ],
     "中部": [
@@ -1970,481 +1970,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 49,
-        "ouatsu": 381.264,
-        "saikou": 3.85,
-        "heikin": 2.49,
-        "boshuAvg30d": 72.9,
-        "heikinAvg30d": 1.872
+        "ouatsu": 342.544,
+        "saikou": 3.25,
+        "heikin": 1.1,
+        "boshuAvg30d": 72.5,
+        "heikinAvg30d": 1.897
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 49,
-        "ouatsu": 376.019,
-        "saikou": 4.23,
-        "heikin": 1.6,
-        "boshuAvg30d": 72.9,
-        "heikinAvg30d": 1.62
+        "ouatsu": 376.007,
+        "saikou": 1.4,
+        "heikin": 0.75,
+        "boshuAvg30d": 72.5,
+        "heikinAvg30d": 1.65
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 49,
-        "ouatsu": 369.384,
-        "saikou": 3.73,
-        "heikin": 0.98,
-        "boshuAvg30d": 72.9,
-        "heikinAvg30d": 1.73
+        "ouatsu": 316.246,
+        "saikou": 1.4,
+        "heikin": 0.74,
+        "boshuAvg30d": 72.5,
+        "heikinAvg30d": 1.738
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 49,
-        "ouatsu": 363.39,
-        "saikou": 3.33,
-        "heikin": 1.04,
-        "boshuAvg30d": 72.6,
-        "heikinAvg30d": 1.677
+        "ouatsu": 306.442,
+        "saikou": 3.32,
+        "heikin": 0.76,
+        "boshuAvg30d": 72.2,
+        "heikinAvg30d": 1.688
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 48,
-        "ouatsu": 345.119,
-        "saikou": 3.99,
-        "heikin": 0.91,
-        "boshuAvg30d": 71.9,
-        "heikinAvg30d": 1.715
+        "ouatsu": 305.254,
+        "saikou": 4.98,
+        "heikin": 0.9,
+        "boshuAvg30d": 71.5,
+        "heikinAvg30d": 1.71
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 48,
-        "ouatsu": 295.799,
-        "saikou": 4.25,
-        "heikin": 1.15,
-        "boshuAvg30d": 71.6,
-        "heikinAvg30d": 1.699
+        "ouatsu": 297.524,
+        "saikou": 0.9,
+        "heikin": 0.56,
+        "boshuAvg30d": 71.2,
+        "heikinAvg30d": 1.697
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 46,
-        "ouatsu": 384.521,
-        "saikou": 4.79,
-        "heikin": 1.34,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.633
+        "ouatsu": 348.823,
+        "saikou": 0.79,
+        "heikin": 0.52,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.634
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 46,
-        "ouatsu": 372.985,
-        "saikou": 4.91,
-        "heikin": 1.59,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.645
+        "ouatsu": 340.466,
+        "saikou": 0.76,
+        "heikin": 0.54,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.652
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 46,
-        "ouatsu": 354.609,
-        "saikou": 4.58,
-        "heikin": 1.38,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.537
+        "ouatsu": 344.267,
+        "saikou": 3.42,
+        "heikin": 0.63,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.554
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 46,
-        "ouatsu": 348.836,
-        "saikou": 4.16,
-        "heikin": 1.14,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.574
+        "ouatsu": 339.002,
+        "saikou": 2.86,
+        "heikin": 0.68,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.587
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 46,
-        "ouatsu": 354.761,
-        "saikou": 4.26,
-        "heikin": 1.11,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.447
+        "ouatsu": 360.424,
+        "saikou": 1.08,
+        "heikin": 0.58,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.458
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 46,
-        "ouatsu": 324.976,
-        "saikou": 2.97,
-        "heikin": 0.93,
-        "boshuAvg30d": 69.9,
-        "heikinAvg30d": 1.476
+        "ouatsu": 383.132,
+        "saikou": 0.73,
+        "heikin": 0.62,
+        "boshuAvg30d": 69.5,
+        "heikinAvg30d": 1.472
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 56,
-        "ouatsu": 351.636,
-        "saikou": 5.03,
-        "heikin": 1.25,
-        "boshuAvg30d": 79.9,
-        "heikinAvg30d": 1.756
+        "ouatsu": 474.358,
+        "saikou": 0.93,
+        "heikin": 0.75,
+        "boshuAvg30d": 79.5,
+        "heikinAvg30d": 1.742
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 60,
-        "ouatsu": 307.912,
-        "saikou": 7.42,
-        "heikin": 1.87,
-        "boshuAvg30d": 84.2,
-        "heikinAvg30d": 2.132
+        "ouatsu": 482.606,
+        "saikou": 3.55,
+        "heikin": 1.21,
+        "boshuAvg30d": 83.8,
+        "heikinAvg30d": 2.152
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 63,
-        "ouatsu": 303.983,
-        "saikou": 4.08,
-        "heikin": 2.09,
-        "boshuAvg30d": 87.2,
-        "heikinAvg30d": 2.41
+        "ouatsu": 486.578,
+        "saikou": 3.88,
+        "heikin": 1.67,
+        "boshuAvg30d": 86.8,
+        "heikinAvg30d": 2.405
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 65,
-        "ouatsu": 351.823,
-        "saikou": 4.64,
-        "heikin": 2.08,
-        "boshuAvg30d": 89.2,
-        "heikinAvg30d": 2.216
+        "ouatsu": 494.178,
+        "saikou": 1.69,
+        "heikin": 1.58,
+        "boshuAvg30d": 88.8,
+        "heikinAvg30d": 2.215
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 65,
-        "ouatsu": 347.82,
-        "saikou": 4.97,
-        "heikin": 1.82,
-        "boshuAvg30d": 89.2,
-        "heikinAvg30d": 2.226
+        "ouatsu": 490.37,
+        "saikou": 2,
+        "heikin": 1.71,
+        "boshuAvg30d": 88.8,
+        "heikinAvg30d": 2.236
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 65,
-        "ouatsu": 345.849,
-        "saikou": 7,
-        "heikin": 2.98,
-        "boshuAvg30d": 89.2,
-        "heikinAvg30d": 2.457
+        "ouatsu": 494.17,
+        "saikou": 5.46,
+        "heikin": 2.1,
+        "boshuAvg30d": 88.8,
+        "heikinAvg30d": 2.476
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 70,
-        "ouatsu": 327.993,
-        "saikou": 5.88,
-        "heikin": 2.22,
-        "boshuAvg30d": 94.2,
-        "heikinAvg30d": 2.295
+        "ouatsu": 480.17,
+        "saikou": 2.1,
+        "heikin": 1.78,
+        "boshuAvg30d": 93.8,
+        "heikinAvg30d": 2.303
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 70,
-        "ouatsu": 320.094,
-        "saikou": 3.01,
-        "heikin": 1.68,
-        "boshuAvg30d": 94.2,
-        "heikinAvg30d": 3.176
+        "ouatsu": 366.949,
+        "saikou": 4.98,
+        "heikin": 1.39,
+        "boshuAvg30d": 93.8,
+        "heikinAvg30d": 3.063
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 71,
-        "ouatsu": 297.464,
-        "saikou": 6.97,
-        "heikin": 2.45,
-        "boshuAvg30d": 94.9,
-        "heikinAvg30d": 3.534
+        "ouatsu": 360.316,
+        "saikou": 5.49,
+        "heikin": 1.57,
+        "boshuAvg30d": 94.5,
+        "heikinAvg30d": 3.437
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 70,
-        "ouatsu": 234.85,
-        "saikou": 6.97,
-        "heikin": 2.26,
-        "boshuAvg30d": 94.2,
-        "heikinAvg30d": 3.472
+        "ouatsu": 439.812,
+        "saikou": 3.75,
+        "heikin": 2.1,
+        "boshuAvg30d": 93.8,
+        "heikinAvg30d": 3.372
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 70,
-        "ouatsu": 238.785,
-        "saikou": 6.97,
-        "heikin": 2.56,
-        "boshuAvg30d": 93.9,
-        "heikinAvg30d": 3.12
+        "ouatsu": 479.874,
+        "saikou": 5.35,
+        "heikin": 2.16,
+        "boshuAvg30d": 93.5,
+        "heikinAvg30d": 3.09
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 69,
-        "ouatsu": 216.279,
-        "saikou": 6.97,
-        "heikin": 2.48,
-        "boshuAvg30d": 92.9,
-        "heikinAvg30d": 3.081
+        "ouatsu": 430.413,
+        "saikou": 3.42,
+        "heikin": 2.02,
+        "boshuAvg30d": 92.5,
+        "heikinAvg30d": 3.019
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 65,
-        "ouatsu": 162.452,
-        "saikou": 6.42,
-        "heikin": 2.82,
-        "boshuAvg30d": 88.9,
-        "heikinAvg30d": 3.191
+        "ouatsu": 466.471,
+        "saikou": 3.54,
+        "heikin": 2.01,
+        "boshuAvg30d": 88.5,
+        "heikinAvg30d": 3.097
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 65,
-        "ouatsu": 168.383,
-        "saikou": 4.01,
-        "heikin": 2.8,
-        "boshuAvg30d": 88.9,
-        "heikinAvg30d": 3.176
+        "ouatsu": 462.867,
+        "saikou": 3.56,
+        "heikin": 1.75,
+        "boshuAvg30d": 88.5,
+        "heikinAvg30d": 3.08
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 65,
-        "ouatsu": 172.649,
-        "saikou": 9.47,
-        "heikin": 2.86,
-        "boshuAvg30d": 88.9,
-        "heikinAvg30d": 2.471
+        "ouatsu": 382.551,
+        "saikou": 5.45,
+        "heikin": 1.51,
+        "boshuAvg30d": 88.5,
+        "heikinAvg30d": 2.474
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 64,
-        "ouatsu": 141.47,
-        "saikou": 4.97,
-        "heikin": 2.28,
-        "boshuAvg30d": 88.2,
-        "heikinAvg30d": 2.489
+        "ouatsu": 479.904,
+        "saikou": 3.47,
+        "heikin": 1.7,
+        "boshuAvg30d": 87.8,
+        "heikinAvg30d": 2.473
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 64,
-        "ouatsu": 153.379,
-        "saikou": 6.04,
-        "heikin": 2.43,
-        "boshuAvg30d": 88.2,
-        "heikinAvg30d": 2.606
+        "ouatsu": 473.774,
+        "saikou": 3.95,
+        "heikin": 1.25,
+        "boshuAvg30d": 87.8,
+        "heikinAvg30d": 2.6
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 64,
-        "ouatsu": 166.442,
-        "saikou": 5.28,
-        "heikin": 2.95,
-        "boshuAvg30d": 88.2,
-        "heikinAvg30d": 2.728
+        "ouatsu": 475.773,
+        "saikou": 2.47,
+        "heikin": 1.1,
+        "boshuAvg30d": 87.8,
+        "heikinAvg30d": 2.738
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 63,
-        "ouatsu": 175.689,
-        "saikou": 6.52,
-        "heikin": 3.01,
-        "boshuAvg30d": 86.9,
-        "heikinAvg30d": 2.744
+        "ouatsu": 497.589,
+        "saikou": 2.47,
+        "heikin": 1.84,
+        "boshuAvg30d": 86.5,
+        "heikinAvg30d": 2.747
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 63,
-        "ouatsu": 266.254,
-        "saikou": 7.11,
-        "heikin": 3.16,
-        "boshuAvg30d": 86.9,
-        "heikinAvg30d": 2.6
+        "ouatsu": 547.172,
+        "saikou": 6,
+        "heikin": 1.75,
+        "boshuAvg30d": 86.5,
+        "heikinAvg30d": 2.632
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 63,
-        "ouatsu": 216.943,
-        "saikou": 4,
-        "heikin": 3.23,
-        "boshuAvg30d": 86.9,
-        "heikinAvg30d": 2.843
+        "ouatsu": 511.631,
+        "saikou": 5.39,
+        "heikin": 1.86,
+        "boshuAvg30d": 86.5,
+        "heikinAvg30d": 2.859
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 62,
-        "ouatsu": 277.915,
-        "saikou": 9.94,
-        "heikin": 4.84,
-        "boshuAvg30d": 85.9,
-        "heikinAvg30d": 3.344
+        "ouatsu": 513.502,
+        "saikou": 2.88,
+        "heikin": 1.71,
+        "boshuAvg30d": 85.5,
+        "heikinAvg30d": 3.394
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 62,
-        "ouatsu": 327.953,
-        "saikou": 6.55,
-        "heikin": 3.72,
-        "boshuAvg30d": 85.9,
-        "heikinAvg30d": 3.278
+        "ouatsu": 510.372,
+        "saikou": 2.89,
+        "heikin": 1.79,
+        "boshuAvg30d": 85.5,
+        "heikinAvg30d": 3.295
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 62,
-        "ouatsu": 322.061,
-        "saikou": 6.21,
-        "heikin": 3.6,
-        "boshuAvg30d": 85.6,
-        "heikinAvg30d": 2.678
+        "ouatsu": 518.428,
+        "saikou": 3.11,
+        "heikin": 1.69,
+        "boshuAvg30d": 85.2,
+        "heikinAvg30d": 2.708
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 61,
-        "ouatsu": 300.001,
-        "saikou": 6.08,
-        "heikin": 3.59,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 3.069
+        "ouatsu": 492.538,
+        "saikou": 5.89,
+        "heikin": 1.73,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 3.088
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 60,
-        "ouatsu": 300.001,
-        "saikou": 6.26,
-        "heikin": 3.65,
-        "boshuAvg30d": 83.6,
-        "heikinAvg30d": 3.034
+        "ouatsu": 492.538,
+        "saikou": 6.14,
+        "heikin": 1.77,
+        "boshuAvg30d": 83.2,
+        "heikinAvg30d": 3.058
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 61,
-        "ouatsu": 305.889,
-        "saikou": 5.98,
-        "heikin": 3.06,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 2.212
+        "ouatsu": 502.608,
+        "saikou": 1.46,
+        "heikin": 1.27,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 2.246
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 61,
-        "ouatsu": 307.879,
-        "saikou": 6.48,
-        "heikin": 3.29,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 2.252
+        "ouatsu": 508.398,
+        "saikou": 1.1,
+        "heikin": 0.95,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 2.294
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 61,
-        "ouatsu": 299.964,
-        "saikou": 6.42,
-        "heikin": 3.24,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 2.125
+        "ouatsu": 496.683,
+        "saikou": 1.6,
+        "heikin": 1.32,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 2.174
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 61,
-        "ouatsu": 307.946,
-        "saikou": 6.17,
-        "heikin": 3.09,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 2.003
+        "ouatsu": 500.483,
+        "saikou": 1.19,
+        "heikin": 0.86,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 2.043
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 62,
-        "ouatsu": 341.666,
-        "saikou": 5.24,
-        "heikin": 2.6,
-        "boshuAvg30d": 85.6,
-        "heikinAvg30d": 1.906
+        "ouatsu": 534.203,
+        "saikou": 0.96,
+        "heikin": 0.79,
+        "boshuAvg30d": 85.2,
+        "heikinAvg30d": 1.937
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 62,
-        "ouatsu": 316.682,
-        "saikou": 6.51,
-        "heikin": 2.61,
-        "boshuAvg30d": 85.6,
-        "heikinAvg30d": 2.191
+        "ouatsu": 536.202,
+        "saikou": 0.97,
+        "heikin": 0.8,
+        "boshuAvg30d": 85.2,
+        "heikinAvg30d": 2.222
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 62,
-        "ouatsu": 353.182,
-        "saikou": 6.48,
-        "heikin": 3.07,
-        "boshuAvg30d": 85.6,
-        "heikinAvg30d": 2.175
+        "ouatsu": 525.202,
+        "saikou": 3.55,
+        "heikin": 0.79,
+        "boshuAvg30d": 85.2,
+        "heikinAvg30d": 2.227
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 61,
-        "ouatsu": 353.182,
-        "saikou": 4.81,
-        "heikin": 1.97,
-        "boshuAvg30d": 84.3,
-        "heikinAvg30d": 1.914
+        "ouatsu": 398.852,
+        "saikou": 3.55,
+        "heikin": 0.87,
+        "boshuAvg30d": 84.0,
+        "heikinAvg30d": 1.923
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 59,
-        "ouatsu": 343.692,
-        "saikou": 5.33,
-        "heikin": 2.6,
-        "boshuAvg30d": 82.6,
-        "heikinAvg30d": 1.948
+        "ouatsu": 383.714,
+        "saikou": 3.69,
+        "heikin": 0.83,
+        "boshuAvg30d": 82.2,
+        "heikinAvg30d": 1.986
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 56,
-        "ouatsu": 305.322,
-        "saikou": 4.57,
-        "heikin": 1.52,
-        "boshuAvg30d": 79.6,
-        "heikinAvg30d": 1.819
+        "ouatsu": 383.744,
+        "saikou": 2.83,
+        "heikin": 0.86,
+        "boshuAvg30d": 79.2,
+        "heikinAvg30d": 1.822
       }
     ],
     "北陸": [
@@ -2453,10 +2453,10 @@ window.EPRX_DATA = {
         "label": "00:00~00:30",
         "boshu": 60,
         "ouatsu": 3.898,
-        "saikou": 0,
-        "heikin": 0,
+        "saikou": 2.75,
+        "heikin": 2.75,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 3.386
+        "heikinAvg30d": 3.074
       },
       {
         "block": 2,
@@ -2466,7 +2466,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 3.409
+        "heikinAvg30d": 3.142
       },
       {
         "block": 3,
@@ -2476,7 +2476,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 2.783
+        "heikinAvg30d": 2.506
       },
       {
         "block": 4,
@@ -2486,7 +2486,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 3.357
+        "heikinAvg30d": 3.107
       },
       {
         "block": 5,
@@ -2496,27 +2496,27 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 59.3,
-        "heikinAvg30d": 3.744
+        "heikinAvg30d": 3.464
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 60,
         "ouatsu": 3.898,
-        "saikou": 8.25,
-        "heikin": 8.25,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 3.824
+        "heikinAvg30d": 3.765
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 60,
-        "ouatsu": 3.898,
+        "ouatsu": 1.9,
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 4.842
+        "heikinAvg30d": 4.514
       },
       {
         "block": 8,
@@ -2526,7 +2526,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 4.982
+        "heikinAvg30d": 4.722
       },
       {
         "block": 9,
@@ -2546,7 +2546,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 4.262
+        "heikinAvg30d": 3.929
       },
       {
         "block": 11,
@@ -2556,7 +2556,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 3.854
+        "heikinAvg30d": 3.52
       },
       {
         "block": 12,
@@ -2566,47 +2566,47 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 60.3,
-        "heikinAvg30d": 4.017
+        "heikinAvg30d": 3.683
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 64,
-        "ouatsu": 1.9,
-        "saikou": 6.1,
-        "heikin": 6.1,
+        "ouatsu": 3.898,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 64.3,
-        "heikinAvg30d": 4.187
+        "heikinAvg30d": 4.065
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 65,
         "ouatsu": 3.898,
-        "saikou": 7.05,
-        "heikin": 7.05,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 65.3,
-        "heikinAvg30d": 4.822
+        "heikinAvg30d": 4.73
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 67,
         "ouatsu": 3.898,
-        "saikou": 5.1,
-        "heikin": 5.1,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 67.0,
-        "heikinAvg30d": 4.774
+        "heikinAvg30d": 4.614
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 67,
         "ouatsu": 3.898,
-        "saikou": 7.35,
-        "heikin": 7.17,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 67.3,
-        "heikinAvg30d": 4.478
+        "heikinAvg30d": 4.717
       },
       {
         "block": 17,
@@ -2616,7 +2616,7 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 67.3,
-        "heikinAvg30d": 5.388
+        "heikinAvg30d": 5.128
       },
       {
         "block": 18,
@@ -2626,17 +2626,17 @@ window.EPRX_DATA = {
         "saikou": 6.35,
         "heikin": 6.35,
         "boshuAvg30d": 67.3,
-        "heikinAvg30d": 4.878
+        "heikinAvg30d": 4.811
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 68,
         "ouatsu": 3.898,
-        "saikou": 9.99,
-        "heikin": 9.24,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 5.07
+        "heikinAvg30d": 5.177
       },
       {
         "block": 20,
@@ -2646,47 +2646,47 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 4.887
+        "heikinAvg30d": 4.848
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.02,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 4.961
+        "heikinAvg30d": 5.223
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 8.93,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 4.346
+        "heikinAvg30d": 4.616
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.55,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 4.803
+        "heikinAvg30d": 5.094
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.97,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 3.999
+        "heikinAvg30d": 4.304
       },
       {
         "block": 25,
@@ -2696,217 +2696,217 @@ window.EPRX_DATA = {
         "saikou": 0,
         "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 2.507
+        "heikinAvg30d": 2.479
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.57,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 2.709
+        "heikinAvg30d": 2.979
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 8.79,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 4.982
+        "heikinAvg30d": 5.208
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.55,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 5.526
+        "heikinAvg30d": 5.777
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.57,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 6.3
+        "heikinAvg30d": 6.423
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.97,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.3,
-        "heikinAvg30d": 6.335
+        "heikinAvg30d": 6.439
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 68,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.27,
-        "boshuAvg30d": 68.6,
-        "heikinAvg30d": 6.434
+        "saikou": 0,
+        "heikin": 0,
+        "boshuAvg30d": 68.5,
+        "heikinAvg30d": 6.505
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 69,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 8.6,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 6.62
+        "heikinAvg30d": 6.733
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 69,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9.02,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 6.057
+        "heikinAvg30d": 6.095
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 69,
         "ouatsu": 6.937,
-        "saikou": 10,
-        "heikin": 9,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 5.742
+        "heikinAvg30d": 5.709
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 69,
         "ouatsu": 3.898,
-        "saikou": 8.25,
-        "heikin": 8.07,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 5.994
+        "heikinAvg30d": 5.929
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 69,
         "ouatsu": 3.898,
-        "saikou": 7.75,
-        "heikin": 7.75,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 5.805
+        "heikinAvg30d": 5.733
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 70,
         "ouatsu": 3.898,
-        "saikou": 7.45,
-        "heikin": 7.45,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 70.0,
-        "heikinAvg30d": 6.037
+        "heikinAvg30d": 5.952
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 70,
         "ouatsu": 3.898,
-        "saikou": 7.2,
-        "heikin": 7.07,
+        "saikou": 6.95,
+        "heikin": 6.95,
         "boshuAvg30d": 70.0,
-        "heikinAvg30d": 5.779
+        "heikinAvg30d": 5.687
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 70,
         "ouatsu": 3.898,
-        "saikou": 7.5,
-        "heikin": 7.45,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 70.0,
-        "heikinAvg30d": 6.39
+        "heikinAvg30d": 6.305
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 69,
         "ouatsu": 3.898,
-        "saikou": 6.95,
-        "heikin": 6.95,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 69.3,
-        "heikinAvg30d": 6.532
+        "heikinAvg30d": 6.43
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 68,
         "ouatsu": 3.898,
-        "saikou": 8.05,
-        "heikin": 7.59,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 68.0,
-        "heikinAvg30d": 6.417
+        "heikinAvg30d": 6.337
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 66,
         "ouatsu": 3.898,
-        "saikou": 8.45,
-        "heikin": 7.53,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 66.3,
-        "heikinAvg30d": 5.498
+        "heikinAvg30d": 5.416
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 66,
         "ouatsu": 3.898,
-        "saikou": 5.95,
-        "heikin": 5.95,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 66.3,
-        "heikinAvg30d": 4.716
+        "heikinAvg30d": 4.915
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 66,
         "ouatsu": 3.898,
-        "saikou": 6.1,
-        "heikin": 5.02,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 66.3,
-        "heikinAvg30d": 3.902
+        "heikinAvg30d": 4.069
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 66,
         "ouatsu": 3.898,
-        "saikou": 4.95,
-        "heikin": 4.95,
+        "saikou": 0,
+        "heikin": 0,
         "boshuAvg30d": 66.3,
-        "heikinAvg30d": 5.156
+        "heikinAvg30d": 4.993
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 65,
         "ouatsu": 3.898,
-        "saikou": 4.05,
-        "heikin": 4.02,
+        "saikou": 4,
+        "heikin": 4,
         "boshuAvg30d": 65.3,
-        "heikinAvg30d": 4.314
+        "heikinAvg30d": 4.117
       },
       {
         "block": 47,
@@ -2916,7 +2916,7 @@ window.EPRX_DATA = {
         "saikou": 3.5,
         "heikin": 3.5,
         "boshuAvg30d": 65.3,
-        "heikinAvg30d": 4.113
+        "heikinAvg30d": 3.903
       },
       {
         "block": 48,
@@ -2926,7 +2926,7 @@ window.EPRX_DATA = {
         "saikou": 3.25,
         "heikin": 3.25,
         "boshuAvg30d": 64.3,
-        "heikinAvg30d": 2.837
+        "heikinAvg30d": 2.623
       }
     ],
     "関西": [
@@ -2934,481 +2934,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 269,
-        "ouatsu": 100.508,
-        "saikou": 3.61,
-        "heikin": 2.67,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.896
+        "ouatsu": 133.846,
+        "saikou": 3.25,
+        "heikin": 1.92,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 2.882
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 269,
-        "ouatsu": 100.508,
-        "saikou": 2.99,
-        "heikin": 2.6,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.854
+        "ouatsu": 163.311,
+        "saikou": 2.44,
+        "heikin": 0.84,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 2.915
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 269,
-        "ouatsu": 102.495,
-        "saikou": 3.7,
-        "heikin": 2.94,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.881
+        "ouatsu": 149.329,
+        "saikou": 2.92,
+        "heikin": 1.33,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 2.955
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 269,
-        "ouatsu": 102.449,
-        "saikou": 3.92,
-        "heikin": 2.68,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.59
+        "ouatsu": 153.351,
+        "saikou": 3.88,
+        "heikin": 1.58,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 2.66
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 268,
-        "ouatsu": 102.449,
-        "saikou": 2.99,
-        "heikin": 2.45,
-        "boshuAvg30d": 263.5,
-        "heikinAvg30d": 2.936
+        "ouatsu": 161.285,
+        "saikou": 3.32,
+        "heikin": 1.33,
+        "boshuAvg30d": 264.0,
+        "heikinAvg30d": 2.967
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 268,
         "ouatsu": 102.449,
-        "saikou": 7.8,
-        "heikin": 4.45,
-        "boshuAvg30d": 263.5,
-        "heikinAvg30d": 3.412
+        "saikou": 2.92,
+        "heikin": 2.32,
+        "boshuAvg30d": 264.0,
+        "heikinAvg30d": 3.482
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 268,
         "ouatsu": 114.362,
-        "saikou": 7,
-        "heikin": 3.53,
-        "boshuAvg30d": 263.5,
-        "heikinAvg30d": 3.663
+        "saikou": 2.44,
+        "heikin": 2.29,
+        "boshuAvg30d": 264.0,
+        "heikinAvg30d": 3.618
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 268,
         "ouatsu": 114.362,
-        "saikou": 6.72,
-        "heikin": 3.46,
-        "boshuAvg30d": 263.5,
-        "heikinAvg30d": 3.9
+        "saikou": 2.44,
+        "heikin": 2.27,
+        "boshuAvg30d": 264.0,
+        "heikinAvg30d": 3.889
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 268,
         "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 3.95,
-        "boshuAvg30d": 263.8,
-        "heikinAvg30d": 3.389
+        "saikou": 2.92,
+        "heikin": 2.29,
+        "boshuAvg30d": 264.3,
+        "heikinAvg30d": 3.47
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 269,
         "ouatsu": 114.362,
-        "saikou": 5.9,
-        "heikin": 2.84,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.961
+        "saikou": 4.11,
+        "heikin": 2.44,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 3.019
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 269,
         "ouatsu": 114.362,
-        "saikou": 5.9,
-        "heikin": 2.51,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.977
+        "saikou": 2,
+        "heikin": 1.98,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 3.039
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 269,
         "ouatsu": 114.362,
-        "saikou": 6.5,
-        "heikin": 2.93,
-        "boshuAvg30d": 264.5,
-        "heikinAvg30d": 2.78
+        "saikou": 2.44,
+        "heikin": 2.39,
+        "boshuAvg30d": 265.0,
+        "heikinAvg30d": 2.776
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 279,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 2.66,
-        "boshuAvg30d": 274.5,
-        "heikinAvg30d": 2.979
+        "ouatsu": 110.476,
+        "saikou": 2.44,
+        "heikin": 2.43,
+        "boshuAvg30d": 275.0,
+        "heikinAvg30d": 2.966
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 283,
         "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 3.36,
-        "boshuAvg30d": 278.5,
-        "heikinAvg30d": 3.496
+        "saikou": 2.16,
+        "heikin": 2.1,
+        "boshuAvg30d": 279.0,
+        "heikinAvg30d": 3.506
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 287,
-        "ouatsu": 114.362,
-        "saikou": 7,
-        "heikin": 2.7,
-        "boshuAvg30d": 282.8,
-        "heikinAvg30d": 3.731
+        "ouatsu": 112.679,
+        "saikou": 2.42,
+        "heikin": 2.41,
+        "boshuAvg30d": 283.3,
+        "heikinAvg30d": 3.671
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 290,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 2.9,
-        "boshuAvg30d": 285.5,
-        "heikinAvg30d": 3.702
+        "ouatsu": 112.679,
+        "saikou": 3.09,
+        "heikin": 2.44,
+        "boshuAvg30d": 286.0,
+        "heikinAvg30d": 3.593
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 290,
-        "ouatsu": 114.362,
-        "saikou": 6.5,
-        "heikin": 3.35,
-        "boshuAvg30d": 285.5,
-        "heikinAvg30d": 3.831
+        "ouatsu": 112.679,
+        "saikou": 2.44,
+        "heikin": 2.27,
+        "boshuAvg30d": 286.0,
+        "heikinAvg30d": 3.79
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 290,
-        "ouatsu": 114.362,
-        "saikou": 6.5,
-        "heikin": 3.42,
-        "boshuAvg30d": 285.5,
-        "heikinAvg30d": 4.282
+        "ouatsu": 112.679,
+        "saikou": 6,
+        "heikin": 3.19,
+        "boshuAvg30d": 286.0,
+        "heikinAvg30d": 4.25
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 292,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 2.9,
-        "boshuAvg30d": 287.5,
-        "heikinAvg30d": 4.099
+        "ouatsu": 112.679,
+        "saikou": 2,
+        "heikin": 1.99,
+        "boshuAvg30d": 288.0,
+        "heikinAvg30d": 4.032
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 292,
-        "ouatsu": 114.362,
-        "saikou": 4,
-        "heikin": 2.75,
-        "boshuAvg30d": 287.5,
-        "heikinAvg30d": 4.372
+        "ouatsu": 112.679,
+        "saikou": 7.2,
+        "heikin": 3.65,
+        "boshuAvg30d": 288.0,
+        "heikinAvg30d": 4.243
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 292,
-        "ouatsu": 112.377,
-        "saikou": 8,
-        "heikin": 3.82,
-        "boshuAvg30d": 287.5,
-        "heikinAvg30d": 4.295
+        "ouatsu": 110.694,
+        "saikou": 7.78,
+        "heikin": 4.43,
+        "boshuAvg30d": 288.0,
+        "heikinAvg30d": 4.227
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 291,
-        "ouatsu": 112.377,
-        "saikou": 8,
-        "heikin": 3.86,
-        "boshuAvg30d": 286.5,
-        "heikinAvg30d": 4.172
+        "ouatsu": 110.694,
+        "saikou": 3.5,
+        "heikin": 2.49,
+        "boshuAvg30d": 287.0,
+        "heikinAvg30d": 4.073
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 290,
-        "ouatsu": 114.362,
-        "saikou": 8,
-        "heikin": 3.94,
-        "boshuAvg30d": 285.2,
-        "heikinAvg30d": 4.03
+        "ouatsu": 112.679,
+        "saikou": 6.91,
+        "heikin": 2.81,
+        "boshuAvg30d": 285.7,
+        "heikinAvg30d": 3.978
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 290,
-        "ouatsu": 114.362,
-        "saikou": 9.99,
-        "heikin": 3.87,
-        "boshuAvg30d": 285.5,
-        "heikinAvg30d": 3.574
+        "ouatsu": 112.679,
+        "saikou": 3.41,
+        "heikin": 2.44,
+        "boshuAvg30d": 286.0,
+        "heikinAvg30d": 3.508
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 289,
-        "ouatsu": 112.364,
-        "saikou": 5.29,
-        "heikin": 2.81,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 3.396
+        "ouatsu": 63.256,
+        "saikou": 3.06,
+        "heikin": 3,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 3.296
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 289,
-        "ouatsu": 114.362,
-        "saikou": 9.99,
-        "heikin": 3.86,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 3.521
+        "ouatsu": 112.679,
+        "saikou": 3.5,
+        "heikin": 2.5,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 3.456
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 289,
-        "ouatsu": 114.362,
-        "saikou": 8,
-        "heikin": 4.59,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 4.063
+        "ouatsu": 112.679,
+        "saikou": 7.22,
+        "heikin": 3.3,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 3.992
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 289,
-        "ouatsu": 114.362,
-        "saikou": 8,
-        "heikin": 4.61,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 5.462
+        "ouatsu": 112.679,
+        "saikou": 2.44,
+        "heikin": 2.36,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 5.396
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 289,
-        "ouatsu": 112.492,
-        "saikou": 9.99,
-        "heikin": 4.82,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 5.639
+        "ouatsu": 112.679,
+        "saikou": 2.44,
+        "heikin": 2.42,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 5.575
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 289,
-        "ouatsu": 112.492,
-        "saikou": 9.99,
-        "heikin": 4.82,
-        "boshuAvg30d": 284.2,
-        "heikinAvg30d": 5.695
+        "ouatsu": 112.679,
+        "saikou": 2.44,
+        "heikin": 2.42,
+        "boshuAvg30d": 284.7,
+        "heikinAvg30d": 5.629
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 288,
-        "ouatsu": 110.809,
-        "saikou": 9.99,
-        "heikin": 4.88,
-        "boshuAvg30d": 283.5,
-        "heikinAvg30d": 5.338
+        "ouatsu": 112.679,
+        "saikou": 4.93,
+        "heikin": 2.53,
+        "boshuAvg30d": 284.0,
+        "heikinAvg30d": 5.301
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 288,
-        "ouatsu": 110.809,
-        "saikou": 7.45,
-        "heikin": 4.71,
-        "boshuAvg30d": 283.5,
-        "heikinAvg30d": 5.397
+        "ouatsu": 112.679,
+        "saikou": 3,
+        "heikin": 2.46,
+        "boshuAvg30d": 284.0,
+        "heikinAvg30d": 5.447
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 288,
-        "ouatsu": 116.852,
-        "saikou": 10,
-        "heikin": 4.8,
-        "boshuAvg30d": 283.5,
-        "heikinAvg30d": 4.632
+        "ouatsu": 112.679,
+        "saikou": 5.32,
+        "heikin": 2.69,
+        "boshuAvg30d": 284.0,
+        "heikinAvg30d": 4.602
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 288,
-        "ouatsu": 114.362,
-        "saikou": 8,
-        "heikin": 4.65,
-        "boshuAvg30d": 283.5,
-        "heikinAvg30d": 4.565
+        "ouatsu": 112.679,
+        "saikou": 3.02,
+        "heikin": 2.45,
+        "boshuAvg30d": 284.0,
+        "heikinAvg30d": 4.592
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 287,
-        "ouatsu": 114.362,
-        "saikou": 8,
-        "heikin": 4.33,
-        "boshuAvg30d": 282.8,
-        "heikinAvg30d": 4.84
+        "ouatsu": 112.679,
+        "saikou": 2.9,
+        "heikin": 2.47,
+        "boshuAvg30d": 283.3,
+        "heikinAvg30d": 4.82
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 286,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 4.45,
-        "boshuAvg30d": 281.8,
-        "heikinAvg30d": 5.168
+        "ouatsu": 112.679,
+        "saikou": 3.4,
+        "heikin": 2.51,
+        "boshuAvg30d": 282.3,
+        "heikinAvg30d": 5.136
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 286,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 4.23,
-        "boshuAvg30d": 281.2,
-        "heikinAvg30d": 5.237
+        "ouatsu": 112.679,
+        "saikou": 7.2,
+        "heikin": 3.9,
+        "boshuAvg30d": 281.7,
+        "heikinAvg30d": 5.216
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 286,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 4.47,
-        "boshuAvg30d": 281.2,
+        "ouatsu": 112.679,
+        "saikou": 7.2,
+        "heikin": 3.7,
+        "boshuAvg30d": 281.7,
         "heikinAvg30d": 5.618
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 286,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 4.18,
-        "boshuAvg30d": 281.2,
-        "heikinAvg30d": 5.76
+        "ouatsu": 112.679,
+        "saikou": 4.5,
+        "heikin": 2.52,
+        "boshuAvg30d": 281.7,
+        "heikinAvg30d": 5.793
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 285,
-        "ouatsu": 66.937,
-        "saikou": 7.4,
-        "heikin": 4.45,
-        "boshuAvg30d": 280.2,
-        "heikinAvg30d": 5.793
+        "ouatsu": 112.679,
+        "saikou": 2.7,
+        "heikin": 2.45,
+        "boshuAvg30d": 280.7,
+        "heikinAvg30d": 5.822
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 285,
-        "ouatsu": 112.377,
-        "saikou": 7.4,
-        "heikin": 4.24,
-        "boshuAvg30d": 279.9,
-        "heikinAvg30d": 5.603
+        "ouatsu": 110.694,
+        "saikou": 2.44,
+        "heikin": 2.35,
+        "boshuAvg30d": 280.5,
+        "heikinAvg30d": 5.643
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 285,
-        "ouatsu": 112.377,
-        "saikou": 7.4,
-        "heikin": 3.9,
-        "boshuAvg30d": 280.2,
-        "heikinAvg30d": 3.998
+        "ouatsu": 110.694,
+        "saikou": 2.44,
+        "heikin": 2.44,
+        "boshuAvg30d": 280.7,
+        "heikinAvg30d": 4.026
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 285,
-        "ouatsu": 112.422,
-        "saikou": 7.4,
-        "heikin": 3.72,
-        "boshuAvg30d": 280.2,
-        "heikinAvg30d": 3.806
+        "ouatsu": 171.513,
+        "saikou": 2.44,
+        "heikin": 1.21,
+        "boshuAvg30d": 280.7,
+        "heikinAvg30d": 3.825
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 285,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 4.12,
-        "boshuAvg30d": 280.2,
-        "heikinAvg30d": 3.771
+        "ouatsu": 171.513,
+        "saikou": 2.44,
+        "heikin": 1.19,
+        "boshuAvg30d": 280.7,
+        "heikinAvg30d": 3.804
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 285,
-        "ouatsu": 114.362,
-        "saikou": 7.4,
-        "heikin": 3.82,
-        "boshuAvg30d": 280.2,
-        "heikinAvg30d": 3.862
+        "ouatsu": 171.513,
+        "saikou": 3.4,
+        "heikin": 1.34,
+        "boshuAvg30d": 280.7,
+        "heikinAvg30d": 3.888
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 283,
-        "ouatsu": 108.889,
-        "saikou": 3.94,
-        "heikin": 2.63,
-        "boshuAvg30d": 278.2,
-        "heikinAvg30d": 3.689
+        "ouatsu": 167.723,
+        "saikou": 7,
+        "heikin": 1.88,
+        "boshuAvg30d": 278.7,
+        "heikinAvg30d": 3.672
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 281,
-        "ouatsu": 105.003,
-        "saikou": 7.4,
-        "heikin": 2.94,
-        "boshuAvg30d": 276.5,
-        "heikinAvg30d": 3.153
+        "ouatsu": 167.723,
+        "saikou": 3.4,
+        "heikin": 1.38,
+        "boshuAvg30d": 277.0,
+        "heikinAvg30d": 3.147
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 278,
-        "ouatsu": 103.005,
-        "saikou": 3.53,
-        "heikin": 2.51,
-        "boshuAvg30d": 273.8,
-        "heikinAvg30d": 3.065
+        "ouatsu": 106.891,
+        "saikou": 3.3,
+        "heikin": 2.34,
+        "boshuAvg30d": 274.3,
+        "heikinAvg30d": 3.044
       }
     ],
     "中国": [
@@ -3416,481 +3416,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 103,
-        "ouatsu": 166.01,
-        "saikou": 2.29,
-        "heikin": 1.9,
+        "ouatsu": 184.669,
+        "saikou": 1.72,
+        "heikin": 0.85,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 2.095
+        "heikinAvg30d": 2.113
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 103,
-        "ouatsu": 166.01,
-        "saikou": 2.8,
-        "heikin": 1.89,
+        "ouatsu": 184.669,
+        "saikou": 1.99,
+        "heikin": 0.87,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 1.994
+        "heikinAvg30d": 2.014
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 103,
-        "ouatsu": 166.01,
-        "saikou": 3.27,
-        "heikin": 1.9,
+        "ouatsu": 186.289,
+        "saikou": 1.99,
+        "heikin": 1.01,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 1.875
+        "heikinAvg30d": 1.895
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 103,
-        "ouatsu": 169.62,
-        "saikou": 3.9,
-        "heikin": 1.91,
+        "ouatsu": 188.279,
+        "saikou": 1.99,
+        "heikin": 0.85,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 1.661
+        "heikinAvg30d": 1.681
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 103,
-        "ouatsu": 169.62,
-        "saikou": 2.29,
-        "heikin": 1.81,
+        "ouatsu": 188.279,
+        "saikou": 1.99,
+        "heikin": 0.84,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 1.701
+        "heikinAvg30d": 1.718
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 103,
-        "ouatsu": 195.479,
-        "saikou": 6.6,
-        "heikin": 6.32,
+        "ouatsu": 188.279,
+        "saikou": 2.29,
+        "heikin": 1.3,
         "boshuAvg30d": 111.8,
-        "heikinAvg30d": 1.956
+        "heikinAvg30d": 2.091
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 104,
-        "ouatsu": 156.884,
+        "ouatsu": 208.121,
         "saikou": 2.29,
-        "heikin": 1.77,
-        "boshuAvg30d": 112.5,
-        "heikinAvg30d": 2.151
+        "heikin": 1.33,
+        "boshuAvg30d": 112.6,
+        "heikinAvg30d": 2.058
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 104,
-        "ouatsu": 156.884,
+        "ouatsu": 208.121,
         "saikou": 2.29,
-        "heikin": 1.76,
+        "heikin": 1.33,
         "boshuAvg30d": 112.8,
-        "heikinAvg30d": 2.519
+        "heikinAvg30d": 2.492
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 104,
-        "ouatsu": 156.884,
+        "ouatsu": 169.94,
         "saikou": 2.29,
-        "heikin": 1.71,
+        "heikin": 1.5,
         "boshuAvg30d": 112.8,
-        "heikinAvg30d": 2.325
+        "heikinAvg30d": 2.32
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 104,
-        "ouatsu": 156.884,
+        "ouatsu": 169.94,
         "saikou": 2.29,
-        "heikin": 1.79,
+        "heikin": 1.58,
         "boshuAvg30d": 112.8,
-        "heikinAvg30d": 2.673
+        "heikinAvg30d": 2.67
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 104,
-        "ouatsu": 155.264,
+        "ouatsu": 169.94,
         "saikou": 2.29,
-        "heikin": 1.8,
+        "heikin": 1.58,
         "boshuAvg30d": 112.8,
-        "heikinAvg30d": 2.947
+        "heikinAvg30d": 2.945
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 104,
-        "ouatsu": 155.264,
-        "saikou": 2.29,
-        "heikin": 1.79,
+        "ouatsu": 169.94,
+        "saikou": 2.4,
+        "heikin": 1.55,
         "boshuAvg30d": 112.8,
-        "heikinAvg30d": 2.895
+        "heikinAvg30d": 2.901
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 106,
-        "ouatsu": 152.394,
+        "ouatsu": 169.94,
         "saikou": 2.29,
-        "heikin": 1.98,
+        "heikin": 1.66,
         "boshuAvg30d": 114.8,
-        "heikinAvg30d": 2.921
+        "heikinAvg30d": 2.925
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 107,
-        "ouatsu": 185.826,
-        "saikou": 7.93,
-        "heikin": 4.15,
+        "ouatsu": 174.887,
+        "saikou": 3.4,
+        "heikin": 1.64,
         "boshuAvg30d": 115.8,
-        "heikinAvg30d": 3.075
+        "heikinAvg30d": 3.138
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 108,
-        "ouatsu": 235.826,
-        "saikou": 7.3,
-        "heikin": 4.9,
-        "boshuAvg30d": 116.5,
-        "heikinAvg30d": 3.542
+        "ouatsu": 174.887,
+        "saikou": 2.4,
+        "heikin": 1.89,
+        "boshuAvg30d": 116.6,
+        "heikinAvg30d": 3.583
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 109,
-        "ouatsu": 245.097,
-        "saikou": 8.69,
-        "heikin": 5.38,
-        "boshuAvg30d": 117.5,
-        "heikinAvg30d": 3.289
+        "ouatsu": 174.887,
+        "saikou": 2.9,
+        "heikin": 2.36,
+        "boshuAvg30d": 117.6,
+        "heikinAvg30d": 3.344
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 109,
-        "ouatsu": 245.097,
-        "saikou": 7.23,
-        "heikin": 4.6,
-        "boshuAvg30d": 117.5,
-        "heikinAvg30d": 3.817
+        "ouatsu": 174.887,
+        "saikou": 2.29,
+        "heikin": 2.03,
+        "boshuAvg30d": 117.6,
+        "heikinAvg30d": 3.885
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 109,
-        "ouatsu": 129.969,
-        "saikou": 2.66,
-        "heikin": 2.21,
-        "boshuAvg30d": 117.5,
-        "heikinAvg30d": 3.184
+        "ouatsu": 174.887,
+        "saikou": 2.06,
+        "heikin": 1.44,
+        "boshuAvg30d": 117.6,
+        "heikinAvg30d": 3.196
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 112,
-        "ouatsu": 172.748,
-        "saikou": 2.29,
-        "heikin": 1.67,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 2.733
+        "ouatsu": 161.643,
+        "saikou": 2.15,
+        "heikin": 1.53,
+        "boshuAvg30d": 120.6,
+        "heikinAvg30d": 2.721
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 113,
-        "ouatsu": 173.218,
-        "saikou": 2.4,
-        "heikin": 1.65,
-        "boshuAvg30d": 121.5,
-        "heikinAvg30d": 2.591
+        "ouatsu": 176.166,
+        "saikou": 2.29,
+        "heikin": 1.85,
+        "boshuAvg30d": 121.6,
+        "heikinAvg30d": 2.583
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 114,
-        "ouatsu": 177.176,
-        "saikou": 1.99,
-        "heikin": 1.31,
-        "boshuAvg30d": 122.5,
-        "heikinAvg30d": 2.596
+        "ouatsu": 178.144,
+        "saikou": 2.29,
+        "heikin": 1.85,
+        "boshuAvg30d": 122.6,
+        "heikinAvg30d": 2.527
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 115,
-        "ouatsu": 160.648,
-        "saikou": 2.29,
-        "heikin": 1.44,
-        "boshuAvg30d": 123.5,
-        "heikinAvg30d": 2.26
+        "ouatsu": 160.155,
+        "saikou": 1.82,
+        "heikin": 1.28,
+        "boshuAvg30d": 123.6,
+        "heikinAvg30d": 2.244
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 115,
-        "ouatsu": 160.648,
-        "saikou": 2.29,
-        "heikin": 1.42,
-        "boshuAvg30d": 123.5,
-        "heikinAvg30d": 2.336
+        "ouatsu": 160.155,
+        "saikou": 1.81,
+        "heikin": 1.26,
+        "boshuAvg30d": 123.6,
+        "heikinAvg30d": 2.331
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 115,
-        "ouatsu": 241.872,
-        "saikou": 2.29,
-        "heikin": 1.19,
-        "boshuAvg30d": 123.5,
-        "heikinAvg30d": 2.152
+        "ouatsu": 160.155,
+        "saikou": 1.6,
+        "heikin": 1.26,
+        "boshuAvg30d": 123.6,
+        "heikinAvg30d": 2.14
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 113,
-        "ouatsu": 258.164,
+        "ouatsu": 158.236,
         "saikou": 2.29,
-        "heikin": 1,
-        "boshuAvg30d": 121.2,
-        "heikinAvg30d": 1.836
+        "heikin": 1.34,
+        "boshuAvg30d": 121.3,
+        "heikinAvg30d": 1.807
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 113,
-        "ouatsu": 160.435,
+        "ouatsu": 158.236,
         "saikou": 2.29,
-        "heikin": 1.09,
-        "boshuAvg30d": 121.2,
-        "heikinAvg30d": 1.94
+        "heikin": 1.34,
+        "boshuAvg30d": 121.3,
+        "heikinAvg30d": 1.914
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 113,
-        "ouatsu": 160.435,
-        "saikou": 2.29,
-        "heikin": 1.24,
-        "boshuAvg30d": 121.2,
-        "heikinAvg30d": 2.144
+        "ouatsu": 158.236,
+        "saikou": 1.56,
+        "heikin": 1.15,
+        "boshuAvg30d": 121.3,
+        "heikinAvg30d": 2.123
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 113,
-        "ouatsu": 170.033,
+        "ouatsu": 158.236,
         "saikou": 2.29,
-        "heikin": 1.25,
-        "boshuAvg30d": 121.2,
-        "heikinAvg30d": 2.273
+        "heikin": 1.5,
+        "boshuAvg30d": 121.3,
+        "heikinAvg30d": 2.248
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 112,
-        "ouatsu": 160.435,
-        "saikou": 2.29,
-        "heikin": 1.46,
-        "boshuAvg30d": 120.5,
-        "heikinAvg30d": 2.318
+        "ouatsu": 158.236,
+        "saikou": 3.9,
+        "heikin": 1.76,
+        "boshuAvg30d": 120.6,
+        "heikinAvg30d": 2.304
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 112,
-        "ouatsu": 199.999,
+        "ouatsu": 180.132,
         "saikou": 2.29,
-        "heikin": 1.54,
-        "boshuAvg30d": 120.2,
-        "heikinAvg30d": 2.588
+        "heikin": 1.76,
+        "boshuAvg30d": 120.3,
+        "heikinAvg30d": 2.577
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 111,
-        "ouatsu": 265.99,
-        "saikou": 2.29,
-        "heikin": 1.32,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 3.019
+        "ouatsu": 176.549,
+        "saikou": 2.5,
+        "heikin": 1.82,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 2.999
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 111,
-        "ouatsu": 185.481,
-        "saikou": 2.29,
-        "heikin": 1.75,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 3.606
+        "ouatsu": 223.915,
+        "saikou": 2.9,
+        "heikin": 1.87,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 3.554
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 111,
-        "ouatsu": 184.331,
-        "saikou": 3,
-        "heikin": 1.96,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 3.857
+        "ouatsu": 178.427,
+        "saikou": 5,
+        "heikin": 2.02,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 3.826
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 111,
-        "ouatsu": 160.465,
-        "saikou": 7.22,
-        "heikin": 3.66,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 4.225
+        "ouatsu": 142.242,
+        "saikou": 2.29,
+        "heikin": 1.6,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 4.198
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 111,
-        "ouatsu": 160.465,
-        "saikou": 5.91,
-        "heikin": 3.29,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 4.231
+        "ouatsu": 154.969,
+        "saikou": 4.04,
+        "heikin": 2.04,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 4.179
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 111,
-        "ouatsu": 160.465,
-        "saikou": 7.36,
-        "heikin": 3.48,
-        "boshuAvg30d": 119.5,
-        "heikinAvg30d": 4.27
+        "ouatsu": 154.969,
+        "saikou": 3.88,
+        "heikin": 1.93,
+        "boshuAvg30d": 119.6,
+        "heikinAvg30d": 4.218
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 110,
-        "ouatsu": 161.345,
-        "saikou": 8.27,
-        "heikin": 3.99,
+        "ouatsu": 153.871,
+        "saikou": 5,
+        "heikin": 2.24,
         "boshuAvg30d": 118.8,
-        "heikinAvg30d": 4.519
+        "heikinAvg30d": 4.482
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 110,
-        "ouatsu": 161.345,
-        "saikou": 8.27,
-        "heikin": 3.65,
+        "ouatsu": 153.871,
+        "saikou": 3.84,
+        "heikin": 1.85,
         "boshuAvg30d": 118.8,
-        "heikinAvg30d": 4.355
+        "heikinAvg30d": 4.321
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 110,
-        "ouatsu": 162.965,
-        "saikou": 8.27,
-        "heikin": 3.84,
+        "ouatsu": 153.871,
+        "saikou": 4.28,
+        "heikin": 2.04,
         "boshuAvg30d": 118.8,
-        "heikinAvg30d": 4.107
+        "heikinAvg30d": 4.077
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 110,
-        "ouatsu": 164.955,
-        "saikou": 7.36,
-        "heikin": 3.28,
+        "ouatsu": 155.861,
+        "saikou": 2.37,
+        "heikin": 1.68,
         "boshuAvg30d": 118.8,
-        "heikinAvg30d": 4.006
+        "heikinAvg30d": 3.956
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 110,
-        "ouatsu": 188.821,
-        "saikou": 9.38,
-        "heikin": 3.56,
-        "boshuAvg30d": 118.5,
-        "heikinAvg30d": 4.056
+        "ouatsu": 177.757,
+        "saikou": 2.29,
+        "heikin": 1.68,
+        "boshuAvg30d": 118.6,
+        "heikinAvg30d": 4.029
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 110,
-        "ouatsu": 188.821,
-        "saikou": 9.17,
-        "heikin": 3.44,
-        "boshuAvg30d": 118.5,
-        "heikinAvg30d": 3.919
+        "ouatsu": 177.757,
+        "saikou": 2.29,
+        "heikin": 1.68,
+        "boshuAvg30d": 118.6,
+        "heikinAvg30d": 3.882
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 109,
-        "ouatsu": 188.821,
-        "saikou": 8.82,
-        "heikin": 3.24,
-        "boshuAvg30d": 117.2,
-        "heikinAvg30d": 3.468
+        "ouatsu": 177.757,
+        "saikou": 1.65,
+        "heikin": 1.19,
+        "boshuAvg30d": 117.3,
+        "heikinAvg30d": 3.428
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 109,
-        "ouatsu": 188.821,
-        "saikou": 7.43,
-        "heikin": 2.98,
-        "boshuAvg30d": 117.2,
-        "heikinAvg30d": 3.052
+        "ouatsu": 175.857,
+        "saikou": 1.65,
+        "heikin": 1.18,
+        "boshuAvg30d": 117.3,
+        "heikinAvg30d": 3.027
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 109,
-        "ouatsu": 188.821,
-        "saikou": 2.29,
-        "heikin": 1.79,
-        "boshuAvg30d": 117.2,
-        "heikinAvg30d": 3.108
+        "ouatsu": 174.857,
+        "saikou": 1.63,
+        "heikin": 1.11,
+        "boshuAvg30d": 117.3,
+        "heikinAvg30d": 3.092
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 108,
-        "ouatsu": 188.821,
-        "saikou": 2.29,
-        "heikin": 1.73,
-        "boshuAvg30d": 116.5,
-        "heikinAvg30d": 2.825
+        "ouatsu": 176.757,
+        "saikou": 1.56,
+        "heikin": 1.18,
+        "boshuAvg30d": 116.6,
+        "heikinAvg30d": 2.738
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 107,
-        "ouatsu": 188.821,
-        "saikou": 2.29,
-        "heikin": 1.93,
-        "boshuAvg30d": 115.5,
-        "heikinAvg30d": 2.78
+        "ouatsu": 208.371,
+        "saikou": 1.56,
+        "heikin": 0.89,
+        "boshuAvg30d": 115.6,
+        "heikinAvg30d": 2.704
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 106,
-        "ouatsu": 217.732,
-        "saikou": 3.55,
-        "heikin": 1.68,
+        "ouatsu": 209.991,
+        "saikou": 3.17,
+        "heikin": 1.44,
         "boshuAvg30d": 114.8,
-        "heikinAvg30d": 2.278
+        "heikinAvg30d": 2.29
       }
     ],
     "四国": [
@@ -3898,201 +3898,201 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 42,
-        "ouatsu": 97.343,
+        "ouatsu": 143.343,
         "saikou": 1.6,
-        "heikin": 1.17,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.854
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.865
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 42,
-        "ouatsu": 97.343,
+        "ouatsu": 139.343,
         "saikou": 1.6,
-        "heikin": 0.63,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.774
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.767
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 42,
-        "ouatsu": 97.343,
+        "ouatsu": 147.343,
         "saikou": 1.6,
-        "heikin": 0.59,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.74
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.732
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 42,
-        "ouatsu": 99.326,
+        "ouatsu": 164.326,
         "saikou": 1.6,
-        "heikin": 0.6,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.753
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.745
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 42,
-        "ouatsu": 99.326,
+        "ouatsu": 150.326,
         "saikou": 1.6,
-        "heikin": 0.6,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.789
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.781
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 42,
-        "ouatsu": 99.326,
+        "ouatsu": 127.326,
         "saikou": 1.6,
-        "heikin": 1.57,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.788
+        "heikin": 0.55,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.813
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 42,
-        "ouatsu": 82.326,
+        "ouatsu": 124.326,
         "saikou": 1.6,
-        "heikin": 0.68,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.836
+        "heikin": 0.63,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.817
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 42,
-        "ouatsu": 70.783,
+        "ouatsu": 112.783,
         "saikou": 1.6,
-        "heikin": 1.04,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.811
+        "heikin": 0.65,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.818
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 42,
-        "ouatsu": 82.326,
+        "ouatsu": 124.326,
         "saikou": 1.6,
-        "heikin": 1.57,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.841
+        "heikin": 0.65,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.872
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 42,
-        "ouatsu": 82.326,
+        "ouatsu": 124.326,
         "saikou": 1.6,
-        "heikin": 1.57,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.868
+        "heikin": 0.65,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.898
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 42,
-        "ouatsu": 82.326,
+        "ouatsu": 124.326,
         "saikou": 1.6,
-        "heikin": 1.57,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.881
+        "heikin": 0.65,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.911
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 42,
-        "ouatsu": 82.326,
+        "ouatsu": 119.526,
         "saikou": 1.6,
-        "heikin": 1.57,
-        "boshuAvg30d": 41.4,
-        "heikinAvg30d": 0.899
+        "heikin": 0.65,
+        "boshuAvg30d": 41.5,
+        "heikinAvg30d": 0.925
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 45,
-        "ouatsu": 85.326,
-        "saikou": 2.99,
-        "heikin": 1.83,
-        "boshuAvg30d": 44.1,
-        "heikinAvg30d": 1.069
+        "ouatsu": 98.326,
+        "saikou": 1.6,
+        "heikin": 0.7,
+        "boshuAvg30d": 44.2,
+        "heikinAvg30d": 1.096
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 46,
-        "ouatsu": 85.326,
-        "saikou": 3.99,
-        "heikin": 1.94,
-        "boshuAvg30d": 45.1,
-        "heikinAvg30d": 1.095
+        "ouatsu": 98.326,
+        "saikou": 1.6,
+        "heikin": 0.74,
+        "boshuAvg30d": 45.2,
+        "heikinAvg30d": 1.132
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 46,
-        "ouatsu": 85.326,
-        "saikou": 4.99,
-        "heikin": 2.13,
-        "boshuAvg30d": 45.4,
-        "heikinAvg30d": 1.078
+        "ouatsu": 98.326,
+        "saikou": 1.6,
+        "heikin": 0.77,
+        "boshuAvg30d": 45.5,
+        "heikinAvg30d": 1.103
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 47,
-        "ouatsu": 73.783,
-        "saikou": 2.6,
-        "heikin": 1.68,
-        "boshuAvg30d": 46.4,
-        "heikinAvg30d": 1.053
+        "ouatsu": 98.326,
+        "saikou": 1.7,
+        "heikin": 1.59,
+        "boshuAvg30d": 46.5,
+        "heikinAvg30d": 1.063
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 47,
-        "ouatsu": 85.326,
-        "saikou": 4.99,
-        "heikin": 2.12,
-        "boshuAvg30d": 46.4,
-        "heikinAvg30d": 1.117
+        "ouatsu": 98.326,
+        "saikou": 1.7,
+        "heikin": 1.6,
+        "boshuAvg30d": 46.5,
+        "heikinAvg30d": 1.145
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 47,
-        "ouatsu": 99.326,
-        "saikou": 2.99,
-        "heikin": 1.76,
-        "boshuAvg30d": 46.4,
-        "heikinAvg30d": 1.031
+        "ouatsu": 98.326,
+        "saikou": 1.6,
+        "heikin": 0.77,
+        "boshuAvg30d": 46.5,
+        "heikinAvg30d": 1.073
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 49,
-        "ouatsu": 78.326,
-        "saikou": 2.85,
-        "heikin": 1.67,
-        "boshuAvg30d": 48.4,
-        "heikinAvg30d": 1.013
+        "ouatsu": 64.326,
+        "saikou": 1.6,
+        "heikin": 1.53,
+        "boshuAvg30d": 48.5,
+        "heikinAvg30d": 1.047
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 50,
-        "ouatsu": 65.326,
+        "ouatsu": 102.326,
         "saikou": 1.6,
-        "heikin": 1.5,
-        "boshuAvg30d": 49.4,
-        "heikinAvg30d": 1.028
+        "heikin": 1.52,
+        "boshuAvg30d": 49.5,
+        "heikinAvg30d": 1.057
       },
       {
         "block": 21,
@@ -4101,188 +4101,188 @@ window.EPRX_DATA = {
         "ouatsu": 116.826,
         "saikou": 1.6,
         "heikin": 1.41,
-        "boshuAvg30d": 50.1,
-        "heikinAvg30d": 0.976
+        "boshuAvg30d": 50.2,
+        "heikinAvg30d": 1.002
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 51,
-        "ouatsu": 116.826,
+        "ouatsu": 139.826,
         "saikou": 1.6,
-        "heikin": 1.41,
-        "boshuAvg30d": 50.4,
-        "heikinAvg30d": 0.992
+        "heikin": 1.42,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 1.0
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 51,
-        "ouatsu": 114.843,
+        "ouatsu": 137.843,
         "saikou": 1.6,
-        "heikin": 1.5,
-        "boshuAvg30d": 50.4,
-        "heikinAvg30d": 1.021
+        "heikin": 1.42,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 1.033
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 51,
-        "ouatsu": 114.843,
+        "ouatsu": 137.843,
         "saikou": 1.6,
-        "heikin": 1.5,
-        "boshuAvg30d": 50.4,
-        "heikinAvg30d": 0.993
+        "heikin": 1.42,
+        "boshuAvg30d": 50.5,
+        "heikinAvg30d": 1.006
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 51,
-        "ouatsu": 171.843,
+        "ouatsu": 134.043,
         "saikou": 1.6,
-        "heikin": 0.84,
-        "boshuAvg30d": 50.1,
-        "heikinAvg30d": 1.006
+        "heikin": 1.44,
+        "boshuAvg30d": 50.2,
+        "heikinAvg30d": 0.992
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 51,
-        "ouatsu": 171.843,
+        "ouatsu": 134.043,
         "saikou": 1.6,
-        "heikin": 0.84,
-        "boshuAvg30d": 50.1,
-        "heikinAvg30d": 1.016
+        "heikin": 1.44,
+        "boshuAvg30d": 50.2,
+        "heikinAvg30d": 1.002
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 51,
-        "ouatsu": 173.826,
+        "ouatsu": 128.826,
         "saikou": 1.6,
-        "heikin": 0.76,
-        "boshuAvg30d": 50.1,
-        "heikinAvg30d": 0.989
+        "heikin": 1.44,
+        "boshuAvg30d": 50.2,
+        "heikinAvg30d": 0.973
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 50,
-        "ouatsu": 173.826,
+        "ouatsu": 116.826,
         "saikou": 1.6,
-        "heikin": 0.77,
-        "boshuAvg30d": 49.1,
-        "heikinAvg30d": 0.962
+        "heikin": 1.44,
+        "boshuAvg30d": 49.2,
+        "heikinAvg30d": 0.948
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 49,
-        "ouatsu": 139.826,
-        "saikou": 1.6,
-        "heikin": 1.45,
-        "boshuAvg30d": 48.4,
-        "heikinAvg30d": 0.974
+        "ouatsu": 74.326,
+        "saikou": 1.7,
+        "heikin": 1.6,
+        "boshuAvg30d": 48.5,
+        "heikinAvg30d": 1.001
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 49,
-        "ouatsu": 139.826,
+        "ouatsu": 70.326,
         "saikou": 1.6,
-        "heikin": 1.45,
-        "boshuAvg30d": 48.1,
-        "heikinAvg30d": 0.97
+        "heikin": 1.54,
+        "boshuAvg30d": 48.2,
+        "heikinAvg30d": 0.996
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 46,
-        "ouatsu": 116.326,
+        "ouatsu": 70.526,
         "saikou": 1.6,
-        "heikin": 1.46,
-        "boshuAvg30d": 45.1,
-        "heikinAvg30d": 1.085
+        "heikin": 1.54,
+        "boshuAvg30d": 45.2,
+        "heikinAvg30d": 1.11
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 46,
-        "ouatsu": 101.326,
-        "saikou": 1.6,
-        "heikin": 1.46,
-        "boshuAvg30d": 45.1,
-        "heikinAvg30d": 1.088
+        "ouatsu": 63.526,
+        "saikou": 1.7,
+        "heikin": 1.61,
+        "boshuAvg30d": 45.2,
+        "heikinAvg30d": 1.106
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 46,
-        "ouatsu": 53.326,
-        "saikou": 6,
-        "heikin": 2.07,
-        "boshuAvg30d": 45.1,
-        "heikinAvg30d": 1.218
+        "ouatsu": 73.326,
+        "saikou": 3.15,
+        "heikin": 1.73,
+        "boshuAvg30d": 45.2,
+        "heikinAvg30d": 1.252
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 45,
-        "ouatsu": 51.326,
-        "saikou": 3.55,
-        "heikin": 2.06,
-        "boshuAvg30d": 44.4,
-        "heikinAvg30d": 1.327
+        "ouatsu": 74.326,
+        "saikou": 2.27,
+        "heikin": 1.64,
+        "boshuAvg30d": 44.5,
+        "heikinAvg30d": 1.352
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 45,
-        "ouatsu": 65.326,
-        "saikou": 3.85,
-        "heikin": 1.99,
-        "boshuAvg30d": 44.1,
-        "heikinAvg30d": 1.351
+        "ouatsu": 61.326,
+        "saikou": 3.6,
+        "heikin": 1.78,
+        "boshuAvg30d": 44.2,
+        "heikinAvg30d": 1.391
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 44,
-        "ouatsu": 49.343,
-        "saikou": 3.49,
-        "heikin": 2.16,
-        "boshuAvg30d": 43.4,
-        "heikinAvg30d": 1.314
+        "ouatsu": 50.343,
+        "saikou": 3.1,
+        "heikin": 1.75,
+        "boshuAvg30d": 43.5,
+        "heikinAvg30d": 1.361
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 43,
         "ouatsu": 49.343,
-        "saikou": 10,
-        "heikin": 3.74,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.372
+        "saikou": 5.99,
+        "heikin": 2.8,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.469
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 43,
         "ouatsu": 49.343,
-        "saikou": 10,
-        "heikin": 3.73,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.324
+        "saikou": 5.99,
+        "heikin": 2.72,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.424
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 43,
         "ouatsu": 49.343,
-        "saikou": 1.6,
-        "heikin": 1.47,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.287
+        "saikou": 3.25,
+        "heikin": 1.77,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.304
       },
       {
         "block": 40,
@@ -4290,89 +4290,89 @@ window.EPRX_DATA = {
         "boshu": 43,
         "ouatsu": 49.343,
         "saikou": 1.6,
-        "heikin": 1.47,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.332
+        "heikin": 1.6,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.347
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 43,
         "ouatsu": 49.343,
-        "saikou": 1.6,
-        "heikin": 1.47,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.243
+        "saikou": 2.15,
+        "heikin": 1.66,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.271
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 43,
-        "ouatsu": 63.343,
-        "saikou": 1.6,
-        "heikin": 1.55,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.306
+        "ouatsu": 49.343,
+        "saikou": 2.65,
+        "heikin": 1.69,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.337
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 43,
-        "ouatsu": 110.343,
+        "ouatsu": 79.543,
         "saikou": 1.7,
-        "heikin": 1.64,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.103
+        "heikin": 1.61,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.13
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 43,
-        "ouatsu": 110.343,
-        "saikou": 1.6,
-        "heikin": 0.65,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 1.052
+        "ouatsu": 93.543,
+        "saikou": 1.7,
+        "heikin": 1.61,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 1.046
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 43,
-        "ouatsu": 140.326,
-        "saikou": 1.6,
-        "heikin": 0.59,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 0.968
+        "ouatsu": 95.526,
+        "saikou": 1.7,
+        "heikin": 1.63,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 0.959
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 43,
-        "ouatsu": 164.326,
-        "saikou": 1.6,
-        "heikin": 0.59,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 0.919
+        "ouatsu": 95.526,
+        "saikou": 1.7,
+        "heikin": 0.71,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 0.896
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 43,
-        "ouatsu": 164.326,
+        "ouatsu": 99.326,
         "saikou": 1.6,
-        "heikin": 0.59,
-        "boshuAvg30d": 42.4,
-        "heikinAvg30d": 0.96
+        "heikin": 0.65,
+        "boshuAvg30d": 42.5,
+        "heikinAvg30d": 0.936
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 43,
-        "ouatsu": 164.326,
+        "ouatsu": 95.526,
         "saikou": 1.6,
-        "heikin": 0.6,
-        "boshuAvg30d": 42.1,
-        "heikinAvg30d": 0.963
+        "heikin": 0.66,
+        "boshuAvg30d": 42.2,
+        "heikinAvg30d": 0.946
       }
     ],
     "九州": [
@@ -4380,481 +4380,481 @@ window.EPRX_DATA = {
         "block": 1,
         "label": "00:00~00:30",
         "boshu": 162,
-        "ouatsu": 209.769,
-        "saikou": 7.96,
-        "heikin": 5.38,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.707
+        "ouatsu": 200.246,
+        "saikou": 7.42,
+        "heikin": 4.94,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.734
       },
       {
         "block": 2,
         "label": "00:30~01:00",
         "boshu": 162,
-        "ouatsu": 212.665,
-        "saikou": 7.78,
-        "heikin": 5.04,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.482
+        "ouatsu": 205.984,
+        "saikou": 7.34,
+        "heikin": 4.89,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.523
       },
       {
         "block": 3,
         "label": "01:00~01:30",
         "boshu": 162,
-        "ouatsu": 218.643,
-        "saikou": 7.76,
-        "heikin": 5.33,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.455
+        "ouatsu": 213.786,
+        "saikou": 7.17,
+        "heikin": 4.75,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.503
       },
       {
         "block": 4,
         "label": "01:30~02:00",
         "boshu": 162,
-        "ouatsu": 224.592,
-        "saikou": 7.73,
-        "heikin": 5.29,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.424
+        "ouatsu": 217.747,
+        "saikou": 7.16,
+        "heikin": 4.74,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.471
       },
       {
         "block": 5,
         "label": "02:00~02:30",
         "boshu": 162,
-        "ouatsu": 224.305,
-        "saikou": 7.79,
-        "heikin": 5.34,
-        "boshuAvg30d": 163.5,
-        "heikinAvg30d": 3.419
+        "ouatsu": 215.887,
+        "saikou": 7.35,
+        "heikin": 4.87,
+        "boshuAvg30d": 163.3,
+        "heikinAvg30d": 3.524
       },
       {
         "block": 6,
         "label": "02:30~03:00",
         "boshu": 161,
-        "ouatsu": 223.542,
-        "saikou": 8.23,
-        "heikin": 5.62,
-        "boshuAvg30d": 162.8,
-        "heikinAvg30d": 3.651
+        "ouatsu": 221.713,
+        "saikou": 7.25,
+        "heikin": 4.57,
+        "boshuAvg30d": 162.6,
+        "heikinAvg30d": 3.697
       },
       {
         "block": 7,
         "label": "03:00~03:30",
         "boshu": 162,
-        "ouatsu": 248.252,
-        "saikou": 8.69,
-        "heikin": 5.89,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.459
+        "ouatsu": 261.123,
+        "saikou": 7.25,
+        "heikin": 4.48,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.523
       },
       {
         "block": 8,
         "label": "03:30~04:00",
         "boshu": 162,
-        "ouatsu": 248.29,
-        "saikou": 8.72,
-        "heikin": 5.51,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.594
+        "ouatsu": 250.309,
+        "saikou": 7.33,
+        "heikin": 4.56,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.646
       },
       {
         "block": 9,
         "label": "04:00~04:30",
         "boshu": 162,
-        "ouatsu": 255.092,
-        "saikou": 8.69,
-        "heikin": 5.48,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.668
+        "ouatsu": 256.227,
+        "saikou": 7.29,
+        "heikin": 4.55,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.722
       },
       {
         "block": 10,
         "label": "04:30~05:00",
         "boshu": 162,
-        "ouatsu": 257.068,
-        "saikou": 8.44,
-        "heikin": 5.37,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.736
+        "ouatsu": 252.231,
+        "saikou": 7.34,
+        "heikin": 4.61,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.781
       },
       {
         "block": 11,
         "label": "05:00~05:30",
         "boshu": 162,
-        "ouatsu": 255.179,
-        "saikou": 8.69,
-        "heikin": 5.55,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.896
+        "ouatsu": 255.151,
+        "saikou": 7.44,
+        "heikin": 4.62,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.932
       },
       {
         "block": 12,
         "label": "05:30~06:00",
         "boshu": 162,
-        "ouatsu": 255.092,
-        "saikou": 9.05,
-        "heikin": 5.76,
-        "boshuAvg30d": 163.8,
-        "heikinAvg30d": 3.951
+        "ouatsu": 255.151,
+        "saikou": 7.85,
+        "heikin": 4.96,
+        "boshuAvg30d": 163.6,
+        "heikinAvg30d": 3.99
       },
       {
         "block": 13,
         "label": "06:00~06:30",
         "boshu": 165,
-        "ouatsu": 251.792,
-        "saikou": 9.38,
-        "heikin": 5.92,
-        "boshuAvg30d": 166.8,
-        "heikinAvg30d": 4.229
+        "ouatsu": 249.951,
+        "saikou": 8.67,
+        "heikin": 5.42,
+        "boshuAvg30d": 166.6,
+        "heikinAvg30d": 4.27
       },
       {
         "block": 14,
         "label": "06:30~07:00",
         "boshu": 166,
-        "ouatsu": 165.792,
-        "saikou": 9.3,
-        "heikin": 3.47,
-        "boshuAvg30d": 167.8,
-        "heikinAvg30d": 4.508
+        "ouatsu": 194.185,
+        "saikou": 8.62,
+        "heikin": 4.85,
+        "boshuAvg30d": 167.6,
+        "heikinAvg30d": 4.462
       },
       {
         "block": 15,
         "label": "07:00~07:30",
         "boshu": 167,
-        "ouatsu": 151.743,
-        "saikou": 10,
-        "heikin": 2.94,
-        "boshuAvg30d": 168.8,
-        "heikinAvg30d": 4.645
+        "ouatsu": 226.227,
+        "saikou": 8.99,
+        "heikin": 5.96,
+        "boshuAvg30d": 168.6,
+        "heikinAvg30d": 4.605
       },
       {
         "block": 16,
         "label": "07:30~08:00",
         "boshu": 168,
-        "ouatsu": 149.753,
-        "saikou": 10,
-        "heikin": 2.93,
-        "boshuAvg30d": 169.8,
-        "heikinAvg30d": 4.583
+        "ouatsu": 352.273,
+        "saikou": 9.04,
+        "heikin": 6.29,
+        "boshuAvg30d": 169.6,
+        "heikinAvg30d": 4.52
       },
       {
         "block": 17,
         "label": "08:00~08:30",
         "boshu": 168,
-        "ouatsu": 161.746,
-        "saikou": 9.44,
-        "heikin": 3.36,
-        "boshuAvg30d": 169.8,
-        "heikinAvg30d": 4.511
+        "ouatsu": 274.908,
+        "saikou": 9.04,
+        "heikin": 6.52,
+        "boshuAvg30d": 169.6,
+        "heikinAvg30d": 4.471
       },
       {
         "block": 18,
         "label": "08:30~09:00",
         "boshu": 168,
-        "ouatsu": 179.761,
-        "saikou": 10,
-        "heikin": 4.45,
-        "boshuAvg30d": 169.8,
-        "heikinAvg30d": 4.506
+        "ouatsu": 210.693,
+        "saikou": 9.04,
+        "heikin": 5.18,
+        "boshuAvg30d": 169.6,
+        "heikinAvg30d": 4.589
       },
       {
         "block": 19,
         "label": "09:00~09:30",
         "boshu": 172,
-        "ouatsu": 242.371,
-        "saikou": 9.23,
-        "heikin": 5.84,
-        "boshuAvg30d": 173.5,
-        "heikinAvg30d": 4.188
+        "ouatsu": 243.083,
+        "saikou": 9.51,
+        "heikin": 5.95,
+        "boshuAvg30d": 173.3,
+        "heikinAvg30d": 4.349
       },
       {
         "block": 20,
         "label": "09:30~10:00",
         "boshu": 173,
-        "ouatsu": 238.271,
-        "saikou": 7.59,
-        "heikin": 4.74,
-        "boshuAvg30d": 174.5,
-        "heikinAvg30d": 4.261
+        "ouatsu": 235.971,
+        "saikou": 7.72,
+        "heikin": 4.77,
+        "boshuAvg30d": 174.3,
+        "heikinAvg30d": 4.389
       },
       {
         "block": 21,
         "label": "10:00~10:30",
         "boshu": 174,
-        "ouatsu": 217.424,
-        "saikou": 6.64,
-        "heikin": 4.25,
-        "boshuAvg30d": 175.5,
-        "heikinAvg30d": 4.51
+        "ouatsu": 208.162,
+        "saikou": 6.91,
+        "heikin": 4.42,
+        "boshuAvg30d": 175.3,
+        "heikinAvg30d": 4.598
       },
       {
         "block": 22,
         "label": "10:30~11:00",
         "boshu": 175,
-        "ouatsu": 149.456,
-        "saikou": 6.36,
-        "heikin": 2.88,
-        "boshuAvg30d": 176.5,
-        "heikinAvg30d": 3.903
+        "ouatsu": 188.207,
+        "saikou": 6.24,
+        "heikin": 3.95,
+        "boshuAvg30d": 176.3,
+        "heikinAvg30d": 3.946
       },
       {
         "block": 23,
         "label": "11:00~11:30",
         "boshu": 175,
-        "ouatsu": 183.644,
-        "saikou": 7.14,
-        "heikin": 3.95,
-        "boshuAvg30d": 176.5,
-        "heikinAvg30d": 3.461
+        "ouatsu": 192.762,
+        "saikou": 5.88,
+        "heikin": 3.67,
+        "boshuAvg30d": 176.3,
+        "heikinAvg30d": 3.579
       },
       {
         "block": 24,
         "label": "11:30~12:00",
         "boshu": 175,
-        "ouatsu": 132.749,
-        "saikou": 6.12,
-        "heikin": 3.33,
-        "boshuAvg30d": 176.5,
-        "heikinAvg30d": 3.173
+        "ouatsu": 178.844,
+        "saikou": 6.07,
+        "heikin": 4.11,
+        "boshuAvg30d": 176.3,
+        "heikinAvg30d": 3.269
       },
       {
         "block": 25,
         "label": "12:00~12:30",
         "boshu": 175,
-        "ouatsu": 219.179,
+        "ouatsu": 215.309,
         "saikou": 5.88,
-        "heikin": 2.48,
-        "boshuAvg30d": 176.2,
-        "heikinAvg30d": 3.145
+        "heikin": 3.95,
+        "boshuAvg30d": 176.1,
+        "heikinAvg30d": 3.214
       },
       {
         "block": 26,
         "label": "12:30~13:00",
         "boshu": 175,
-        "ouatsu": 215.379,
+        "ouatsu": 215.412,
         "saikou": 5.88,
-        "heikin": 2.46,
-        "boshuAvg30d": 176.2,
-        "heikinAvg30d": 3.121
+        "heikin": 3.98,
+        "boshuAvg30d": 176.1,
+        "heikinAvg30d": 3.19
       },
       {
         "block": 27,
         "label": "13:00~13:30",
         "boshu": 175,
-        "ouatsu": 148.726,
-        "saikou": 6.76,
-        "heikin": 3.17,
-        "boshuAvg30d": 176.2,
-        "heikinAvg30d": 3.532
+        "ouatsu": 218.539,
+        "saikou": 6.61,
+        "heikin": 4.03,
+        "boshuAvg30d": 176.1,
+        "heikinAvg30d": 3.623
       },
       {
         "block": 28,
         "label": "13:30~14:00",
         "boshu": 174,
-        "ouatsu": 116.61,
-        "saikou": 5.23,
-        "heikin": 1.21,
-        "boshuAvg30d": 175.2,
+        "ouatsu": 218.539,
+        "saikou": 7.04,
+        "heikin": 4.43,
+        "boshuAvg30d": 175.1,
         "heikinAvg30d": 4.265
       },
       {
         "block": 29,
         "label": "14:00~14:30",
         "boshu": 174,
-        "ouatsu": 231.774,
-        "saikou": 6.72,
-        "heikin": 4.14,
-        "boshuAvg30d": 175.2,
-        "heikinAvg30d": 4.156
+        "ouatsu": 238.611,
+        "saikou": 7.48,
+        "heikin": 4.71,
+        "boshuAvg30d": 175.1,
+        "heikinAvg30d": 4.247
       },
       {
         "block": 30,
         "label": "14:30~15:00",
         "boshu": 172,
-        "ouatsu": 246.712,
-        "saikou": 7.4,
-        "heikin": 4.7,
-        "boshuAvg30d": 173.2,
-        "heikinAvg30d": 4.879
+        "ouatsu": 238.615,
+        "saikou": 7.92,
+        "heikin": 5.13,
+        "boshuAvg30d": 173.1,
+        "heikinAvg30d": 4.936
       },
       {
         "block": 31,
         "label": "15:00~15:30",
         "boshu": 168,
-        "ouatsu": 250.712,
-        "saikou": 8.42,
-        "heikin": 5.51,
-        "boshuAvg30d": 169.5,
-        "heikinAvg30d": 5.151
+        "ouatsu": 246.811,
+        "saikou": 9.39,
+        "heikin": 6.55,
+        "boshuAvg30d": 169.3,
+        "heikinAvg30d": 5.216
       },
       {
         "block": 32,
         "label": "15:30~16:00",
         "boshu": 168,
-        "ouatsu": 233.73,
-        "saikou": 10,
-        "heikin": 6.54,
-        "boshuAvg30d": 169.5,
-        "heikinAvg30d": 5.598
+        "ouatsu": 144.827,
+        "saikou": 8.62,
+        "heikin": 2.8,
+        "boshuAvg30d": 169.3,
+        "heikinAvg30d": 5.684
       },
       {
         "block": 33,
         "label": "16:00~16:30",
         "boshu": 168,
-        "ouatsu": 188.244,
-        "saikou": 10,
-        "heikin": 5.74,
-        "boshuAvg30d": 169.5,
-        "heikinAvg30d": 5.685
+        "ouatsu": 163.434,
+        "saikou": 8.63,
+        "heikin": 3.79,
+        "boshuAvg30d": 169.3,
+        "heikinAvg30d": 5.667
       },
       {
         "block": 34,
         "label": "16:30~17:00",
         "boshu": 167,
-        "ouatsu": 141.404,
-        "saikou": 10,
-        "heikin": 4.74,
-        "boshuAvg30d": 168.5,
-        "heikinAvg30d": 6.084
+        "ouatsu": 209.592,
+        "saikou": 9.39,
+        "heikin": 6.23,
+        "boshuAvg30d": 168.3,
+        "heikinAvg30d": 5.989
       },
       {
         "block": 35,
         "label": "17:00~17:30",
         "boshu": 167,
-        "ouatsu": 145.467,
-        "saikou": 10,
-        "heikin": 4.03,
-        "boshuAvg30d": 168.5,
-        "heikinAvg30d": 6.125
+        "ouatsu": 205.649,
+        "saikou": 9.98,
+        "heikin": 6.28,
+        "boshuAvg30d": 168.3,
+        "heikinAvg30d": 5.991
       },
       {
         "block": 36,
         "label": "17:30~18:00",
         "boshu": 166,
-        "ouatsu": 104.879,
-        "saikou": 9.69,
-        "heikin": 3.83,
-        "boshuAvg30d": 167.5,
-        "heikinAvg30d": 5.989
+        "ouatsu": 172.033,
+        "saikou": 10,
+        "heikin": 6.3,
+        "boshuAvg30d": 167.3,
+        "heikinAvg30d": 5.842
       },
       {
         "block": 37,
         "label": "18:00~18:30",
         "boshu": 165,
-        "ouatsu": 100.35,
-        "saikou": 9.5,
-        "heikin": 3.77,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 6.153
+        "ouatsu": 94.539,
+        "saikou": 7.44,
+        "heikin": 3.12,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 6.004
       },
       {
         "block": 38,
         "label": "18:30~19:00",
         "boshu": 165,
-        "ouatsu": 101.75,
-        "saikou": 7.65,
-        "heikin": 3.4,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 6.019
+        "ouatsu": 104.805,
+        "saikou": 9.33,
+        "heikin": 4.03,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 5.871
       },
       {
         "block": 39,
         "label": "19:00~19:30",
         "boshu": 165,
-        "ouatsu": 97.791,
-        "saikou": 7.66,
-        "heikin": 3.3,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 6.043
+        "ouatsu": 187.396,
+        "saikou": 10,
+        "heikin": 6.73,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 5.886
       },
       {
         "block": 40,
         "label": "19:30~20:00",
         "boshu": 165,
-        "ouatsu": 124.521,
-        "saikou": 7.9,
-        "heikin": 3.06,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 5.775
+        "ouatsu": 193.478,
+        "saikou": 10,
+        "heikin": 6.6,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 5.608
       },
       {
         "block": 41,
         "label": "20:00~20:30",
         "boshu": 165,
-        "ouatsu": 137.728,
-        "saikou": 7.44,
-        "heikin": 2.93,
-        "boshuAvg30d": 166.2,
-        "heikinAvg30d": 5.588
+        "ouatsu": 207.761,
+        "saikou": 10,
+        "heikin": 6.56,
+        "boshuAvg30d": 166.1,
+        "heikinAvg30d": 5.432
       },
       {
         "block": 42,
         "label": "20:30~21:00",
         "boshu": 165,
-        "ouatsu": 126.732,
-        "saikou": 6.87,
-        "heikin": 2.27,
-        "boshuAvg30d": 166.2,
-        "heikinAvg30d": 5.594
+        "ouatsu": 203.765,
+        "saikou": 10,
+        "heikin": 6.54,
+        "boshuAvg30d": 166.1,
+        "heikinAvg30d": 5.422
       },
       {
         "block": 43,
         "label": "21:00~21:30",
         "boshu": 165,
-        "ouatsu": 134.347,
-        "saikou": 6.81,
-        "heikin": 2.18,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 5.583
+        "ouatsu": 207.613,
+        "saikou": 9.35,
+        "heikin": 5.94,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 5.408
       },
       {
         "block": 44,
         "label": "21:30~22:00",
         "boshu": 166,
-        "ouatsu": 145.69,
-        "saikou": 7.6,
-        "heikin": 2.87,
-        "boshuAvg30d": 167.5,
-        "heikinAvg30d": 5.452
+        "ouatsu": 201.955,
+        "saikou": 9.21,
+        "heikin": 5.82,
+        "boshuAvg30d": 167.3,
+        "heikinAvg30d": 5.312
       },
       {
         "block": 45,
         "label": "22:00~22:30",
         "boshu": 166,
-        "ouatsu": 195.763,
-        "saikou": 10,
-        "heikin": 5.82,
-        "boshuAvg30d": 167.5,
-        "heikinAvg30d": 5.034
+        "ouatsu": 215.654,
+        "saikou": 8.24,
+        "heikin": 5.53,
+        "boshuAvg30d": 167.3,
+        "heikinAvg30d": 5.006
       },
       {
         "block": 46,
         "label": "22:30~23:00",
         "boshu": 165,
-        "ouatsu": 186.753,
-        "saikou": 8.82,
-        "heikin": 4.94,
-        "boshuAvg30d": 166.8,
-        "heikinAvg30d": 4.482
+        "ouatsu": 217.644,
+        "saikou": 7.69,
+        "heikin": 4.79,
+        "boshuAvg30d": 166.6,
+        "heikinAvg30d": 4.546
       },
       {
         "block": 47,
         "label": "23:00~23:30",
         "boshu": 165,
-        "ouatsu": 219.729,
-        "saikou": 9.22,
-        "heikin": 5.84,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 4.341
+        "ouatsu": 217.644,
+        "saikou": 7.78,
+        "heikin": 5.34,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 4.44
       },
       {
         "block": 48,
         "label": "23:30~24:00",
         "boshu": 165,
-        "ouatsu": 216.779,
-        "saikou": 7.9,
-        "heikin": 5.04,
-        "boshuAvg30d": 166.5,
-        "heikinAvg30d": 3.861
+        "ouatsu": 218.646,
+        "saikou": 7.31,
+        "heikin": 4.55,
+        "boshuAvg30d": 166.3,
+        "heikinAvg30d": 3.946
       }
     ]
   }
